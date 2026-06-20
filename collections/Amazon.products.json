@@ -1,0 +1,4680 @@
+[{
+  "_id": {
+    "$oid": "69582f3689ec0743590d63cb"
+  },
+  "product_id": "PROD001",
+  "name": "Harry Potter and the Philosopher's Stone",
+  "segment": "other",
+  "description": "First book in the Harry Potter series",
+  "dimensions": "19.8x12.9x3.2 cm",
+  "avg_rating": 5,
+  "price_to_customer": 7.99,
+  "cost_to_amazone": 4,
+  "type": "book",
+  "attributes": {
+    "author": "J.K. Rowling",
+    "publisher": "Bloomsbury",
+    "year": 1997,
+    "isbn": "9781408855652"
+  },
+  "shipping_weight": "450g"
+},
+{
+  "_id": {
+    "$oid": "69582f3689ec0743590d63cc"
+  },
+  "product_id": "PROD002",
+  "name": "Designing Data-Intensive Applications",
+  "segment": "other",
+  "description": "The big ideas behind reliable, scalable, and maintainable systems",
+  "dimensions": "23.5x17.8x3.5 cm",
+  "avg_rating": 5,
+  "price_to_customer": 49.99,
+  "cost_to_amazone": 20,
+  "type": "book",
+  "attributes": {
+    "author": "Martin Kleppmann",
+    "publisher": "O'Reilly Media",
+    "year": 2017,
+    "isbn": "9781449373320"
+  },
+  "shipping_weight": "780g"
+},
+{
+  "_id": {
+    "$oid": "695830672268cda1ce73abc8"
+  },
+  "product_id": "PROD003",
+  "name": "Database System Concepts, 7th Edition",
+  "segment": "other",
+  "description": "Comprehensive coverage of database system concepts",
+  "dimensions": "24.4x19.1x4.4 cm",
+  "avg_rating": null,
+  "price_to_customer": 55.99,
+  "cost_to_amazone": 22.4,
+  "type": "book",
+  "attributes": {
+    "author": "Abraham Silberschatz, Henry Korth, S. Sudarshan",
+    "publisher": "McGraw-Hill",
+    "year": 2019,
+    "isbn": "9780078022159"
+  },
+  "shipping_weight": "920g"
+},
+{
+  "_id": {
+    "$oid": "695830672268cda1ce73abc9"
+  },
+  "product_id": "PROD004",
+  "name": "The Thursday Murder Club",
+  "segment": "other",
+  "description": "Four septuagenarians in a retirement village solve murders",
+  "dimensions": "19.8x12.9x3.2 cm",
+  "avg_rating": null,
+  "price_to_customer": 8.99,
+  "cost_to_amazone": 3.6,
+  "type": "book",
+  "attributes": {
+    "author": "Richard Osman",
+    "publisher": "Penguin",
+    "year": 2020,
+    "isbn": "9780241425442"
+  },
+  "shipping_weight": "300g"
+},
+{
+  "_id": {
+    "$oid": "695830682268cda1ce73abca"
+  },
+  "product_id": "PROD005",
+  "name": "Python Crash Course, 3rd Edition",
+  "segment": "other",
+  "description": "A hands-on, project-based introduction to programming with Python",
+  "dimensions": "23.5x17.8x3.2 cm",
+  "avg_rating": 1,
+  "price_to_customer": 32.99,
+  "cost_to_amazone": 13.2,
+  "type": "book",
+  "attributes": {
+    "author": "Eric Matthes",
+    "publisher": "No Starch Press",
+    "year": 2023,
+    "isbn": "9781718502703"
+  },
+  "shipping_weight": "720g"
+},
+{
+  "_id": {
+    "$oid": "695830682268cda1ce73abcb"
+  },
+  "product_id": "PROD006",
+  "name": "Where the Crawdads Sing",
+  "segment": "other",
+  "description": "Marsh girl's coming-of-age story intertwined with a murder mystery",
+  "dimensions": "19.8x12.9x2.8 cm",
+  "avg_rating": null,
+  "price_to_customer": 8.99,
+  "cost_to_amazone": 3.6,
+  "type": "book",
+  "attributes": {
+    "author": "Delia Owens",
+    "publisher": "Corsair",
+    "year": 2018,
+    "isbn": "9781472154668"
+  },
+  "shipping_weight": "320g"
+},
+{
+  "_id": {
+    "$oid": "695830682268cda1ce73abcc"
+  },
+  "product_id": "PROD007",
+  "name": "The Pragmatic Programmer: 20th Anniversary Edition",
+  "segment": "other",
+  "description": "Your journey to mastery in software development",
+  "dimensions": "23x15x2 cm",
+  "avg_rating": null,
+  "price_to_customer": 39.99,
+  "cost_to_amazone": 16,
+  "type": "book",
+  "attributes": {
+    "author": "David Thomas, Andrew Hunt",
+    "publisher": "Addison-Wesley",
+    "year": 2019,
+    "isbn": "9780135957059"
+  },
+  "shipping_weight": "480g"
+},
+{
+  "_id": {
+    "$oid": "695830682268cda1ce73abcd"
+  },
+  "product_id": "PROD008",
+  "name": "Atomic Habits",
+  "segment": "other",
+  "description": "An Easy & Proven Way to Build Good Habits & Break Bad Ones",
+  "dimensions": "19.8x12.9x2.5 cm",
+  "avg_rating": 3,
+  "price_to_customer": 12.99,
+  "cost_to_amazone": 5.2,
+  "type": "book",
+  "attributes": {
+    "author": "James Clear",
+    "publisher": "Random House",
+    "year": 2018,
+    "isbn": "9781847941831"
+  },
+  "shipping_weight": "280g"
+},
+{
+  "_id": {
+    "$oid": "695830682268cda1ce73abce"
+  },
+  "product_id": "PROD009",
+  "name": "A Brief History of Time",
+  "segment": "other",
+  "description": "From the Big Bang to Black Holes",
+  "dimensions": "19.8x12.9x2.5 cm",
+  "avg_rating": null,
+  "price_to_customer": 9.99,
+  "cost_to_amazone": 4,
+  "type": "book",
+  "attributes": {
+    "author": "Stephen Hawking",
+    "publisher": "Bantam",
+    "year": 1988,
+    "isbn": "9780553175219"
+  },
+  "shipping_weight": "260g"
+},
+{
+  "_id": {
+    "$oid": "695830692268cda1ce73abcf"
+  },
+  "product_id": "PROD010",
+  "name": "Hands-On Machine Learning with Scikit-Learn, Keras, and TensorFlow",
+  "segment": "other",
+  "description": "Concepts, tools, and techniques to build intelligent systems",
+  "dimensions": "24x18x4 cm",
+  "avg_rating": null,
+  "price_to_customer": 44.99,
+  "cost_to_amazone": 18,
+  "type": "book",
+  "attributes": {
+    "author": "Aurélien Géron",
+    "publisher": "O'Reilly Media",
+    "year": 2022,
+    "isbn": "9781098125974"
+  },
+  "shipping_weight": "860g"
+},
+{
+  "_id": {
+    "$oid": "695830692268cda1ce73abd0"
+  },
+  "product_id": "PROD011",
+  "name": "The Lean Startup: How Constant Innovation Creates Radically Successful Businesses",
+  "segment": "other",
+  "description": "Innovate continuously and manage a startup",
+  "dimensions": "19.8x12.9x2.8 cm",
+  "avg_rating": null,
+  "price_to_customer": 14.99,
+  "cost_to_amazone": 6,
+  "type": "book",
+  "attributes": {
+    "author": "Eric Ries",
+    "publisher": "Penguin",
+    "year": 2011,
+    "isbn": "9780670921607"
+  },
+  "shipping_weight": "310g"
+},
+{
+  "_id": {
+    "$oid": "695830692268cda1ce73abd1"
+  },
+  "product_id": "PROD012",
+  "name": "Python for Data Analysis: Data Wrangling with pandas, NumPy, and Jupyter",
+  "segment": "other",
+  "description": "Complete guide to manipulating, processing, and visualizing data in Python",
+  "dimensions": "23.5x17.8x3 cm",
+  "avg_rating": null,
+  "price_to_customer": 42.99,
+  "cost_to_amazone": 16,
+  "type": "book",
+  "attributes": {
+    "author": "Wes McKinney",
+    "publisher": "O'Reilly Media",
+    "year": 2022,
+    "isbn": "9781098104030"
+  },
+  "shipping_weight": "680g"
+},
+{
+  "_id": {
+    "$oid": "695830692268cda1ce73abd2"
+  },
+  "product_id": "PROD013",
+  "name": "Sapiens: A Brief History of Humankind",
+  "segment": "other",
+  "description": "How Homo sapiens became Earth's dominant species",
+  "dimensions": "19.8x12.9x3.2 cm",
+  "avg_rating": null,
+  "price_to_customer": 10.99,
+  "cost_to_amazone": 4.4,
+  "type": "book",
+  "attributes": {
+    "author": "Yuval Noah Harari",
+    "publisher": "Vintage",
+    "year": 2014,
+    "isbn": "9780099590088"
+  },
+  "shipping_weight": "290g"
+},
+{
+  "_id": {
+    "$oid": "695830692268cda1ce73abd3"
+  },
+  "product_id": "PROD014",
+  "name": "Clean Code: A Handbook of Agile Software Craftsmanship",
+  "segment": "other",
+  "description": "Practical handbook for writing clean, maintainable code",
+  "dimensions": "23x15x2 cm",
+  "avg_rating": 1.5,
+  "price_to_customer": 37.99,
+  "cost_to_amazone": 15.2,
+  "type": "book",
+  "attributes": {
+    "author": "Robert C. Martin",
+    "publisher": "Pearson",
+    "year": 2008,
+    "isbn": "9780132350884"
+  },
+  "shipping_weight": "520g"
+},
+{
+  "_id": {
+    "$oid": "695830692268cda1ce73abd4"
+  },
+  "product_id": "PROD015",
+  "name": "You Don't Know JS Yet: Get Started",
+  "segment": "other",
+  "description": "Get started with the foundations of JavaScript",
+  "dimensions": "23x15x2 cm",
+  "avg_rating": null,
+  "price_to_customer": 29.99,
+  "cost_to_amazone": 12,
+  "type": "book",
+  "attributes": {
+    "author": "Kyle Simpson",
+    "publisher": "O'Reilly Media",
+    "year": 2020,
+    "isbn": "9781098119867"
+  },
+  "shipping_weight": "490g"
+},
+{
+  "_id": {
+    "$oid": "6958306a2268cda1ce73abd5"
+  },
+  "product_id": "PROD016",
+  "name": "The Midnight Library",
+  "segment": "other",
+  "description": "A novel about a library that contains books that let you experience the lives you could have lived",
+  "dimensions": "19.8x12.9x2.8 cm",
+  "avg_rating": null,
+  "price_to_customer": 8.99,
+  "cost_to_amazone": 3.6,
+  "type": "book",
+  "attributes": {
+    "author": "Matt Haig",
+    "publisher": "Canongate",
+    "year": 2020,
+    "isbn": "9781786892737"
+  },
+  "shipping_weight": "270g"
+},
+{
+  "_id": {
+    "$oid": "6958306a2268cda1ce73abd6"
+  },
+  "product_id": "PROD017",
+  "name": "Becoming",
+  "segment": "other",
+  "description": "The memoir by former First Lady of the United States Michelle Obama",
+  "dimensions": "24x16.2x3.8 cm",
+  "avg_rating": 4,
+  "price_to_customer": 25,
+  "cost_to_amazone": 15.2,
+  "type": "book",
+  "attributes": {
+    "author": "Michelle Obama",
+    "publisher": "Viking",
+    "year": 2018,
+    "isbn": "9780241334140"
+  },
+  "shipping_weight": "650g"
+},
+{
+  "_id": {
+    "$oid": "6958306a2268cda1ce73abd7"
+  },
+  "product_id": "PROD018",
+  "name": "The Web Application Hacker's Handbook",
+  "segment": "other",
+  "description": "Finding and exploiting security flaws",
+  "dimensions": "24x18x4 cm",
+  "avg_rating": null,
+  "price_to_customer": 55,
+  "cost_to_amazone": 38,
+  "type": "book",
+  "attributes": {
+    "author": "Dafydd Stuttard, Marcus Pinto",
+    "publisher": "Wiley",
+    "year": 2011,
+    "isbn": "9781118026472"
+  },
+  "shipping_weight": "850g"
+},
+{
+  "_id": {
+    "$oid": "6958306a2268cda1ce73abd8"
+  },
+  "product_id": "PROD019",
+  "name": "Pinch of Nom: 100 Slimming, Home-style Recipes",
+  "segment": "other",
+  "description": "UK's bestselling diet cookbook with healthy family recipes",
+  "dimensions": "24.6x18.9x2.5 cm",
+  "avg_rating": 2,
+  "price_to_customer": 14.99,
+  "cost_to_amazone": 8,
+  "type": "book",
+  "attributes": {
+    "author": "Kate Allinson, Kay Featherstone",
+    "publisher": "Bluebird",
+    "year": 2019,
+    "isbn": "9781529002711"
+  },
+  "shipping_weight": "620g"
+},
+{
+  "_id": {
+    "$oid": "6958306a2268cda1ce73abd9"
+  },
+  "product_id": "PROD020",
+  "name": "Lonely Planet Great Britain",
+  "segment": "other",
+  "description": "Comprehensive travel guide to England, Scotland and Wales",
+  "dimensions": "19.8x12.9x2.8 cm",
+  "avg_rating": 1,
+  "price_to_customer": 18.99,
+  "cost_to_amazone": 7.6,
+  "type": "book",
+  "attributes": {
+    "author": "Lonely Planet",
+    "publisher": "Lonely Planet",
+    "year": 2023,
+    "isbn": "9781838695041"
+  },
+  "shipping_weight": "410g"
+},
+{
+  "_id": {
+    "$oid": "6958306a2268cda1ce73abda"
+  },
+  "product_id": "PROD021",
+  "name": "Big Data: Principles and Best Practices",
+  "segment": "other",
+  "description": "Scalable, real-time data systems in practice",
+  "dimensions": "23x15x3 cm",
+  "avg_rating": null,
+  "price_to_customer": 37.99,
+  "cost_to_amazone": 15.2,
+  "type": "book",
+  "attributes": {
+    "author": "Nathan Marz, James Warren",
+    "publisher": "Manning",
+    "year": 2015,
+    "isbn": "9781617290343"
+  },
+  "shipping_weight": "530g"
+},
+{
+  "_id": {
+    "$oid": "6958306b2268cda1ce73abdb"
+  },
+  "product_id": "PROD022",
+  "name": "Pride and Prejudice",
+  "segment": "other",
+  "description": "Jane Austen's classic romantic novel",
+  "dimensions": "19.8x12.9x2.3 cm",
+  "avg_rating": 1,
+  "price_to_customer": 6.99,
+  "cost_to_amazone": 2.8,
+  "type": "book",
+  "attributes": {
+    "author": "Jane Austen",
+    "publisher": "Penguin Classics",
+    "year": 1813,
+    "isbn": "9780141439518"
+  },
+  "shipping_weight": "240g"
+},
+{
+  "_id": {
+    "$oid": "6958306b2268cda1ce73abdc"
+  },
+  "product_id": "PROD023",
+  "name": "The Gruffalo",
+  "segment": "other",
+  "description": "A mouse's walk through the woods turns into a hilarious, gripping adventure",
+  "dimensions": "28x22x0.5 cm",
+  "avg_rating": 3,
+  "price_to_customer": 6.99,
+  "cost_to_amazone": 2.8,
+  "type": "book",
+  "attributes": {
+    "author": "Julia Donaldson",
+    "publisher": "Macmillan Children's Books",
+    "year": 1999,
+    "isbn": "9780333710937"
+  },
+  "shipping_weight": "380g"
+},
+{
+  "_id": {
+    "$oid": "6958306b2268cda1ce73abdd"
+  },
+  "product_id": "PROD024",
+  "name": "Cloud Native Patterns: Designing Change-Tolerant Software",
+  "segment": "other",
+  "description": "Cloud-native architecture and patterns",
+  "dimensions": "23x15x2 cm",
+  "avg_rating": null,
+  "price_to_customer": 42.99,
+  "cost_to_amazone": 17.2,
+  "type": "book",
+  "attributes": {
+    "author": "Cornelia Davis",
+    "publisher": "Manning",
+    "year": 2019,
+    "isbn": "9781617294297"
+  },
+  "shipping_weight": "510g"
+},
+{
+  "_id": {
+    "$oid": "6958306b2268cda1ce73abde"
+  },
+  "product_id": "PROD025",
+  "name": "Thinking, Fast and Slow",
+  "segment": "other",
+  "description": "Groundbreaking tour of the mind and explains the two systems that drive the way we think",
+  "dimensions": "19.8x12.9x3.2 cm",
+  "avg_rating": 5,
+  "price_to_customer": 10.99,
+  "cost_to_amazone": 4.4,
+  "type": "book",
+  "attributes": {
+    "author": "Daniel Kahneman",
+    "publisher": "Penguin",
+    "year": 2011,
+    "isbn": "9780141033570"
+  },
+  "shipping_weight": "330g"
+},
+{
+  "_id": {
+    "$oid": "6958306b2268cda1ce73abdf"
+  },
+  "product_id": "PROD026",
+  "name": "The Sun and Her Flowers",
+  "segment": "other",
+  "description": "Collection of poetry about growth and healing",
+  "dimensions": "19.8x12.9x1.8 cm",
+  "avg_rating": null,
+  "price_to_customer": 9.99,
+  "cost_to_amazone": 4,
+  "type": "book",
+  "attributes": {
+    "author": "Rupi Kaur",
+    "publisher": "Simon & Schuster",
+    "year": 2017,
+    "isbn": "9781471165825"
+  },
+  "shipping_weight": "180g"
+},
+{
+  "_id": {
+    "$oid": "6958306b2268cda1ce73abe0"
+  },
+  "product_id": "PROD027",
+  "name": "The DevOps Handbook: How to Create World-Class Agility, Reliability, & Security",
+  "segment": "other",
+  "description": "Practical guide to DevOps transformation",
+  "dimensions": "24x18x3 cm",
+  "avg_rating": null,
+  "price_to_customer": 34.99,
+  "cost_to_amazone": 14,
+  "type": "book",
+  "attributes": {
+    "author": "Gene Kim, Jez Humble, Patrick Debois, John Willis",
+    "publisher": "IT Revolution Press",
+    "year": 2016,
+    "isbn": "9781942788003"
+  },
+  "shipping_weight": "720g"
+},
+{
+  "_id": {
+    "$oid": "6958306c2268cda1ce73abe1"
+  },
+  "product_id": "PROD028",
+  "name": "Normal People",
+  "segment": "other",
+  "description": "Connell and Marianne grow up in the same small town but their friendship changes both their lives",
+  "dimensions": "19.8x12.9x2.3 cm",
+  "avg_rating": 1,
+  "price_to_customer": 8.99,
+  "cost_to_amazone": 3.6,
+  "type": "book",
+  "attributes": {
+    "author": "Sally Rooney",
+    "publisher": "Faber & Faber",
+    "year": 2018,
+    "isbn": "9780571334650"
+  },
+  "shipping_weight": "250g"
+},
+{
+  "_id": {
+    "$oid": "6958306c2268cda1ce73abe2"
+  },
+  "product_id": "PROD029",
+  "name": "Ways of Seeing",
+  "segment": "other",
+  "description": "Classic book on art and perception",
+  "dimensions": "19.8x12.9x1.5 cm",
+  "avg_rating": null,
+  "price_to_customer": 9.99,
+  "cost_to_amazone": 4,
+  "type": "book",
+  "attributes": {
+    "author": "John Berger",
+    "publisher": "Penguin",
+    "year": 1972,
+    "isbn": "9780140135152"
+  },
+  "shipping_weight": "160g"
+},
+{
+  "_id": {
+    "$oid": "6958306c2268cda1ce73abe3"
+  },
+  "product_id": "PROD030",
+  "name": "Don't Make Me Think: A Common Sense Approach to Web Usability",
+  "segment": "other",
+  "description": "Web usability principles for designers and developers",
+  "dimensions": "23x15x2 cm",
+  "avg_rating": null,
+  "price_to_customer": 28.99,
+  "cost_to_amazone": 11.6,
+  "type": "book",
+  "attributes": {
+    "author": "Steve Krug",
+    "publisher": "New Riders",
+    "year": 2014,
+    "isbn": "9780321965516"
+  },
+  "shipping_weight": "420g"
+},
+{
+  "_id": {
+    "$oid": "6958306c2268cda1ce73abe4"
+  },
+  "product_id": "PROD031",
+  "name": "The Silent Patient",
+  "segment": "other",
+  "description": "Psychological thriller about a woman who shoots her husband and then stops speaking",
+  "dimensions": "19.8x12.9x2.8 cm",
+  "avg_rating": null,
+  "price_to_customer": 8.99,
+  "cost_to_amazone": 3.6,
+  "type": "book",
+  "attributes": {
+    "author": "Alex Michaelides",
+    "publisher": "Orion",
+    "year": 2019,
+    "isbn": "9781409181637"
+  },
+  "shipping_weight": "310g"
+},
+{
+  "_id": {
+    "$oid": "6958306c2268cda1ce73abe5"
+  },
+  "product_id": "PROD032",
+  "name": "Freakonomics: A Rogue Economist Explores the Hidden Side of Everything",
+  "segment": "other",
+  "description": "Economic analysis of everyday life",
+  "dimensions": "19.8x12.9x2.5 cm",
+  "avg_rating": 3,
+  "price_to_customer": 9.99,
+  "cost_to_amazone": 4,
+  "type": "book",
+  "attributes": {
+    "author": "Steven D. Levitt, Stephen J. Dubner",
+    "publisher": "Penguin",
+    "year": 2005,
+    "isbn": "9780141019017"
+  },
+  "shipping_weight": "280g"
+},
+{
+  "_id": {
+    "$oid": "6958306d2268cda1ce73abe6"
+  },
+  "product_id": "PROD033",
+  "name": "Meditations",
+  "segment": "other",
+  "description": "Personal writings by Roman Emperor Marcus Aurelius",
+  "dimensions": "19.8x12.9x2.2 cm",
+  "avg_rating": null,
+  "price_to_customer": 7.99,
+  "cost_to_amazone": 3.2,
+  "type": "book",
+  "attributes": {
+    "author": "Marcus Aurelius",
+    "publisher": "Penguin Classics",
+    "year": 180,
+    "isbn": "9780140449334"
+  },
+  "shipping_weight": "220g"
+},
+{
+  "_id": {
+    "$oid": "6958306d2268cda1ce73abe7"
+  },
+  "product_id": "PROD034",
+  "name": "Why We Sleep: The New Science of Sleep and Dreams",
+  "segment": "other",
+  "description": "Groundbreaking exploration of sleep and its impact on our lives",
+  "dimensions": "19.8x12.9x3.2 cm",
+  "avg_rating": null,
+  "price_to_customer": 10.99,
+  "cost_to_amazone": 4.4,
+  "type": "book",
+  "attributes": {
+    "author": "Matthew Walker",
+    "publisher": "Penguin",
+    "year": 2017,
+    "isbn": "9780141983769"
+  },
+  "shipping_weight": "340g"
+},
+{
+  "_id": {
+    "$oid": "6958306d2268cda1ce73abe8"
+  },
+  "product_id": "PROD035",
+  "name": "The Hidden Life of Trees: What They Feel, How They Communicate",
+  "segment": "other",
+  "description": "Fascinating insights into the world of trees",
+  "dimensions": "19.8x12.9x2.5 cm",
+  "avg_rating": null,
+  "price_to_customer": 9.99,
+  "cost_to_amazone": 4,
+  "type": "book",
+  "attributes": {
+    "author": "Peter Wohlleben",
+    "publisher": "William Collins",
+    "year": 2015,
+    "isbn": "9780008218430"
+  },
+  "shipping_weight": "270g"
+},
+{
+  "_id": {
+    "$oid": "6958306d2268cda1ce73abe9"
+  },
+  "product_id": "PROD036",
+  "name": "Introduction to Algorithms, 4th Edition",
+  "segment": "other",
+  "description": "Comprehensive coverage of modern algorithms",
+  "dimensions": "24x18x5 cm",
+  "avg_rating": null,
+  "price_to_customer": 79.99,
+  "cost_to_amazone": 32,
+  "type": "book",
+  "attributes": {
+    "author": "Thomas H. Cormen, Charles E. Leiserson, Ronald L. Rivest, Clifford Stein",
+    "publisher": "MIT Press",
+    "year": 2022,
+    "isbn": "9780262046305"
+  },
+  "shipping_weight": "1.2kg"
+},
+{
+  "_id": {
+    "$oid": "6958306d2268cda1ce73abea"
+  },
+  "product_id": "PROD037",
+  "name": "The Da Vinci Code",
+  "segment": "other",
+  "description": "Mystery thriller novel by Dan Brown",
+  "dimensions": "19.8x12.9x3.5 cm",
+  "avg_rating": 2.5,
+  "price_to_customer": 8.99,
+  "cost_to_amazone": 3.6,
+  "type": "book",
+  "attributes": {
+    "author": "Dan Brown",
+    "publisher": "Corgi",
+    "year": 2003,
+    "isbn": "9780552149518"
+  },
+  "shipping_weight": "520g"
+},
+{
+  "_id": {
+    "$oid": "6958306d2268cda1ce73abeb"
+  },
+  "product_id": "PROD038",
+  "name": "The Structure and Interpretation of Computer Programs",
+  "segment": "other",
+  "description": "Classic computer science textbook",
+  "dimensions": "23x15x3 cm",
+  "avg_rating": null,
+  "price_to_customer": 45.99,
+  "cost_to_amazone": 18.4,
+  "type": "book",
+  "attributes": {
+    "author": "Harold Abelson, Gerald Jay Sussman, Julie Sussman",
+    "publisher": "MIT Press",
+    "year": 1996,
+    "isbn": "9780262510875"
+  },
+  "shipping_weight": "640g"
+},
+{
+  "_id": {
+    "$oid": "6958306e2268cda1ce73abec"
+  },
+  "product_id": "PROD039",
+  "name": "The Girl on the Train",
+  "segment": "other",
+  "description": "Psychological thriller novel",
+  "dimensions": "19.8x12.9x2.8 cm",
+  "avg_rating": null,
+  "price_to_customer": 8.99,
+  "cost_to_amazone": 3.6,
+  "type": "book",
+  "attributes": {
+    "author": "Paula Hawkins",
+    "publisher": "Transworld",
+    "year": 2015,
+    "isbn": "9780857522313"
+  },
+  "shipping_weight": "290g"
+},
+{
+  "_id": {
+    "$oid": "6958306e2268cda1ce73abed"
+  },
+  "product_id": "PROD040",
+  "name": "Computer Networks, 6th Edition",
+  "segment": "other",
+  "description": "Comprehensive textbook on computer networking",
+  "dimensions": "24x18x4 cm",
+  "avg_rating": null,
+  "price_to_customer": 52.99,
+  "cost_to_amazone": 21.2,
+  "type": "book",
+  "attributes": {
+    "author": "Andrew S. Tanenbaum, Nick Feamster, David Wetherall",
+    "publisher": "Pearson",
+    "year": 2021,
+    "isbn": "9780137523214"
+  },
+  "shipping_weight": "890g"
+},
+{
+  "_id": {
+    "$oid": "6958306e2268cda1ce73abee"
+  },
+  "product_id": "PROD041",
+  "name": "The Lord of the Rings",
+  "segment": "other",
+  "description": "Epic high fantasy novel",
+  "dimensions": "19.8x12.9x5.5 cm",
+  "avg_rating": null,
+  "price_to_customer": 14.99,
+  "cost_to_amazone": 6,
+  "type": "book",
+  "attributes": {
+    "author": "J.R.R. Tolkien",
+    "publisher": "HarperCollins",
+    "year": 1954,
+    "isbn": "9780007488308"
+  },
+  "shipping_weight": "680g"
+},
+{
+  "_id": {
+    "$oid": "6958306e2268cda1ce73abef"
+  },
+  "product_id": "PROD042",
+  "name": "Artificial Intelligence: A Modern Approach, 4th Edition",
+  "segment": "other",
+  "description": "Leading textbook in artificial intelligence",
+  "dimensions": "24x18x4 cm",
+  "avg_rating": null,
+  "price_to_customer": 64.99,
+  "cost_to_amazone": 26,
+  "type": "book",
+  "attributes": {
+    "author": "Stuart Russell, Peter Norvig",
+    "publisher": "Pearson",
+    "year": 2020,
+    "isbn": "9780134610993"
+  },
+  "shipping_weight": "940g"
+},
+{
+  "_id": {
+    "$oid": "6958306e2268cda1ce73abf0"
+  },
+  "product_id": "PROD043",
+  "name": "The Great Gatsby",
+  "segment": "other",
+  "description": "Classic American novel of the Jazz Age",
+  "dimensions": "19.8x12.9x1.8 cm",
+  "avg_rating": null,
+  "price_to_customer": 7.99,
+  "cost_to_amazone": 3.2,
+  "type": "book",
+  "attributes": {
+    "author": "F. Scott Fitzgerald",
+    "publisher": "Penguin Classics",
+    "year": 1925,
+    "isbn": "9780141182636"
+  },
+  "shipping_weight": "210g"
+},
+{
+  "_id": {
+    "$oid": "6958306f2268cda1ce73abf1"
+  },
+  "product_id": "PROD044",
+  "name": "Data Science for Business: What You Need to Know About Data Mining and Data-Analytic Thinking",
+  "segment": "other",
+  "description": "Fundamental principles of data science",
+  "dimensions": "23x15x2 cm",
+  "avg_rating": 2,
+  "price_to_customer": 34.99,
+  "cost_to_amazone": 14,
+  "type": "book",
+  "attributes": {
+    "author": "Foster Provost, Tom Fawcett",
+    "publisher": "O'Reilly Media",
+    "year": 2013,
+    "isbn": "9781449361327"
+  },
+  "shipping_weight": "500g"
+},
+{
+  "_id": {
+    "$oid": "6958306f2268cda1ce73abf2"
+  },
+  "product_id": "PROD045",
+  "name": "The Boy, the Mole, the Fox and the Horse",
+  "segment": "other",
+  "description": "Illustrated book about friendship and life",
+  "dimensions": "20x15x2 cm",
+  "avg_rating": null,
+  "price_to_customer": 14.99,
+  "cost_to_amazone": 6,
+  "type": "book",
+  "attributes": {
+    "author": "Charlie Mackesy",
+    "publisher": "Ebury Press",
+    "year": 2019,
+    "isbn": "9781529105100"
+  },
+  "shipping_weight": "420g"
+},
+{
+  "_id": {
+    "$oid": "6958306f2268cda1ce73abf3"
+  },
+  "product_id": "PROD046",
+  "name": "Operating System Concepts, 10th Edition",
+  "segment": "other",
+  "description": "Comprehensive operating systems textbook",
+  "dimensions": "24x18x4 cm",
+  "avg_rating": null,
+  "price_to_customer": 58.99,
+  "cost_to_amazone": 23.6,
+  "type": "book",
+  "attributes": {
+    "author": "Abraham Silberschatz, Peter B. Galvin, Greg Gagne",
+    "publisher": "Wiley",
+    "year": 2018,
+    "isbn": "9781119320913"
+  },
+  "shipping_weight": "910g"
+},
+{
+  "_id": {
+    "$oid": "6958306f2268cda1ce73abf4"
+  },
+  "product_id": "PROD047",
+  "name": "The Alchemist",
+  "segment": "other",
+  "description": "Philosophical novel about a shepherd's journey",
+  "dimensions": "19.8x12.9x1.8 cm",
+  "avg_rating": 4,
+  "price_to_customer": 9.99,
+  "cost_to_amazone": 4,
+  "type": "book",
+  "attributes": {
+    "author": "Paulo Coelho",
+    "publisher": "HarperCollins",
+    "year": 1988,
+    "isbn": "9780061122415"
+  },
+  "shipping_weight": "190g"
+},
+{
+  "_id": {
+    "$oid": "6958306f2268cda1ce73abf5"
+  },
+  "product_id": "PROD048",
+  "name": "Deep Learning with Python, 2nd Edition",
+  "segment": "other",
+  "description": "Practical guide to deep learning using Python and Keras",
+  "dimensions": "23x15x2 cm",
+  "avg_rating": null,
+  "price_to_customer": 41.99,
+  "cost_to_amazone": 16.8,
+  "type": "book",
+  "attributes": {
+    "author": "François Chollet",
+    "publisher": "Manning",
+    "year": 2021,
+    "isbn": "9781617296864"
+  },
+  "shipping_weight": "540g"
+},
+{
+  "_id": {
+    "$oid": "6958306f2268cda1ce73abf6"
+  },
+  "product_id": "PROD049",
+  "name": "Life of Pi",
+  "segment": "other",
+  "description": "Novel about a boy stranded on a lifeboat with a Bengal tiger",
+  "dimensions": "19.8x12.9x2.8 cm",
+  "avg_rating": null,
+  "price_to_customer": 8.99,
+  "cost_to_amazone": 3.6,
+  "type": "book",
+  "attributes": {
+    "author": "Yann Martel",
+    "publisher": "Canongate",
+    "year": 2001,
+    "isbn": "9781841953922"
+  },
+  "shipping_weight": "300g"
+},
+{
+  "_id": {
+    "$oid": "695830702268cda1ce73abf7"
+  },
+  "product_id": "PROD050",
+  "name": "Data Structures and Algorithms in Python",
+  "segment": "other",
+  "description": "Comprehensive guide to data structures and algorithms using Python",
+  "dimensions": "24x18x3 cm",
+  "avg_rating": null,
+  "price_to_customer": 47.99,
+  "cost_to_amazone": 22.2,
+  "type": "book",
+  "attributes": {
+    "author": "Michael T. Goodrich, Roberto Tamassia, Michael H. Goldwasser",
+    "publisher": "Wiley",
+    "year": 2013,
+    "isbn": "9781118290279"
+  },
+  "shipping_weight": "760g"
+},
+{
+  "_id": {
+    "$oid": "6959a58d74f20ff39270107c"
+  },
+  "product_id": "PROD106",
+  "name": "OnePlus 12",
+  "segment": "other",
+  "description": "High-performance OnePlus flagship",
+  "dimensions": "16.4x7.5x0.88 cm",
+  "avg_rating": null,
+  "price_to_customer": 799.99,
+  "cost_to_amazone": 550,
+  "type": "mobile_phone",
+  "attributes": {
+    "brand": "OnePlus",
+    "model": "OnePlus 12",
+    "color": "Silky Black"
+  },
+  "features": [
+    "5G",
+    "Fast charging",
+    "Triple camera"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6959a58d74f20ff39270107d"
+  },
+  "product_id": "PROD107",
+  "name": "Xiaomi 13 Pro",
+  "segment": "other",
+  "description": "Premium Xiaomi smartphone",
+  "dimensions": "16.3x7.5x0.84 cm",
+  "avg_rating": 1,
+  "price_to_customer": 749.99,
+  "cost_to_amazone": 520,
+  "type": "mobile_phone",
+  "attributes": {
+    "brand": "Xiaomi",
+    "model": "13 Pro",
+    "color": "Ceramic Black"
+  },
+  "features": [
+    "5G",
+    "Leica camera",
+    "AMOLED display"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6959a58d74f20ff392701079"
+  },
+  "product_id": "PROD103",
+  "name": "Samsung Galaxy S23 Ultra",
+  "segment": "other",
+  "description": "Premium Samsung smartphone with S Pen",
+  "dimensions": "16.3x7.8x0.89 cm",
+  "avg_rating": 2,
+  "price_to_customer": 1199.99,
+  "cost_to_amazone": 820,
+  "type": "mobile_phone",
+  "attributes": {
+    "brand": "Samsung",
+    "model": "Galaxy S23 Ultra",
+    "color": "Green"
+  },
+  "features": [
+    "5G",
+    "S Pen support",
+    "Quad camera"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6959a58d74f20ff392701077"
+  },
+  "product_id": "PROD101",
+  "name": "iPhone 15 Pro",
+  "segment": "other",
+  "description": "Latest Apple smartphone",
+  "dimensions": "14.6x7.1x0.8 cm",
+  "avg_rating": null,
+  "price_to_customer": 999.99,
+  "cost_to_amazone": 650,
+  "type": "mobile_phone",
+  "attributes": {
+    "brand": "Apple",
+    "model": "iPhone 15 Pro",
+    "color": "Natural Titanium"
+  },
+  "features": [
+    "5G",
+    "Promotion display",
+    "Triple camera"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6959a58d74f20ff39270107f"
+  },
+  "product_id": "PROD109",
+  "name": "Motorola Edge 40 Pro",
+  "segment": "other",
+  "description": "Motorola premium smartphone",
+  "dimensions": "16.1x7.4x0.86 cm",
+  "avg_rating": null,
+  "price_to_customer": 699.99,
+  "cost_to_amazone": 490,
+  "type": "mobile_phone",
+  "attributes": {
+    "brand": "Motorola",
+    "model": "Edge 40 Pro",
+    "color": "Interstellar Black"
+  },
+  "features": [
+    "5G",
+    "144Hz display",
+    "Triple camera"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6959a58d74f20ff392701078"
+  },
+  "product_id": "PROD102",
+  "name": "Samsung Galaxy S23",
+  "segment": "other",
+  "description": "Flagship Samsung smartphone",
+  "dimensions": "14.6x7.1x0.76 cm",
+  "avg_rating": null,
+  "price_to_customer": 899.99,
+  "cost_to_amazone": 600,
+  "type": "mobile_phone",
+  "attributes": {
+    "brand": "Samsung",
+    "model": "Galaxy S23",
+    "color": "Phantom Black"
+  },
+  "features": [
+    "5G",
+    "AMOLED display",
+    "Triple camera"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6959a58d74f20ff39270107e"
+  },
+  "product_id": "PROD108",
+  "name": "Sony Xperia 1 V",
+  "segment": "other",
+  "description": "Sony flagship with cinematic display",
+  "dimensions": "16.5x7.1x0.82 cm",
+  "avg_rating": null,
+  "price_to_customer": 1099.99,
+  "cost_to_amazone": 780,
+  "type": "mobile_phone",
+  "attributes": {
+    "brand": "Sony",
+    "model": "Xperia 1 V",
+    "color": "Black"
+  },
+  "features": [
+    "5G",
+    "4K OLED display",
+    "Pro camera"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6959a58d74f20ff392701080"
+  },
+  "product_id": "PROD110",
+  "name": "Nothing Phone (2)",
+  "segment": "other",
+  "description": "Minimalist design smartphone",
+  "dimensions": "16.2x7.6x0.85 cm",
+  "avg_rating": null,
+  "price_to_customer": 599.99,
+  "cost_to_amazone": 420,
+  "type": "mobile_phone",
+  "attributes": {
+    "brand": "Nothing",
+    "model": "Phone (2)",
+    "color": "White"
+  },
+  "features": [
+    "5G",
+    "Glyph interface",
+    "Dual camera"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6959a58d74f20ff39270107b"
+  },
+  "product_id": "PROD105",
+  "name": "Google Pixel 8 Pro",
+  "segment": "other",
+  "description": "Premium Pixel with advanced camera",
+  "dimensions": "16.2x7.6x0.88 cm",
+  "avg_rating": 4,
+  "price_to_customer": 999.99,
+  "cost_to_amazone": 700,
+  "type": "mobile_phone",
+  "attributes": {
+    "brand": "Google",
+    "model": "Pixel 8 Pro",
+    "color": "Porcelain"
+  },
+  "features": [
+    "5G",
+    "LTPO display",
+    "Triple camera"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6959a58d74f20ff39270107a"
+  },
+  "product_id": "PROD104",
+  "name": "Google Pixel 8",
+  "segment": "other",
+  "description": "Google smartphone with clean Android",
+  "dimensions": "15.1x7.1x0.85 cm",
+  "avg_rating": 4,
+  "price_to_customer": 699.99,
+  "cost_to_amazone": 480,
+  "type": "mobile_phone",
+  "attributes": {
+    "brand": "Google",
+    "model": "Pixel 8",
+    "color": "Obsidian"
+  },
+  "features": [
+    "5G",
+    "Tensor chip",
+    "Advanced camera"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6959a5e074f20ff392701085"
+  },
+  "product_id": "PROD114",
+  "name": "Xiaomi Redmi Note 13 Pro",
+  "segment": "other",
+  "description": "Value-for-money smartphone",
+  "dimensions": "16.1x7.4x0.82 cm",
+  "avg_rating": 3.5,
+  "price_to_customer": 399.99,
+  "cost_to_amazone": 270,
+  "type": "mobile_phone",
+  "attributes": {
+    "brand": "Xiaomi",
+    "model": "Redmi Note 13 Pro",
+    "color": "Midnight Black"
+  },
+  "features": [
+    "5G",
+    "120Hz display",
+    "Triple camera"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6959a5e074f20ff392701089"
+  },
+  "product_id": "PROD118",
+  "name": "Samsung Galaxy S24",
+  "segment": "other",
+  "description": "Next-generation Samsung flagship",
+  "dimensions": "14.7x7.0x0.78 cm",
+  "avg_rating": null,
+  "price_to_customer": 949.99,
+  "cost_to_amazone": 670,
+  "type": "mobile_phone",
+  "attributes": {
+    "brand": "Samsung",
+    "model": "Galaxy S24",
+    "color": "Onyx Black"
+  },
+  "features": [
+    "5G",
+    "Dynamic AMOLED",
+    "AI camera"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6959a5e074f20ff392701092"
+  },
+  "product_id": "PROD127",
+  "name": "OnePlus Open",
+  "segment": "other",
+  "description": "OnePlus foldable smartphone",
+  "dimensions": "15.3x14.3x0.59 cm",
+  "avg_rating": null,
+  "price_to_customer": 1699.99,
+  "cost_to_amazone": 1200,
+  "type": "mobile_phone",
+  "attributes": {
+    "brand": "OnePlus",
+    "model": "Open",
+    "color": "Emerald Dusk"
+  },
+  "features": [
+    "5G",
+    "Foldable display",
+    "Fast charging"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6959a5e074f20ff392701094"
+  },
+  "product_id": "PROD129",
+  "name": "Sony Xperia 5 V",
+  "segment": "other",
+  "description": "Compact Sony flagship phone",
+  "dimensions": "15.4x6.8x0.82 cm",
+  "avg_rating": null,
+  "price_to_customer": 999.99,
+  "cost_to_amazone": 720,
+  "type": "mobile_phone",
+  "attributes": {
+    "brand": "Sony",
+    "model": "Xperia 5 V",
+    "color": "Blue"
+  },
+  "features": [
+    "5G",
+    "OLED display",
+    "Pro camera"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6959a5e074f20ff39270108c"
+  },
+  "product_id": "PROD121",
+  "name": "Apple iPhone 14 Plus",
+  "segment": "other",
+  "description": "Large-display Apple smartphone",
+  "dimensions": "16.1x7.8x0.78 cm",
+  "avg_rating": null,
+  "price_to_customer": 899.99,
+  "cost_to_amazone": 620,
+  "type": "mobile_phone",
+  "attributes": {
+    "brand": "Apple",
+    "model": "iPhone 14 Plus",
+    "color": "Blue"
+  },
+  "features": [
+    "5G",
+    "Face ID",
+    "Large display"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6959a5e074f20ff392701090"
+  },
+  "product_id": "PROD125",
+  "name": "Samsung Galaxy Z Flip 5",
+  "segment": "other",
+  "description": "Compact foldable smartphone",
+  "dimensions": "16.5x7.1x0.69 cm",
+  "avg_rating": null,
+  "price_to_customer": 999.99,
+  "cost_to_amazone": 720,
+  "type": "mobile_phone",
+  "attributes": {
+    "brand": "Samsung",
+    "model": "Galaxy Z Flip 5",
+    "color": "Mint"
+  },
+  "features": [
+    "5G",
+    "Foldable design",
+    "Flex mode"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6959a5e074f20ff392701082"
+  },
+  "product_id": "PROD111",
+  "name": "Samsung Galaxy A54",
+  "segment": "other",
+  "description": "Mid-range Samsung smartphone",
+  "dimensions": "15.8x7.7x0.82 cm",
+  "avg_rating": null,
+  "price_to_customer": 449.99,
+  "cost_to_amazone": 300,
+  "type": "mobile_phone",
+  "attributes": {
+    "brand": "Samsung",
+    "model": "Galaxy A54",
+    "color": "Awesome Lime"
+  },
+  "features": [
+    "5G",
+    "Super AMOLED",
+    "Triple camera"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6959a5e074f20ff39270108d"
+  },
+  "product_id": "PROD122",
+  "name": "Apple iPhone 13",
+  "segment": "other",
+  "description": "Popular Apple smartphone",
+  "dimensions": "14.7x7.1x0.76 cm",
+  "avg_rating": null,
+  "price_to_customer": 699.99,
+  "cost_to_amazone": 500,
+  "type": "mobile_phone",
+  "attributes": {
+    "brand": "Apple",
+    "model": "iPhone 13",
+    "color": "Starlight"
+  },
+  "features": [
+    "5G",
+    "A15 Bionic",
+    "Dual camera"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6959a5e074f20ff39270108e"
+  },
+  "product_id": "PROD123",
+  "name": "Apple iPhone SE (2022)",
+  "segment": "other",
+  "description": "Compact Apple smartphone",
+  "dimensions": "13.8x6.7x0.73 cm",
+  "avg_rating": null,
+  "price_to_customer": 429.99,
+  "cost_to_amazone": 300,
+  "type": "mobile_phone",
+  "attributes": {
+    "brand": "Apple",
+    "model": "iPhone SE (2022)",
+    "color": "Red"
+  },
+  "features": [
+    "5G",
+    "Touch ID",
+    "Compact design"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6959a5e074f20ff39270108a"
+  },
+  "product_id": "PROD119",
+  "name": "Samsung Galaxy S24 Ultra",
+  "segment": "other",
+  "description": "Ultra-premium Samsung smartphone",
+  "dimensions": "16.4x7.9x0.86 cm",
+  "avg_rating": null,
+  "price_to_customer": 1299.99,
+  "cost_to_amazone": 900,
+  "type": "mobile_phone",
+  "attributes": {
+    "brand": "Samsung",
+    "model": "Galaxy S24 Ultra",
+    "color": "Titanium Gray"
+  },
+  "features": [
+    "5G",
+    "S Pen support",
+    "Quad camera"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6959a5e074f20ff39270108f"
+  },
+  "product_id": "PROD124",
+  "name": "Google Pixel Fold",
+  "segment": "other",
+  "description": "Google foldable smartphone",
+  "dimensions": "15.9x13.9x0.56 cm",
+  "avg_rating": null,
+  "price_to_customer": 1799.99,
+  "cost_to_amazone": 1300,
+  "type": "mobile_phone",
+  "attributes": {
+    "brand": "Google",
+    "model": "Pixel Fold",
+    "color": "Obsidian"
+  },
+  "features": [
+    "5G",
+    "Foldable display",
+    "Advanced camera"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6959a5e074f20ff392701093"
+  },
+  "product_id": "PROD128",
+  "name": "Xiaomi Mix Fold 3",
+  "segment": "other",
+  "description": "Premium Xiaomi foldable phone",
+  "dimensions": "16.1x14.3x0.51 cm",
+  "avg_rating": null,
+  "price_to_customer": 1599.99,
+  "cost_to_amazone": 1150,
+  "type": "mobile_phone",
+  "attributes": {
+    "brand": "Xiaomi",
+    "model": "Mix Fold 3",
+    "color": "Black"
+  },
+  "features": [
+    "5G",
+    "Foldable AMOLED",
+    "Leica camera"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6959a5e074f20ff392701086"
+  },
+  "product_id": "PROD115",
+  "name": "Samsung Galaxy A15",
+  "segment": "other",
+  "description": "Entry-level Samsung smartphone",
+  "dimensions": "16.0x7.6x0.85 cm",
+  "avg_rating": null,
+  "price_to_customer": 199.99,
+  "cost_to_amazone": 140,
+  "type": "mobile_phone",
+  "attributes": {
+    "brand": "Samsung",
+    "model": "Galaxy A15",
+    "color": "Blue Black"
+  },
+  "features": [
+    "4G LTE",
+    "Large display",
+    "Dual camera"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6959a5e074f20ff392701087"
+  },
+  "product_id": "PROD116",
+  "name": "Nokia G42",
+  "segment": "other",
+  "description": "Reliable Nokia smartphone",
+  "dimensions": "16.5x7.6x0.89 cm",
+  "avg_rating": null,
+  "price_to_customer": 229.99,
+  "cost_to_amazone": 160,
+  "type": "mobile_phone",
+  "attributes": {
+    "brand": "Nokia",
+    "model": "G42",
+    "color": "So Grey"
+  },
+  "features": [
+    "5G",
+    "Repairable design",
+    "Long battery life"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6959a5e074f20ff392701088"
+  },
+  "product_id": "PROD117",
+  "name": "Motorola G54",
+  "segment": "other",
+  "description": "Affordable Motorola smartphone",
+  "dimensions": "16.1x7.4x0.82 cm",
+  "avg_rating": 3,
+  "price_to_customer": 249.99,
+  "cost_to_amazone": 170,
+  "type": "mobile_phone",
+  "attributes": {
+    "brand": "Motorola",
+    "model": "G54",
+    "color": "Midnight Blue"
+  },
+  "features": [
+    "5G",
+    "Stereo speakers",
+    "Large battery"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6959a5e074f20ff392701095"
+  },
+  "product_id": "PROD130",
+  "name": "Asus ROG Phone 7",
+  "segment": "other",
+  "description": "Gaming-focused smartphone",
+  "dimensions": "17.3x7.7x1.0 cm",
+  "avg_rating": null,
+  "price_to_customer": 999.99,
+  "cost_to_amazone": 740,
+  "type": "mobile_phone",
+  "attributes": {
+    "brand": "Asus",
+    "model": "ROG Phone 7",
+    "color": "Storm White"
+  },
+  "features": [
+    "5G",
+    "Gaming triggers",
+    "High refresh rate"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6959a5e074f20ff392701084"
+  },
+  "product_id": "PROD113",
+  "name": "OnePlus Nord 3",
+  "segment": "other",
+  "description": "Performance-focused mid-range phone",
+  "dimensions": "16.3x7.5x0.86 cm",
+  "avg_rating": 2,
+  "price_to_customer": 449.99,
+  "cost_to_amazone": 310,
+  "type": "mobile_phone",
+  "attributes": {
+    "brand": "OnePlus",
+    "model": "Nord 3",
+    "color": "Tempest Gray"
+  },
+  "features": [
+    "5G",
+    "Fast charging",
+    "Triple camera"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6959a5e074f20ff392701091"
+  },
+  "product_id": "PROD126",
+  "name": "Samsung Galaxy Z Fold 5",
+  "segment": "other",
+  "description": "Premium foldable smartphone",
+  "dimensions": "15.4x13.0x0.67 cm",
+  "avg_rating": null,
+  "price_to_customer": 1799.99,
+  "cost_to_amazone": 1250,
+  "type": "mobile_phone",
+  "attributes": {
+    "brand": "Samsung",
+    "model": "Galaxy Z Fold 5",
+    "color": "Phantom Black"
+  },
+  "features": [
+    "5G",
+    "Foldable display",
+    "Multi-tasking"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6959a5e074f20ff39270108b"
+  },
+  "product_id": "PROD120",
+  "name": "Apple iPhone 14",
+  "segment": "other",
+  "description": "Apple smartphone with A15 chip",
+  "dimensions": "14.7x7.1x0.78 cm",
+  "avg_rating": 3,
+  "price_to_customer": 799.99,
+  "cost_to_amazone": 560,
+  "type": "mobile_phone",
+  "attributes": {
+    "brand": "Apple",
+    "model": "iPhone 14",
+    "color": "Midnight"
+  },
+  "features": [
+    "5G",
+    "Face ID",
+    "Dual camera"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6959a5e074f20ff392701083"
+  },
+  "product_id": "PROD112",
+  "name": "Google Pixel 7a",
+  "segment": "other",
+  "description": "Affordable Pixel smartphone",
+  "dimensions": "15.2x7.2x0.9 cm",
+  "avg_rating": null,
+  "price_to_customer": 499.99,
+  "cost_to_amazone": 340,
+  "type": "mobile_phone",
+  "attributes": {
+    "brand": "Google",
+    "model": "Pixel 7a",
+    "color": "Charcoal"
+  },
+  "features": [
+    "5G",
+    "Tensor chip",
+    "Night Sight"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6959a62874f20ff3927010a3"
+  },
+  "product_id": "PROD143",
+  "name": "Tecno Phantom V Flip",
+  "segment": "other",
+  "description": "Affordable foldable smartphone",
+  "dimensions": "16.8x7.4x0.69 cm",
+  "avg_rating": 4,
+  "price_to_customer": 699.99,
+  "cost_to_amazone": 520,
+  "type": "mobile_phone",
+  "attributes": {
+    "brand": "Tecno",
+    "model": "Phantom V Flip",
+    "color": "Mystic Dawn"
+  },
+  "features": [
+    "5G",
+    "Foldable design",
+    "Dual camera"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6959a62874f20ff39270109e"
+  },
+  "product_id": "PROD138",
+  "name": "Samsung Galaxy A34",
+  "segment": "other",
+  "description": "Affordable Samsung smartphone",
+  "dimensions": "16.1x7.8x0.82 cm",
+  "avg_rating": null,
+  "price_to_customer": 349.99,
+  "cost_to_amazone": 240,
+  "type": "mobile_phone",
+  "attributes": {
+    "brand": "Samsung",
+    "model": "Galaxy A34",
+    "color": "Awesome Silver"
+  },
+  "features": [
+    "5G",
+    "Super AMOLED",
+    "Large battery"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6959a62874f20ff3927010a0"
+  },
+  "product_id": "PROD140",
+  "name": "Xiaomi Poco F5",
+  "segment": "other",
+  "description": "Performance-focused Poco smartphone",
+  "dimensions": "16.1x7.5x0.79 cm",
+  "avg_rating": null,
+  "price_to_customer": 399.99,
+  "cost_to_amazone": 290,
+  "type": "mobile_phone",
+  "attributes": {
+    "brand": "Xiaomi",
+    "model": "Poco F5",
+    "color": "Carbon Black"
+  },
+  "features": [
+    "5G",
+    "High refresh rate",
+    "Fast charging"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6959a62874f20ff3927010a2"
+  },
+  "product_id": "PROD142",
+  "name": "Infinix Zero 30",
+  "segment": "other",
+  "description": "Budget smartphone with strong camera",
+  "dimensions": "16.4x7.5x0.79 cm",
+  "avg_rating": null,
+  "price_to_customer": 279.99,
+  "cost_to_amazone": 200,
+  "type": "mobile_phone",
+  "attributes": {
+    "brand": "Infinix",
+    "model": "Zero 30",
+    "color": "Rome Green"
+  },
+  "features": [
+    "5G",
+    "50MP selfie camera",
+    "AMOLED display"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6959a62874f20ff392701099"
+  },
+  "product_id": "PROD133",
+  "name": "Oppo Find X6 Pro",
+  "segment": "other",
+  "description": "Premium Oppo smartphone",
+  "dimensions": "16.4x7.5x0.89 cm",
+  "avg_rating": 3,
+  "price_to_customer": 999.99,
+  "cost_to_amazone": 710,
+  "type": "mobile_phone",
+  "attributes": {
+    "brand": "Oppo",
+    "model": "Find X6 Pro",
+    "color": "Brown"
+  },
+  "features": [
+    "5G",
+    "Hasselblad camera",
+    "AMOLED display"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6959a62874f20ff3927010a4"
+  },
+  "product_id": "PROD144",
+  "name": "Samsung Galaxy M34",
+  "segment": "other",
+  "description": "Battery-focused Samsung smartphone",
+  "dimensions": "16.4x7.7x0.91 cm",
+  "avg_rating": 3.5,
+  "price_to_customer": 279.99,
+  "cost_to_amazone": 200,
+  "type": "mobile_phone",
+  "attributes": {
+    "brand": "Samsung",
+    "model": "Galaxy M34",
+    "color": "Waterfall Blue"
+  },
+  "features": [
+    "5G",
+    "6000mAh battery",
+    "Super AMOLED"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6959a62874f20ff392701098"
+  },
+  "product_id": "PROD132",
+  "name": "Realme GT 5 Pro",
+  "segment": "other",
+  "description": "Performance-focused Realme flagship",
+  "dimensions": "16.3x7.5x0.88 cm",
+  "avg_rating": null,
+  "price_to_customer": 649.99,
+  "cost_to_amazone": 470,
+  "type": "mobile_phone",
+  "attributes": {
+    "brand": "Realme",
+    "model": "GT 5 Pro",
+    "color": "Red Rock"
+  },
+  "features": [
+    "5G",
+    "Fast charging",
+    "Triple camera"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6959a62874f20ff39270109c"
+  },
+  "product_id": "PROD136",
+  "name": "Huawei P60 Pro",
+  "segment": "other",
+  "description": "High-end Huawei smartphone",
+  "dimensions": "16.1x7.4x0.82 cm",
+  "avg_rating": null,
+  "price_to_customer": 500.99,
+  "cost_to_amazone": 300,
+  "type": "mobile_phone",
+  "attributes": {
+    "brand": "Huawei",
+    "model": "P60 Pro",
+    "color": "Pearl White"
+  },
+  "features": [
+    "Advanced camera",
+    "OLED display",
+    "Fast charging"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6959a62874f20ff3927010a9"
+  },
+  "product_id": "PROD149",
+  "name": "Google Pixel 6a",
+  "segment": "other",
+  "description": "Compact Pixel smartphone",
+  "dimensions": "15.2x7.1x0.89 cm",
+  "avg_rating": 4,
+  "price_to_customer": 399.99,
+  "cost_to_amazone": 290,
+  "type": "mobile_phone",
+  "attributes": {
+    "brand": "Google",
+    "model": "Pixel 6a",
+    "color": "Sage"
+  },
+  "features": [
+    "5G",
+    "Tensor chip",
+    "Night Sight"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6959a62874f20ff39270109a"
+  },
+  "product_id": "PROD134",
+  "name": "Vivo X100 Pro",
+  "segment": "other",
+  "description": "Camera-focused Vivo smartphone",
+  "dimensions": "16.4x7.6x0.89 cm",
+  "avg_rating": null,
+  "price_to_customer": 899.99,
+  "cost_to_amazone": 650,
+  "type": "mobile_phone",
+  "attributes": {
+    "brand": "Vivo",
+    "model": "X100 Pro",
+    "color": "Asteroid Black"
+  },
+  "features": [
+    "5G",
+    "ZEISS optics",
+    "Fast charging"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6959a62874f20ff392701097"
+  },
+  "product_id": "PROD131",
+  "name": "Asus Zenfone 10",
+  "segment": "other",
+  "description": "Compact Android flagship smartphone",
+  "dimensions": "14.6x6.8x0.94 cm",
+  "avg_rating": null,
+  "price_to_customer": 699.99,
+  "cost_to_amazone": 510,
+  "type": "mobile_phone",
+  "attributes": {
+    "brand": "Asus",
+    "model": "Zenfone 10",
+    "color": "Midnight Black"
+  },
+  "features": [
+    "5G",
+    "Compact size",
+    "AMOLED display"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6959a62874f20ff39270109f"
+  },
+  "product_id": "PROD139",
+  "name": "Samsung Galaxy A24",
+  "segment": "other",
+  "description": "Entry-level Samsung smartphone",
+  "dimensions": "16.2x7.7x0.84 cm",
+  "avg_rating": null,
+  "price_to_customer": 249.99,
+  "cost_to_amazone": 180,
+  "type": "mobile_phone",
+  "attributes": {
+    "brand": "Samsung",
+    "model": "Galaxy A24",
+    "color": "Black"
+  },
+  "features": [
+    "4G LTE",
+    "Large display",
+    "Triple camera"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6959a62874f20ff3927010a7"
+  },
+  "product_id": "PROD147",
+  "name": "Fairphone 5",
+  "segment": "other",
+  "description": "Sustainable and repairable smartphone",
+  "dimensions": "16.2x7.5x1.0 cm",
+  "avg_rating": 2,
+  "price_to_customer": 699.99,
+  "cost_to_amazone": 520,
+  "type": "mobile_phone",
+  "attributes": {
+    "brand": "Fairphone",
+    "model": "Fairphone 5",
+    "color": "Matte Black"
+  },
+  "features": [
+    "5G",
+    "Modular design",
+    "Long software support"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6959a62874f20ff3927010a1"
+  },
+  "product_id": "PROD141",
+  "name": "Xiaomi Poco X6 Pro",
+  "segment": "other",
+  "description": "Value performance smartphone",
+  "dimensions": "16.0x7.4x0.84 cm",
+  "avg_rating": 3,
+  "price_to_customer": 329.99,
+  "cost_to_amazone": 240,
+  "type": "mobile_phone",
+  "attributes": {
+    "brand": "Xiaomi",
+    "model": "Poco X6 Pro",
+    "color": "Yellow"
+  },
+  "features": [
+    "5G",
+    "AMOLED display",
+    "Fast charging"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6959a62874f20ff3927010a5"
+  },
+  "product_id": "PROD145",
+  "name": "Motorola Edge 30 Neo",
+  "segment": "other",
+  "description": "Compact Motorola smartphone",
+  "dimensions": "15.2x7.2x0.76 cm",
+  "avg_rating": null,
+  "price_to_customer": 349.99,
+  "cost_to_amazone": 250,
+  "type": "mobile_phone",
+  "attributes": {
+    "brand": "Motorola",
+    "model": "Edge 30 Neo",
+    "color": "Ice Palace"
+  },
+  "features": [
+    "5G",
+    "OLED display",
+    "Fast charging"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6959a62874f20ff3927010aa"
+  },
+  "product_id": "PROD150",
+  "name": "OnePlus 11R",
+  "segment": "other",
+  "description": "Performance-oriented OnePlus smartphone",
+  "dimensions": "16.3x7.5x0.84 cm",
+  "avg_rating": null,
+  "price_to_customer": 549.99,
+  "cost_to_amazone": 400,
+  "type": "mobile_phone",
+  "attributes": {
+    "brand": "OnePlus",
+    "model": "11R",
+    "color": "Galactic Silver"
+  },
+  "features": [
+    "5G",
+    "Fast charging",
+    "AMOLED display"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6959a62874f20ff39270109d"
+  },
+  "product_id": "PROD137",
+  "name": "Huawei Mate 60 Pro",
+  "segment": "other",
+  "description": "Premium Huawei flagship smartphone",
+  "dimensions": "16.3x7.9x0.86 cm",
+  "avg_rating": null,
+  "price_to_customer": 1099.99,
+  "cost_to_amazone": 780,
+  "type": "mobile_phone",
+  "attributes": {
+    "brand": "Huawei",
+    "model": "Mate 60 Pro",
+    "color": "Black"
+  },
+  "features": [
+    "Satellite messaging",
+    "Triple camera",
+    "Large display"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6959a62874f20ff3927010a6"
+  },
+  "product_id": "PROD146",
+  "name": "Sony Xperia 10 V",
+  "segment": "other",
+  "description": "Lightweight Sony smartphone",
+  "dimensions": "15.5x6.8x0.8 cm",
+  "avg_rating": null,
+  "price_to_customer": 449.99,
+  "cost_to_amazone": 320,
+  "type": "mobile_phone",
+  "attributes": {
+    "brand": "Sony",
+    "model": "Xperia 10 V",
+    "color": "Lavender"
+  },
+  "features": [
+    "5G",
+    "OLED display",
+    "Lightweight design"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6959a62874f20ff39270109b"
+  },
+  "product_id": "PROD135",
+  "name": "Honor Magic5 Pro",
+  "segment": "other",
+  "description": "Premium Honor smartphone",
+  "dimensions": "16.3x7.6x0.88 cm",
+  "avg_rating": 3,
+  "price_to_customer": 899.99,
+  "cost_to_amazone": 640,
+  "type": "mobile_phone",
+  "attributes": {
+    "brand": "Honor",
+    "model": "Magic5 Pro",
+    "color": "Meadow Green"
+  },
+  "features": [
+    "5G",
+    "Quad camera",
+    "Curved display"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6959a62874f20ff3927010a8"
+  },
+  "product_id": "PROD148",
+  "name": "Samsung Galaxy S21 FE",
+  "segment": "other",
+  "description": "Fan edition Samsung smartphone",
+  "dimensions": "15.5x7.4x0.79 cm",
+  "avg_rating": null,
+  "price_to_customer": 599.99,
+  "cost_to_amazone": 430,
+  "type": "mobile_phone",
+  "attributes": {
+    "brand": "Samsung",
+    "model": "Galaxy S21 FE",
+    "color": "Olive"
+  },
+  "features": [
+    "5G",
+    "AMOLED display",
+    "Triple camera"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6959ae054eb2be5e6d04f13d"
+  },
+  "product_id": "PROD067",
+  "name": "The Eminem Show",
+  "segment": "other",
+  "description": "Rap album by Eminem",
+  "dimensions": "14x12x1 cm",
+  "shipping_weight": "120 g",
+  "avg_rating": 1,
+  "price_to_customer": 12.99,
+  "cost_to_amazone": 6.3,
+  "type": "cd",
+  "attributes": {
+    "artist": "Eminem",
+    "number_of_tracks": 20,
+    "total_playing_time": "77 minutes",
+    "publisher": "Aftermath Records"
+  }
+},
+{
+  "_id": {
+    "$oid": "6959ae054eb2be5e6d04f142"
+  },
+  "product_id": "PROD072",
+  "name": "Born This Way",
+  "segment": "other",
+  "description": "Pop album by Lady Gaga",
+  "dimensions": "14x12x1 cm",
+  "shipping_weight": "115 g",
+  "avg_rating": null,
+  "price_to_customer": 11.99,
+  "cost_to_amazone": 5.9,
+  "type": "cd",
+  "attributes": {
+    "artist": "Lady Gaga",
+    "number_of_tracks": 14,
+    "total_playing_time": "61 minutes",
+    "publisher": "Interscope Records"
+  }
+},
+{
+  "_id": {
+    "$oid": "6959ae054eb2be5e6d04f131"
+  },
+  "product_id": "PROD055",
+  "name": "Hotel California",
+  "segment": "other",
+  "description": "Classic rock album by Eagles",
+  "dimensions": "14x12x1 cm",
+  "shipping_weight": "109 g",
+  "avg_rating": null,
+  "price_to_customer": 13.29,
+  "cost_to_amazone": 6.6,
+  "type": "cd",
+  "attributes": {
+    "artist": "Eagles",
+    "number_of_tracks": 9,
+    "total_playing_time": "44 minutes",
+    "publisher": "Asylum Records"
+  }
+},
+{
+  "_id": {
+    "$oid": "6959ae054eb2be5e6d04f132"
+  },
+  "product_id": "PROD056",
+  "name": "Nevermind",
+  "segment": "other",
+  "description": "Grunge-defining album by Nirvana",
+  "dimensions": "14x12x1 cm",
+  "shipping_weight": "103 g",
+  "avg_rating": 5,
+  "price_to_customer": 11.99,
+  "cost_to_amazone": 5.9,
+  "type": "cd",
+  "attributes": {
+    "artist": "Nirvana",
+    "number_of_tracks": 13,
+    "total_playing_time": "49 minutes",
+    "publisher": "DGC Records"
+  }
+},
+{
+  "_id": {
+    "$oid": "6959ae054eb2be5e6d04f13f"
+  },
+  "product_id": "PROD069",
+  "name": "Random Access Memories",
+  "segment": "other",
+  "description": "Electronic album by Daft Punk",
+  "dimensions": "14x12x1 cm",
+  "shipping_weight": "122 g",
+  "avg_rating": null,
+  "price_to_customer": 14.49,
+  "cost_to_amazone": 7,
+  "type": "cd",
+  "attributes": {
+    "artist": "Daft Punk",
+    "number_of_tracks": 13,
+    "total_playing_time": "74 minutes",
+    "publisher": "Columbia Records"
+  }
+},
+{
+  "_id": {
+    "$oid": "6959ae054eb2be5e6d04f140"
+  },
+  "product_id": "PROD070",
+  "name": "After Hours",
+  "segment": "other",
+  "description": "R&B album by The Weeknd",
+  "dimensions": "14x12x1 cm",
+  "shipping_weight": "112 g",
+  "avg_rating": null,
+  "price_to_customer": 12.29,
+  "cost_to_amazone": 6.1,
+  "type": "cd",
+  "attributes": {
+    "artist": "The Weeknd",
+    "number_of_tracks": 14,
+    "total_playing_time": "56 minutes",
+    "publisher": "XO Records"
+  }
+},
+{
+  "_id": {
+    "$oid": "6959ae054eb2be5e6d04f144"
+  },
+  "product_id": "PROD074",
+  "name": "In the Lonely Hour",
+  "segment": "other",
+  "description": "Soul-pop album by Sam Smith",
+  "dimensions": "14x12x1 cm",
+  "shipping_weight": "101 g",
+  "avg_rating": null,
+  "price_to_customer": 11.79,
+  "cost_to_amazone": 5.7,
+  "type": "cd",
+  "attributes": {
+    "artist": "Sam Smith",
+    "number_of_tracks": 10,
+    "total_playing_time": "38 minutes",
+    "publisher": "Capitol Records"
+  }
+},
+{
+  "_id": {
+    "$oid": "6959ae054eb2be5e6d04f150"
+  },
+  "product_id": "PROD086",
+  "name": "American Idiot",
+  "segment": "other",
+  "description": "Punk rock album by Green Day",
+  "dimensions": "14x12x1 cm",
+  "shipping_weight": "115 g",
+  "avg_rating": 3,
+  "price_to_customer": 13.49,
+  "cost_to_amazone": 6.6,
+  "type": "cd",
+  "attributes": {
+    "artist": "Green Day",
+    "number_of_tracks": 13,
+    "total_playing_time": "57 minutes",
+    "publisher": "Reprise Records"
+  }
+},
+{
+  "_id": {
+    "$oid": "6959ae054eb2be5e6d04f154"
+  },
+  "product_id": "PROD090",
+  "name": "Appetite for Destruction",
+  "segment": "other",
+  "description": "Debut album by Guns N' Roses",
+  "dimensions": "14x12x1 cm",
+  "shipping_weight": "118 g",
+  "avg_rating": 2,
+  "price_to_customer": 13.99,
+  "cost_to_amazone": 6.9,
+  "type": "cd",
+  "attributes": {
+    "artist": "Guns N' Roses",
+    "number_of_tracks": 12,
+    "total_playing_time": "54 minutes",
+    "publisher": "Geffen Records"
+  }
+},
+{
+  "_id": {
+    "$oid": "6959ae054eb2be5e6d04f158"
+  },
+  "product_id": "PROD094",
+  "name": "Confessions",
+  "segment": "other",
+  "description": "R&B album by Usher",
+  "dimensions": "14x12x1 cm",
+  "shipping_weight": "112 g",
+  "avg_rating": 4,
+  "price_to_customer": 12.29,
+  "cost_to_amazone": 6,
+  "type": "cd",
+  "attributes": {
+    "artist": "Usher",
+    "number_of_tracks": 17,
+    "total_playing_time": "56 minutes",
+    "publisher": "Arista Records"
+  }
+},
+{
+  "_id": {
+    "$oid": "6959ae054eb2be5e6d04f15c"
+  },
+  "product_id": "PROD098",
+  "name": "True",
+  "segment": "other",
+  "description": "Electronic album by Avicii",
+  "dimensions": "14x12x1 cm",
+  "shipping_weight": "104 g",
+  "avg_rating": 3,
+  "price_to_customer": 12.49,
+  "cost_to_amazone": 6.1,
+  "type": "cd",
+  "attributes": {
+    "artist": "Avicii",
+    "number_of_tracks": 10,
+    "total_playing_time": "41 minutes",
+    "publisher": "Island Records"
+  }
+},
+{
+  "_id": {
+    "$oid": "6959ae054eb2be5e6d04f141"
+  },
+  "product_id": "PROD071",
+  "name": "Good Kid, M.A.A.D City",
+  "segment": "other",
+  "description": "Concept hip-hop album by Kendrick Lamar",
+  "dimensions": "14x12x1 cm",
+  "shipping_weight": "118 g",
+  "avg_rating": null,
+  "price_to_customer": 13.99,
+  "cost_to_amazone": 6.9,
+  "type": "cd",
+  "attributes": {
+    "artist": "Kendrick Lamar",
+    "number_of_tracks": 12,
+    "total_playing_time": "68 minutes",
+    "publisher": "Top Dawg Entertainment"
+  }
+},
+{
+  "_id": {
+    "$oid": "6959ae054eb2be5e6d04f156"
+  },
+  "product_id": "PROD092",
+  "name": "The Blueprint",
+  "segment": "other",
+  "description": "Influential hip-hop album by Jay-Z",
+  "dimensions": "14x12x1 cm",
+  "shipping_weight": "113 g",
+  "avg_rating": null,
+  "price_to_customer": 12.99,
+  "cost_to_amazone": 6.3,
+  "type": "cd",
+  "attributes": {
+    "artist": "Jay-Z",
+    "number_of_tracks": 13,
+    "total_playing_time": "63 minutes",
+    "publisher": "Roc-A-Fella Records"
+  }
+},
+{
+  "_id": {
+    "$oid": "6959ae054eb2be5e6d04f138"
+  },
+  "product_id": "PROD062",
+  "name": "The Joshua Tree",
+  "segment": "other",
+  "description": "Rock album by U2",
+  "dimensions": "14x12x1 cm",
+  "shipping_weight": "107 g",
+  "avg_rating": null,
+  "price_to_customer": 12.49,
+  "cost_to_amazone": 6,
+  "type": "cd",
+  "attributes": {
+    "artist": "U2",
+    "number_of_tracks": 11,
+    "total_playing_time": "50 minutes",
+    "publisher": "Island Records"
+  }
+},
+{
+  "_id": {
+    "$oid": "6959ae054eb2be5e6d04f13a"
+  },
+  "product_id": "PROD064",
+  "name": "1989",
+  "segment": "other",
+  "description": "Pop album by Taylor Swift",
+  "dimensions": "14x12x1 cm",
+  "shipping_weight": "102 g",
+  "avg_rating": null,
+  "price_to_customer": 11.99,
+  "cost_to_amazone": 5.8,
+  "type": "cd",
+  "attributes": {
+    "artist": "Taylor Swift",
+    "number_of_tracks": 13,
+    "total_playing_time": "49 minutes",
+    "publisher": "Big Machine Records"
+  }
+},
+{
+  "_id": {
+    "$oid": "6959ae054eb2be5e6d04f157"
+  },
+  "product_id": "PROD093",
+  "name": "Ten",
+  "segment": "other",
+  "description": "Grunge debut album by Pearl Jam",
+  "dimensions": "14x12x1 cm",
+  "shipping_weight": "110 g",
+  "avg_rating": null,
+  "price_to_customer": 12.99,
+  "cost_to_amazone": 6.4,
+  "type": "cd",
+  "attributes": {
+    "artist": "Pearl Jam",
+    "number_of_tracks": 11,
+    "total_playing_time": "53 minutes",
+    "publisher": "Epic Records"
+  }
+},
+{
+  "_id": {
+    "$oid": "6959ae054eb2be5e6d04f159"
+  },
+  "product_id": "PROD095",
+  "name": "Dangerous",
+  "segment": "other",
+  "description": "Pop album by Michael Jackson",
+  "dimensions": "14x12x1 cm",
+  "shipping_weight": "118 g",
+  "avg_rating": 4,
+  "price_to_customer": 13.49,
+  "cost_to_amazone": 6.8,
+  "type": "cd",
+  "attributes": {
+    "artist": "Michael Jackson",
+    "number_of_tracks": 14,
+    "total_playing_time": "77 minutes",
+    "publisher": "Epic Records"
+  }
+},
+{
+  "_id": {
+    "$oid": "6959ae054eb2be5e6d04f15e"
+  },
+  "product_id": "PROD100",
+  "name": "A Night at the Opera",
+  "segment": "other",
+  "description": "Classic album featuring Bohemian Rhapsody",
+  "dimensions": "14x12x1 cm",
+  "shipping_weight": "112 g",
+  "avg_rating": null,
+  "price_to_customer": 13.99,
+  "cost_to_amazone": 6.7,
+  "type": "cd",
+  "attributes": {
+    "artist": "Queen",
+    "number_of_tracks": 12,
+    "total_playing_time": "43 minutes",
+    "publisher": "EMI Records"
+  }
+},
+{
+  "_id": {
+    "$oid": "6959ae054eb2be5e6d04f12f"
+  },
+  "product_id": "PROD053",
+  "name": "Thriller",
+  "segment": "other",
+  "description": "Best-selling pop album by Michael Jackson",
+  "dimensions": "14x12x1 cm",
+  "shipping_weight": "112 g",
+  "avg_rating": null,
+  "price_to_customer": 14.99,
+  "cost_to_amazone": 7.2,
+  "type": "cd",
+  "attributes": {
+    "artist": "Michael Jackson",
+    "number_of_tracks": 9,
+    "total_playing_time": "42 minutes",
+    "publisher": "Epic Records"
+  }
+},
+{
+  "_id": {
+    "$oid": "6959ae054eb2be5e6d04f153"
+  },
+  "product_id": "PROD089",
+  "name": "1984",
+  "segment": "other",
+  "description": "Hard rock album by Van Halen",
+  "dimensions": "14x12x1 cm",
+  "shipping_weight": "104 g",
+  "avg_rating": null,
+  "price_to_customer": 12.49,
+  "cost_to_amazone": 6.1,
+  "type": "cd",
+  "attributes": {
+    "artist": "Van Halen",
+    "number_of_tracks": 9,
+    "total_playing_time": "34 minutes",
+    "publisher": "Warner Bros"
+  }
+},
+{
+  "_id": {
+    "$oid": "6959ae054eb2be5e6d04f14f"
+  },
+  "product_id": "PROD085",
+  "name": "Melodrama",
+  "segment": "other",
+  "description": "Electropop album by Lorde",
+  "dimensions": "14x12x1 cm",
+  "shipping_weight": "108 g",
+  "avg_rating": null,
+  "price_to_customer": 12.99,
+  "cost_to_amazone": 6.3,
+  "type": "cd",
+  "attributes": {
+    "artist": "Lorde",
+    "number_of_tracks": 11,
+    "total_playing_time": "40 minutes",
+    "publisher": "Republic Records"
+  }
+},
+{
+  "_id": {
+    "$oid": "6959ae054eb2be5e6d04f139"
+  },
+  "product_id": "PROD063",
+  "name": "Purple Rain",
+  "segment": "other",
+  "description": "Soundtrack album by Prince",
+  "dimensions": "14x12x1 cm",
+  "shipping_weight": "109 g",
+  "avg_rating": 3.33,
+  "price_to_customer": 13.59,
+  "cost_to_amazone": 6.7,
+  "type": "cd",
+  "attributes": {
+    "artist": "Prince",
+    "number_of_tracks": 9,
+    "total_playing_time": "44 minutes",
+    "publisher": "Warner Bros"
+  }
+},
+{
+  "_id": {
+    "$oid": "6959ae054eb2be5e6d04f13e"
+  },
+  "product_id": "PROD068",
+  "name": "Future Nostalgia",
+  "segment": "other",
+  "description": "Dance-pop album by Dua Lipa",
+  "dimensions": "14x12x1 cm",
+  "shipping_weight": "100 g",
+  "avg_rating": null,
+  "price_to_customer": 11.49,
+  "cost_to_amazone": 5.6,
+  "type": "cd",
+  "attributes": {
+    "artist": "Dua Lipa",
+    "number_of_tracks": 11,
+    "total_playing_time": "37 minutes",
+    "publisher": "Warner Records"
+  }
+},
+{
+  "_id": {
+    "$oid": "6959ae054eb2be5e6d04f14b"
+  },
+  "product_id": "PROD081",
+  "name": "Parachutes",
+  "segment": "other",
+  "description": "Debut album by Coldplay",
+  "dimensions": "14x12x1 cm",
+  "shipping_weight": "101 g",
+  "avg_rating": 4,
+  "price_to_customer": 11.49,
+  "cost_to_amazone": 5.6,
+  "type": "cd",
+  "attributes": {
+    "artist": "Coldplay",
+    "number_of_tracks": 10,
+    "total_playing_time": "41 minutes",
+    "publisher": "Parlophone"
+  }
+},
+{
+  "_id": {
+    "$oid": "6959ae054eb2be5e6d04f15b"
+  },
+  "product_id": "PROD097",
+  "name": "The College Dropout",
+  "segment": "other",
+  "description": "Debut album by Kanye West",
+  "dimensions": "14x12x1 cm",
+  "shipping_weight": "121 g",
+  "avg_rating": null,
+  "price_to_customer": 13.29,
+  "cost_to_amazone": 6.6,
+  "type": "cd",
+  "attributes": {
+    "artist": "Kanye West",
+    "number_of_tracks": 21,
+    "total_playing_time": "76 minutes",
+    "publisher": "Def Jam"
+  }
+},
+{
+  "_id": {
+    "$oid": "6959ae054eb2be5e6d04f12e"
+  },
+  "product_id": "PROD052",
+  "name": "Abbey Road",
+  "segment": "other",
+  "description": "Iconic rock album by The Beatles",
+  "dimensions": "14x12x1 cm",
+  "shipping_weight": "105 g",
+  "avg_rating": null,
+  "price_to_customer": 13.49,
+  "cost_to_amazone": 6.8,
+  "type": "cd",
+  "attributes": {
+    "artist": "The Beatles",
+    "number_of_tracks": 17,
+    "total_playing_time": "47 minutes",
+    "publisher": "Apple Records"
+  }
+},
+{
+  "_id": {
+    "$oid": "6959ae054eb2be5e6d04f145"
+  },
+  "product_id": "PROD075",
+  "name": "Continuum",
+  "segment": "other",
+  "description": "Blues-rock album by John Mayer",
+  "dimensions": "14x12x1 cm",
+  "shipping_weight": "109 g",
+  "avg_rating": null,
+  "price_to_customer": 12.29,
+  "cost_to_amazone": 6.1,
+  "type": "cd",
+  "attributes": {
+    "artist": "John Mayer",
+    "number_of_tracks": 12,
+    "total_playing_time": "49 minutes",
+    "publisher": "Columbia Records"
+  }
+},
+{
+  "_id": {
+    "$oid": "6959ae054eb2be5e6d04f149"
+  },
+  "product_id": "PROD079",
+  "name": "Graduation",
+  "segment": "other",
+  "description": "Hip-hop album by Kanye West",
+  "dimensions": "14x12x1 cm",
+  "shipping_weight": "111 g",
+  "avg_rating": null,
+  "price_to_customer": 12.49,
+  "cost_to_amazone": 6.2,
+  "type": "cd",
+  "attributes": {
+    "artist": "Kanye West",
+    "number_of_tracks": 13,
+    "total_playing_time": "51 minutes",
+    "publisher": "Def Jam"
+  }
+},
+{
+  "_id": {
+    "$oid": "6959ae054eb2be5e6d04f14c"
+  },
+  "product_id": "PROD082",
+  "name": "X",
+  "segment": "other",
+  "description": "Pop album by Ed Sheeran",
+  "dimensions": "14x12x1 cm",
+  "shipping_weight": "104 g",
+  "avg_rating": null,
+  "price_to_customer": 11.99,
+  "cost_to_amazone": 5.9,
+  "type": "cd",
+  "attributes": {
+    "artist": "Ed Sheeran",
+    "number_of_tracks": 12,
+    "total_playing_time": "47 minutes",
+    "publisher": "Asylum Records"
+  }
+},
+{
+  "_id": {
+    "$oid": "6959ae054eb2be5e6d04f14e"
+  },
+  "product_id": "PROD084",
+  "name": "Scorpion",
+  "segment": "other",
+  "description": "Double album by Drake",
+  "dimensions": "14x12x1 cm",
+  "shipping_weight": "135 g",
+  "avg_rating": null,
+  "price_to_customer": 13.49,
+  "cost_to_amazone": 6.7,
+  "type": "cd",
+  "attributes": {
+    "artist": "Drake",
+    "number_of_tracks": 25,
+    "total_playing_time": "90 minutes",
+    "publisher": "Cash Money Records"
+  }
+},
+{
+  "_id": {
+    "$oid": "6959ae054eb2be5e6d04f15a"
+  },
+  "product_id": "PROD096",
+  "name": "Dark Horse",
+  "segment": "other",
+  "description": "Pop album by Katy Perry",
+  "dimensions": "14x12x1 cm",
+  "shipping_weight": "105 g",
+  "avg_rating": null,
+  "price_to_customer": 11.49,
+  "cost_to_amazone": 5.6,
+  "type": "cd",
+  "attributes": {
+    "artist": "Katy Perry",
+    "number_of_tracks": 12,
+    "total_playing_time": "46 minutes",
+    "publisher": "Capitol Records"
+  }
+},
+{
+  "_id": {
+    "$oid": "6959ae054eb2be5e6d04f152"
+  },
+  "product_id": "PROD088",
+  "name": "Astroworld",
+  "segment": "other",
+  "description": "Trap album by Travis Scott",
+  "dimensions": "14x12x1 cm",
+  "shipping_weight": "120 g",
+  "avg_rating": null,
+  "price_to_customer": 12.99,
+  "cost_to_amazone": 6.2,
+  "type": "cd",
+  "attributes": {
+    "artist": "Travis Scott",
+    "number_of_tracks": 17,
+    "total_playing_time": "58 minutes",
+    "publisher": "Epic Records"
+  }
+},
+{
+  "_id": {
+    "$oid": "6959ae054eb2be5e6d04f134"
+  },
+  "product_id": "PROD058",
+  "name": "Rumours",
+  "segment": "other",
+  "description": "Soft rock album by Fleetwood Mac",
+  "dimensions": "14x12x1 cm",
+  "shipping_weight": "106 g",
+  "avg_rating": 2,
+  "price_to_customer": 13.99,
+  "cost_to_amazone": 6.9,
+  "type": "cd",
+  "attributes": {
+    "artist": "Fleetwood Mac",
+    "number_of_tracks": 11,
+    "total_playing_time": "39 minutes",
+    "publisher": "Warner Bros"
+  }
+},
+{
+  "_id": {
+    "$oid": "6959ae054eb2be5e6d04f13c"
+  },
+  "product_id": "PROD066",
+  "name": "DAMN.",
+  "segment": "other",
+  "description": "Hip-hop album by Kendrick Lamar",
+  "dimensions": "14x12x1 cm",
+  "shipping_weight": "111 g",
+  "avg_rating": 3,
+  "price_to_customer": 13.49,
+  "cost_to_amazone": 6.6,
+  "type": "cd",
+  "attributes": {
+    "artist": "Kendrick Lamar",
+    "number_of_tracks": 14,
+    "total_playing_time": "55 minutes",
+    "publisher": "Top Dawg Entertainment"
+  }
+},
+{
+  "_id": {
+    "$oid": "6959ae054eb2be5e6d04f15d"
+  },
+  "product_id": "PROD099",
+  "name": "Legend",
+  "segment": "other",
+  "description": "Greatest hits album by Bob Marley",
+  "dimensions": "14x12x1 cm",
+  "shipping_weight": "113 g",
+  "avg_rating": 1,
+  "price_to_customer": 13.99,
+  "cost_to_amazone": 6.9,
+  "type": "cd",
+  "attributes": {
+    "artist": "Bob Marley",
+    "number_of_tracks": 14,
+    "total_playing_time": "50 minutes",
+    "publisher": "Island Records"
+  }
+},
+{
+  "_id": {
+    "$oid": "6959ae054eb2be5e6d04f130"
+  },
+  "product_id": "PROD054",
+  "name": "Back in Black",
+  "segment": "other",
+  "description": "Hard rock album by AC/DC",
+  "dimensions": "14x12x1 cm",
+  "shipping_weight": "104 g",
+  "avg_rating": 1,
+  "price_to_customer": 12.49,
+  "cost_to_amazone": 6.1,
+  "type": "cd",
+  "attributes": {
+    "artist": "AC/DC",
+    "number_of_tracks": 10,
+    "total_playing_time": "41 minutes",
+    "publisher": "Atlantic Records"
+  }
+},
+{
+  "_id": {
+    "$oid": "6959ae054eb2be5e6d04f135"
+  },
+  "product_id": "PROD059",
+  "name": "Born to Run",
+  "segment": "other",
+  "description": "Breakthrough album by Bruce Springsteen",
+  "dimensions": "14x12x1 cm",
+  "shipping_weight": "101 g",
+  "avg_rating": 5,
+  "price_to_customer": 11.49,
+  "cost_to_amazone": 5.7,
+  "type": "cd",
+  "attributes": {
+    "artist": "Bruce Springsteen",
+    "number_of_tracks": 8,
+    "total_playing_time": "39 minutes",
+    "publisher": "Columbia Records"
+  }
+},
+{
+  "_id": {
+    "$oid": "6959ae054eb2be5e6d04f148"
+  },
+  "product_id": "PROD078",
+  "name": "21",
+  "segment": "other",
+  "description": "Soul album by Adele",
+  "dimensions": "14x12x1 cm",
+  "shipping_weight": "106 g",
+  "avg_rating": null,
+  "price_to_customer": 13.99,
+  "cost_to_amazone": 6.9,
+  "type": "cd",
+  "attributes": {
+    "artist": "Adele",
+    "number_of_tracks": 11,
+    "total_playing_time": "48 minutes",
+    "publisher": "XL Recordings"
+  }
+},
+{
+  "_id": {
+    "$oid": "6959ae054eb2be5e6d04f14a"
+  },
+  "product_id": "PROD080",
+  "name": "Hybrid Theory",
+  "segment": "other",
+  "description": "Nu metal album by Linkin Park",
+  "dimensions": "14x12x1 cm",
+  "shipping_weight": "103 g",
+  "avg_rating": 2,
+  "price_to_customer": 12.29,
+  "cost_to_amazone": 6.1,
+  "type": "cd",
+  "attributes": {
+    "artist": "Linkin Park",
+    "number_of_tracks": 12,
+    "total_playing_time": "37 minutes",
+    "publisher": "Warner Bros"
+  }
+},
+{
+  "_id": {
+    "$oid": "6959ae054eb2be5e6d04f14d"
+  },
+  "product_id": "PROD083",
+  "name": "Divide",
+  "segment": "other",
+  "description": "Chart-topping album by Ed Sheeran",
+  "dimensions": "14x12x1 cm",
+  "shipping_weight": "110 g",
+  "avg_rating": null,
+  "price_to_customer": 12.49,
+  "cost_to_amazone": 6.1,
+  "type": "cd",
+  "attributes": {
+    "artist": "Ed Sheeran",
+    "number_of_tracks": 16,
+    "total_playing_time": "59 minutes",
+    "publisher": "Asylum Records"
+  }
+},
+{
+  "_id": {
+    "$oid": "6959ae054eb2be5e6d04f146"
+  },
+  "product_id": "PROD076",
+  "name": "Bad",
+  "segment": "other",
+  "description": "Pop album by Michael Jackson",
+  "dimensions": "14x12x1 cm",
+  "shipping_weight": "110 g",
+  "avg_rating": null,
+  "price_to_customer": 13.49,
+  "cost_to_amazone": 6.8,
+  "type": "cd",
+  "attributes": {
+    "artist": "Michael Jackson",
+    "number_of_tracks": 11,
+    "total_playing_time": "48 minutes",
+    "publisher": "Epic Records"
+  }
+},
+{
+  "_id": {
+    "$oid": "6959ae054eb2be5e6d04f151"
+  },
+  "product_id": "PROD087",
+  "name": "Viva La Vida",
+  "segment": "other",
+  "description": "Alternative rock album by Coldplay",
+  "dimensions": "14x12x1 cm",
+  "shipping_weight": "109 g",
+  "avg_rating": null,
+  "price_to_customer": 12.29,
+  "cost_to_amazone": 6,
+  "type": "cd",
+  "attributes": {
+    "artist": "Coldplay",
+    "number_of_tracks": 10,
+    "total_playing_time": "45 minutes",
+    "publisher": "Parlophone"
+  }
+},
+{
+  "_id": {
+    "$oid": "6959ae054eb2be5e6d04f137"
+  },
+  "product_id": "PROD061",
+  "name": "OK Computer",
+  "segment": "other",
+  "description": "Alternative rock album by Radiohead",
+  "dimensions": "14x12x1 cm",
+  "shipping_weight": "110 g",
+  "avg_rating": null,
+  "price_to_customer": 12.99,
+  "cost_to_amazone": 6.4,
+  "type": "cd",
+  "attributes": {
+    "artist": "Radiohead",
+    "number_of_tracks": 12,
+    "total_playing_time": "53 minutes",
+    "publisher": "Parlophone"
+  }
+},
+{
+  "_id": {
+    "$oid": "6959ae054eb2be5e6d04f136"
+  },
+  "product_id": "PROD060",
+  "name": "Led Zeppelin IV",
+  "segment": "other",
+  "description": "Classic hard rock album by Led Zeppelin",
+  "dimensions": "14x12x1 cm",
+  "shipping_weight": "111 g",
+  "avg_rating": null,
+  "price_to_customer": 14.29,
+  "cost_to_amazone": 7.1,
+  "type": "cd",
+  "attributes": {
+    "artist": "Led Zeppelin",
+    "number_of_tracks": 8,
+    "total_playing_time": "42 minutes",
+    "publisher": "Atlantic Records"
+  }
+},
+{
+  "_id": {
+    "$oid": "6959ae054eb2be5e6d04f13b"
+  },
+  "product_id": "PROD065",
+  "name": "25",
+  "segment": "other",
+  "description": "Soul-pop album by Adele",
+  "dimensions": "14x12x1 cm",
+  "shipping_weight": "103 g",
+  "avg_rating": null,
+  "price_to_customer": 12.99,
+  "cost_to_amazone": 6.2,
+  "type": "cd",
+  "attributes": {
+    "artist": "Adele",
+    "number_of_tracks": 11,
+    "total_playing_time": "48 minutes",
+    "publisher": "XL Recordings"
+  }
+},
+{
+  "_id": {
+    "$oid": "6959ae054eb2be5e6d04f12d"
+  },
+  "product_id": "PROD051",
+  "name": "Discovery",
+  "segment": "other",
+  "description": "Influential electronic music album by Daft Punk",
+  "dimensions": "14x12x1 cm",
+  "shipping_weight": "110 g",
+  "avg_rating": null,
+  "price_to_customer": 13.49,
+  "cost_to_amazone": 6.6,
+  "type": "cd",
+  "attributes": {
+    "artist": "Daft Punk",
+    "number_of_tracks": 14,
+    "total_playing_time": "60 minutes",
+    "publisher": "Virgin Records"
+  }
+},
+{
+  "_id": {
+    "$oid": "6959ae054eb2be5e6d04f133"
+  },
+  "product_id": "PROD057",
+  "name": "The Wall",
+  "segment": "other",
+  "description": "Rock opera album by Pink Floyd",
+  "dimensions": "14x12x1 cm",
+  "shipping_weight": "130 g",
+  "avg_rating": null,
+  "price_to_customer": 15.49,
+  "cost_to_amazone": 7.8,
+  "type": "cd",
+  "attributes": {
+    "artist": "Pink Floyd",
+    "number_of_tracks": 26,
+    "total_playing_time": "81 minutes",
+    "publisher": "Harvest Records"
+  }
+},
+{
+  "_id": {
+    "$oid": "6959ae054eb2be5e6d04f143"
+  },
+  "product_id": "PROD073",
+  "name": "AM",
+  "segment": "other",
+  "description": "Indie rock album by Arctic Monkeys",
+  "dimensions": "14x12x1 cm",
+  "shipping_weight": "108 g",
+  "avg_rating": 2,
+  "price_to_customer": 12.49,
+  "cost_to_amazone": 6,
+  "type": "cd",
+  "attributes": {
+    "artist": "Arctic Monkeys",
+    "number_of_tracks": 12,
+    "total_playing_time": "41 minutes",
+    "publisher": "Domino Recording"
+  }
+},
+{
+  "_id": {
+    "$oid": "6959ae054eb2be5e6d04f147"
+  },
+  "product_id": "PROD077",
+  "name": "Fearless",
+  "segment": "other",
+  "description": "Country-pop album by Taylor Swift",
+  "dimensions": "14x12x1 cm",
+  "shipping_weight": "107 g",
+  "avg_rating": 2.5,
+  "price_to_customer": 11.99,
+  "cost_to_amazone": 5.8,
+  "type": "cd",
+  "attributes": {
+    "artist": "Taylor Swift",
+    "number_of_tracks": 13,
+    "total_playing_time": "53 minutes",
+    "publisher": "Big Machine Records"
+  }
+},
+{
+  "_id": {
+    "$oid": "6959ae054eb2be5e6d04f155"
+  },
+  "product_id": "PROD091",
+  "name": "The Fame",
+  "segment": "other",
+  "description": "Electropop debut album by Lady Gaga",
+  "dimensions": "14x12x1 cm",
+  "shipping_weight": "107 g",
+  "avg_rating": 1,
+  "price_to_customer": 11.79,
+  "cost_to_amazone": 5.7,
+  "type": "cd",
+  "attributes": {
+    "artist": "Lady Gaga",
+    "number_of_tracks": 15,
+    "total_playing_time": "54 minutes",
+    "publisher": "Interscope Records"
+  }
+},
+{
+  "_id": {
+    "$oid": "6959af809a3cbc5f341df406"
+  },
+  "product_id": "PROD201",
+  "name": "Organic Wholemeal Bread",
+  "segment": "fresh",
+  "description": "Freshly baked organic wholemeal bread",
+  "dimensions": "25x12x12 cm",
+  "avg_rating": null,
+  "price_to_customer": 2.99,
+  "cost_to_amazone": 1.5,
+  "country_of_origin": "UK",
+  "expiry_date": {
+    "$date": "2026-01-29T10:00:00.000Z"
+  },
+  "weight_or_quantity": "800g",
+  "type": "bakery"
+},
+{
+  "_id": {
+    "$oid": "6959af809a3cbc5f341df408"
+  },
+  "product_id": "PROD203",
+  "name": "Butter Croissant",
+  "segment": "fresh",
+  "description": "Flaky butter croissant",
+  "dimensions": "15x7x6 cm",
+  "avg_rating": 4,
+  "price_to_customer": 1.99,
+  "cost_to_amazone": 0.9,
+  "country_of_origin": "UK",
+  "expiry_date": {
+    "$date": "2026-01-20T08:00:00.000Z"
+  },
+  "weight_or_quantity": "90g",
+  "type": "bakery"
+},
+{
+  "_id": {
+    "$oid": "6959af809a3cbc5f341df40a"
+  },
+  "product_id": "PROD205",
+  "name": "Glazed Doughnut",
+  "segment": "fresh",
+  "description": "Freshly made glazed doughnut with sprinkles",
+  "dimensions": "9x9x4 cm",
+  "avg_rating": 4,
+  "price_to_customer": 1.29,
+  "cost_to_amazone": 0.55,
+  "country_of_origin": "UK",
+  "expiry_date": {
+    "$date": "2026-01-21T06:00:00.000Z"
+  },
+  "weight_or_quantity": "95g",
+  "type": "bakery"
+},
+{
+  "_id": {
+    "$oid": "6959af809a3cbc5f341df407"
+  },
+  "product_id": "PROD202",
+  "name": "Sourdough Bread",
+  "segment": "fresh",
+  "description": "Traditional sourdough loaf",
+  "dimensions": "28x14x12 cm",
+  "avg_rating": null,
+  "price_to_customer": 3.49,
+  "cost_to_amazone": 1.8,
+  "country_of_origin": "UK",
+  "expiry_date": {
+    "$date": "2026-01-20T10:00:00.000Z"
+  },
+  "weight_or_quantity": "750g",
+  "type": "bakery"
+},
+{
+  "_id": {
+    "$oid": "6959af809a3cbc5f341df409"
+  },
+  "product_id": "PROD204",
+  "name": "Brown Bread Loaf",
+  "segment": "fresh",
+  "description": "Healthy baked brown bread loaf",
+  "dimensions": "26x13x12 cm",
+  "avg_rating": null,
+  "price_to_customer": 2.49,
+  "cost_to_amazone": 1.2,
+  "country_of_origin": "UK",
+  "expiry_date": {
+    "$date": "2026-01-21T09:00:00.000Z"
+  },
+  "weight_or_quantity": "800g",
+  "type": "bakery"
+},
+{
+  "_id": {
+    "$oid": "6959af8d9a3cbc5f341df40b"
+  },
+  "product_id": "PROD206",
+  "name": "Fresh Orange Juice",
+  "segment": "fresh",
+  "description": "Cold-pressed fresh orange juice",
+  "dimensions": "8x8x20 cm",
+  "avg_rating": null,
+  "price_to_customer": 2.79,
+  "cost_to_amazone": 1.4,
+  "country_of_origin": "UK",
+  "expiry_date": {
+    "$date": "2026-02-13T12:00:00.000Z"
+  },
+  "weight_or_quantity": "1L",
+  "type": "drinks"
+},
+{
+  "_id": {
+    "$oid": "6959af8d9a3cbc5f341df40c"
+  },
+  "product_id": "PROD207",
+  "name": "Apple Juice",
+  "segment": "fresh",
+  "description": "Freshly pressed apple juice",
+  "dimensions": "8x8x20 cm",
+  "avg_rating": null,
+  "price_to_customer": 2.49,
+  "cost_to_amazone": 1.3,
+  "country_of_origin": "UK",
+  "expiry_date": {
+    "$date": "2026-02-25T11:00:00.000Z"
+  },
+  "weight_or_quantity": "1L",
+  "type": "drinks"
+},
+{
+  "_id": {
+    "$oid": "6959af8d9a3cbc5f341df40d"
+  },
+  "product_id": "PROD208",
+  "name": "Berry Smoothie",
+  "segment": "fresh",
+  "description": "Mixed berry smoothie",
+  "dimensions": "7x7x18 cm",
+  "avg_rating": 3,
+  "price_to_customer": 3.29,
+  "cost_to_amazone": 1.7,
+  "country_of_origin": "UK",
+  "expiry_date": {
+    "$date": "2026-02-02T09:00:00.000Z"
+  },
+  "weight_or_quantity": "750ml",
+  "type": "drinks"
+},
+{
+  "_id": {
+    "$oid": "6959af8d9a3cbc5f341df40e"
+  },
+  "product_id": "PROD209",
+  "name": "Fresh Lemonade",
+  "segment": "fresh",
+  "description": "Handmade fresh lemonade",
+  "dimensions": "8x8x20 cm",
+  "avg_rating": null,
+  "price_to_customer": 2.19,
+  "cost_to_amazone": 1.1,
+  "country_of_origin": "UK",
+  "expiry_date": {
+    "$date": "2026-02-12T10:00:00.000Z"
+  },
+  "weight_or_quantity": "1L",
+  "type": "drinks"
+},
+{
+  "_id": {
+    "$oid": "6959af8d9a3cbc5f341df40f"
+  },
+  "product_id": "PROD210",
+  "name": "Coconut Water",
+  "segment": "fresh",
+  "description": "Natural coconut water",
+  "dimensions": "7x7x18 cm",
+  "avg_rating": 5,
+  "price_to_customer": 2.99,
+  "cost_to_amazone": 1.5,
+  "country_of_origin": "Thailand",
+  "expiry_date": {
+    "$date": "2026-02-14T10:00:00.000Z"
+  },
+  "weight_or_quantity": "500ml",
+  "type": "drinks"
+},
+{
+  "_id": {
+    "$oid": "6959af9a9a3cbc5f341df412"
+  },
+  "product_id": "PROD213",
+  "name": "Strawberries",
+  "segment": "fresh",
+  "description": "Fresh British strawberries",
+  "dimensions": "15x10x6 cm",
+  "avg_rating": null,
+  "price_to_customer": 3.49,
+  "cost_to_amazone": 1.8,
+  "country_of_origin": "UK",
+  "expiry_date": {
+    "$date": "2026-02-05T00:00:00.000Z"
+  },
+  "weight_or_quantity": "400g",
+  "type": "fruits"
+},
+{
+  "_id": {
+    "$oid": "6959af9a9a3cbc5f341df413"
+  },
+  "product_id": "PROD214",
+  "name": "Oranges",
+  "segment": "fresh",
+  "description": "Juicy seedless oranges",
+  "dimensions": "20x15x12 cm",
+  "avg_rating": null,
+  "price_to_customer": 2.99,
+  "cost_to_amazone": 1.6,
+  "country_of_origin": "Spain",
+  "expiry_date": {
+    "$date": "2026-02-12T00:00:00.000Z"
+  },
+  "weight_or_quantity": "1.5kg",
+  "type": "fruits"
+},
+{
+  "_id": {
+    "$oid": "6959af9a9a3cbc5f341df414"
+  },
+  "product_id": "PROD215",
+  "name": "Seedless Grapes",
+  "segment": "fresh",
+  "description": "Fresh green seedless grapes",
+  "dimensions": "18x12x8 cm",
+  "avg_rating": null,
+  "price_to_customer": 2.79,
+  "cost_to_amazone": 1.4,
+  "country_of_origin": "Italy",
+  "expiry_date": {
+    "$date": "2026-02-07T00:00:00.000Z"
+  },
+  "weight_or_quantity": "500g",
+  "type": "fruits"
+},
+{
+  "_id": {
+    "$oid": "6959af9a9a3cbc5f341df410"
+  },
+  "product_id": "PROD211",
+  "name": "Royal Gala Apples",
+  "segment": "fresh",
+  "description": "Sweet and crisp ripe apples",
+  "dimensions": "20x15x10 cm",
+  "avg_rating": null,
+  "price_to_customer": 3.99,
+  "cost_to_amazone": 2.1,
+  "country_of_origin": "UK",
+  "expiry_date": {
+    "$date": "2026-02-15T00:00:00.000Z"
+  },
+  "weight_or_quantity": "1kg",
+  "type": "fruits"
+},
+{
+  "_id": {
+    "$oid": "6959af9a9a3cbc5f341df411"
+  },
+  "product_id": "PROD212",
+  "name": "Bananas",
+  "segment": "fresh",
+  "description": "Ripe yellow bananas",
+  "dimensions": "22x14x10 cm",
+  "avg_rating": null,
+  "price_to_customer": 1.79,
+  "cost_to_amazone": 0.9,
+  "country_of_origin": "Ecuador",
+  "expiry_date": {
+    "$date": "2026-02-08T00:00:00.000Z"
+  },
+  "weight_or_quantity": "1kg",
+  "type": "fruits"
+},
+{
+  "_id": {
+    "$oid": "6959afa79a3cbc5f341df416"
+  },
+  "product_id": "PROD217",
+  "name": "Broccoli",
+  "segment": "fresh",
+  "description": "Fresh medium green broccoli",
+  "dimensions": "18x18x12 cm",
+  "avg_rating": null,
+  "price_to_customer": 1.99,
+  "cost_to_amazone": 1,
+  "country_of_origin": "UK",
+  "expiry_date": {
+    "$date": "2026-01-20T00:00:00.000Z"
+  },
+  "weight_or_quantity": "500g",
+  "type": "vegetables"
+},
+{
+  "_id": {
+    "$oid": "6959afa79a3cbc5f341df419"
+  },
+  "product_id": "PROD220",
+  "name": "Bell Peppers",
+  "segment": "fresh",
+  "description": "Mixed colour bell peppers",
+  "dimensions": "20x14x10 cm",
+  "avg_rating": null,
+  "price_to_customer": 2.99,
+  "cost_to_amazone": 1.5,
+  "country_of_origin": "Netherlands",
+  "expiry_date": {
+    "$date": "2026-02-08T00:00:00.000Z"
+  },
+  "weight_or_quantity": "3 pack",
+  "type": "vegetables"
+},
+{
+  "_id": {
+    "$oid": "6959afa79a3cbc5f341df415"
+  },
+  "product_id": "PROD216",
+  "name": "Carrots",
+  "segment": "fresh",
+  "description": "Fresh crunchy carrots",
+  "dimensions": "25x15x10 cm",
+  "avg_rating": null,
+  "price_to_customer": 1.49,
+  "cost_to_amazone": 0.7,
+  "country_of_origin": "UK",
+  "expiry_date": {
+    "$date": "2026-02-04T00:00:00.000Z"
+  },
+  "weight_or_quantity": "1kg",
+  "type": "vegetables"
+},
+{
+  "_id": {
+    "$oid": "6959afa79a3cbc5f341df417"
+  },
+  "product_id": "PROD218",
+  "name": "Tomatoes",
+  "segment": "fresh",
+  "description": "Ripe vine tomatoes",
+  "dimensions": "16x12x8 cm",
+  "avg_rating": 2,
+  "price_to_customer": 2.49,
+  "cost_to_amazone": 1.2,
+  "country_of_origin": "Spain",
+  "expiry_date": {
+    "$date": "2026-02-09T00:00:00.000Z"
+  },
+  "weight_or_quantity": "600g",
+  "type": "vegetables"
+},
+{
+  "_id": {
+    "$oid": "6959afa79a3cbc5f341df418"
+  },
+  "product_id": "PROD219",
+  "name": "Spinach",
+  "segment": "fresh",
+  "description": "Fresh baby spinach leaves",
+  "dimensions": "14x10x6 cm",
+  "avg_rating": null,
+  "price_to_customer": 1.79,
+  "cost_to_amazone": 0.8,
+  "country_of_origin": "UK",
+  "expiry_date": {
+    "$date": "2026-01-25T00:00:00.000Z"
+  },
+  "weight_or_quantity": "250g",
+  "type": "vegetables"
+},
+{
+  "_id": {
+    "$oid": "6959b09e77caf027684ccf6d"
+  },
+  "product_id": "PROD182",
+  "name": "Water Dispenser",
+  "segment": "other",
+  "description": "Water dispenser designed for home drinking water supply",
+  "dimensions": "30x30x55 cm",
+  "shipping_weight": "11.4kg",
+  "avg_rating": 3,
+  "price_to_customer": 199.99,
+  "cost_to_amazone": 134.9,
+  "type": "home appliance",
+  "attributes": {
+    "colour": "white",
+    "voltage": "220V",
+    "style": "classic"
+  }
+},
+{
+  "_id": {
+    "$oid": "6959b09e77caf027684ccf72"
+  },
+  "product_id": "PROD187",
+  "name": "Electric Hob",
+  "segment": "other",
+  "description": "Electric hob suitable for household cooking",
+  "dimensions": "60x52x6 cm",
+  "shipping_weight": "8.8kg",
+  "avg_rating": 3,
+  "price_to_customer": 199.99,
+  "cost_to_amazone": 134.3,
+  "type": "home appliance",
+  "attributes": {
+    "colour": "black",
+    "voltage": "240V",
+    "style": "minimalist"
+  }
+},
+{
+  "_id": {
+    "$oid": "6959b09e77caf027684ccf55"
+  },
+  "product_id": "PROD158",
+  "name": "Rice Cooker",
+  "segment": "other",
+  "description": "Rice cooker designed for everyday meal preparation",
+  "dimensions": "30x30x28 cm",
+  "shipping_weight": "4.2kg",
+  "avg_rating": null,
+  "price_to_customer": 79.99,
+  "cost_to_amazone": 48.9,
+  "type": "home appliance",
+  "attributes": {
+    "colour": "white",
+    "voltage": "220V",
+    "style": "modern"
+  }
+},
+{
+  "_id": {
+    "$oid": "6959b09e77caf027684ccf5b"
+  },
+  "product_id": "PROD164",
+  "name": "Dehumidifier",
+  "segment": "other",
+  "description": "Dehumidifier designed to reduce excess indoor moisture",
+  "dimensions": "35x25x50 cm",
+  "shipping_weight": "8.5kg",
+  "avg_rating": null,
+  "price_to_customer": 179.99,
+  "cost_to_amazone": 118.6,
+  "type": "home appliance",
+  "attributes": {
+    "colour": "grey",
+    "voltage": "240V",
+    "style": "modern"
+  }
+},
+{
+  "_id": {
+    "$oid": "6959b09e77caf027684ccf5f"
+  },
+  "product_id": "PROD168",
+  "name": "Electric Shaver",
+  "segment": "other",
+  "description": "Electric shaver designed for personal grooming use",
+  "dimensions": "15x8x20 cm",
+  "shipping_weight": "0.9kg",
+  "avg_rating": 3,
+  "price_to_customer": 49.99,
+  "cost_to_amazone": 28.7,
+  "type": "home appliance",
+  "attributes": {
+    "colour": "silver",
+    "voltage": "220V",
+    "style": "minimalist"
+  }
+},
+{
+  "_id": {
+    "$oid": "6959b09e77caf027684ccf6a"
+  },
+  "product_id": "PROD179",
+  "name": "Robot Vacuum",
+  "segment": "other",
+  "description": "Robot vacuum designed for automated floor cleaning",
+  "dimensions": "35x35x10 cm",
+  "shipping_weight": "5.2kg",
+  "avg_rating": null,
+  "price_to_customer": 249.99,
+  "cost_to_amazone": 168.4,
+  "type": "home appliance",
+  "attributes": {
+    "colour": "black",
+    "voltage": "240V",
+    "style": "modern"
+  }
+},
+{
+  "_id": {
+    "$oid": "6959b09e77caf027684ccf70"
+  },
+  "product_id": "PROD185",
+  "name": "Bread Maker",
+  "segment": "other",
+  "description": "Bread maker suitable for home bread preparation",
+  "dimensions": "40x30x30 cm",
+  "shipping_weight": "6.9kg",
+  "avg_rating": null,
+  "price_to_customer": 129.99,
+  "cost_to_amazone": 82.7,
+  "type": "home appliance",
+  "attributes": {
+    "colour": "white",
+    "voltage": "220V",
+    "style": "classic"
+  }
+},
+{
+  "_id": {
+    "$oid": "6959b09e77caf027684ccf5e"
+  },
+  "product_id": "PROD167",
+  "name": "Hair Dryer",
+  "segment": "other",
+  "description": "Hair dryer suitable for daily personal grooming",
+  "dimensions": "25x10x22 cm",
+  "shipping_weight": "1.4kg",
+  "avg_rating": null,
+  "price_to_customer": 29.99,
+  "cost_to_amazone": 16.8,
+  "type": "home appliance",
+  "attributes": {
+    "colour": "red",
+    "voltage": "220V",
+    "style": "modern"
+  }
+},
+{
+  "_id": {
+    "$oid": "6959b09e77caf027684ccf63"
+  },
+  "product_id": "PROD172",
+  "name": "Electric Grill",
+  "segment": "other",
+  "description": "Electric grill designed for indoor grilling",
+  "dimensions": "40x30x15 cm",
+  "shipping_weight": "5.9kg",
+  "avg_rating": 2,
+  "price_to_customer": 99.99,
+  "cost_to_amazone": 61.4,
+  "type": "home appliance",
+  "attributes": {
+    "colour": "black",
+    "voltage": "240V",
+    "style": "retro"
+  }
+},
+{
+  "_id": {
+    "$oid": "6959b09e77caf027684ccf6c"
+  },
+  "product_id": "PROD181",
+  "name": "Electric Heater",
+  "segment": "other",
+  "description": "Electric heater suitable for indoor heating",
+  "dimensions": "35x25x45 cm",
+  "shipping_weight": "7.5kg",
+  "avg_rating": null,
+  "price_to_customer": 129.99,
+  "cost_to_amazone": 83.6,
+  "type": "home appliance",
+  "attributes": {
+    "colour": "grey",
+    "voltage": "240V",
+    "style": "compact"
+  }
+},
+{
+  "_id": {
+    "$oid": "6959b09e77caf027684ccf56"
+  },
+  "product_id": "PROD159",
+  "name": "Slow Cooker",
+  "segment": "other",
+  "description": "Slow cooker suitable for long-duration cooking",
+  "dimensions": "35x30x25 cm",
+  "shipping_weight": "5.6kg",
+  "avg_rating": null,
+  "price_to_customer": 69.99,
+  "cost_to_amazone": 42.3,
+  "type": "home appliance",
+  "attributes": {
+    "colour": "grey",
+    "voltage": "220V",
+    "style": "classic"
+  }
+},
+{
+  "_id": {
+    "$oid": "6959b09e77caf027684ccf62"
+  },
+  "product_id": "PROD171",
+  "name": "Hand Mixer",
+  "segment": "other",
+  "description": "Hand mixer for light mixing and baking tasks",
+  "dimensions": "20x10x15 cm",
+  "shipping_weight": "1.3kg",
+  "avg_rating": 1,
+  "price_to_customer": 29.99,
+  "cost_to_amazone": 16.5,
+  "type": "home appliance",
+  "attributes": {
+    "colour": "white",
+    "voltage": "220V",
+    "style": "compact"
+  }
+},
+{
+  "_id": {
+    "$oid": "6959b09e77caf027684ccf6e"
+  },
+  "product_id": "PROD183",
+  "name": "Mini Fridge",
+  "segment": "other",
+  "description": "Mini fridge suitable for compact food storage",
+  "dimensions": "45x45x50 cm",
+  "shipping_weight": "18.6kg",
+  "avg_rating": null,
+  "price_to_customer": 199.99,
+  "cost_to_amazone": 141.2,
+  "type": "home appliance",
+  "attributes": {
+    "colour": "black",
+    "voltage": "240V",
+    "style": "retro"
+  }
+},
+{
+  "_id": {
+    "$oid": "6959b09e77caf027684ccf7d"
+  },
+  "product_id": "PROD198",
+  "name": "Refrigerator",
+  "segment": "other",
+  "description": "Refrigerator designed for everyday food storage",
+  "dimensions": "70x65x180 cm",
+  "shipping_weight": "55.4kg",
+  "avg_rating": 1,
+  "price_to_customer": 799.99,
+  "cost_to_amazone": 586.7,
+  "type": "home appliance",
+  "attributes": {
+    "colour": "silver",
+    "voltage": "240V",
+    "style": "modern"
+  }
+},
+{
+  "_id": {
+    "$oid": "6959b09e77caf027684ccf7f"
+  },
+  "product_id": "PROD200",
+  "name": "Water Heater",
+  "segment": "other",
+  "description": "Water heater designed for household hot water supply",
+  "dimensions": "40x30x55 cm",
+  "shipping_weight": "18.0kg",
+  "avg_rating": null,
+  "price_to_customer": 299.99,
+  "cost_to_amazone": 190,
+  "type": "home appliance",
+  "attributes": {
+    "colour": "white",
+    "voltage": "230V",
+    "style": "compact"
+  }
+},
+{
+  "_id": {
+    "$oid": "6959b09e77caf027684ccf71"
+  },
+  "product_id": "PROD186",
+  "name": "Pressure Cooker",
+  "segment": "other",
+  "description": "Pressure cooker designed for fast meal preparation",
+  "dimensions": "35x30x30 cm",
+  "shipping_weight": "7.4kg",
+  "avg_rating": 4,
+  "price_to_customer": 159.99,
+  "cost_to_amazone": 104.1,
+  "type": "home appliance",
+  "attributes": {
+    "colour": "grey",
+    "voltage": "220V",
+    "style": "modern"
+  }
+},
+{
+  "_id": {
+    "$oid": "6959b09e77caf027684ccf78"
+  },
+  "product_id": "PROD193",
+  "name": "Oil Heater",
+  "segment": "other",
+  "description": "Oil heater suitable for long-lasting heat output",
+  "dimensions": "45x25x65 cm",
+  "shipping_weight": "15.7kg",
+  "avg_rating": null,
+  "price_to_customer": 219.99,
+  "cost_to_amazone": 146.9,
+  "type": "home appliance",
+  "attributes": {
+    "colour": "black",
+    "voltage": "240V",
+    "style": "retro"
+  }
+},
+{
+  "_id": {
+    "$oid": "6959b09e77caf027684ccf4e"
+  },
+  "product_id": "PROD151",
+  "name": "Electric Kettle",
+  "segment": "other",
+  "description": "Electric kettle designed for fast boiling and daily use",
+  "dimensions": "22x18x25 cm",
+  "shipping_weight": "1.8kg",
+  "avg_rating": null,
+  "price_to_customer": 49.99,
+  "cost_to_amazone": 28.5,
+  "type": "home appliance",
+  "attributes": {
+    "colour": "black",
+    "voltage": "220V",
+    "style": "modern"
+  }
+},
+{
+  "_id": {
+    "$oid": "6959b09e77caf027684ccf50"
+  },
+  "product_id": "PROD153",
+  "name": "Microwave Oven",
+  "segment": "other",
+  "description": "Microwave oven for reheating and light cooking tasks",
+  "dimensions": "45x35x28 cm",
+  "shipping_weight": "12.5kg",
+  "avg_rating": null,
+  "price_to_customer": 129.99,
+  "cost_to_amazone": 82.4,
+  "type": "home appliance",
+  "attributes": {
+    "colour": "silver",
+    "voltage": "240V",
+    "style": "minimalist"
+  }
+},
+{
+  "_id": {
+    "$oid": "6959b09e77caf027684ccf58"
+  },
+  "product_id": "PROD161",
+  "name": "Electric Fan",
+  "segment": "other",
+  "description": "Electric fan designed for indoor air circulation",
+  "dimensions": "45x20x50 cm",
+  "shipping_weight": "3.9kg",
+  "avg_rating": 1,
+  "price_to_customer": 49.99,
+  "cost_to_amazone": 29.7,
+  "type": "home appliance",
+  "attributes": {
+    "colour": "white",
+    "voltage": "220V",
+    "style": "modern"
+  }
+},
+{
+  "_id": {
+    "$oid": "6959b09e77caf027684ccf60"
+  },
+  "product_id": "PROD169",
+  "name": "Heated Blanket",
+  "segment": "other",
+  "description": "Heated blanket designed for warmth in cold seasons",
+  "dimensions": "40x30x15 cm",
+  "shipping_weight": "4.1kg",
+  "avg_rating": null,
+  "price_to_customer": 89.99,
+  "cost_to_amazone": 54.9,
+  "type": "home appliance",
+  "attributes": {
+    "colour": "cream",
+    "voltage": "220V",
+    "style": "classic"
+  }
+},
+{
+  "_id": {
+    "$oid": "6959b09e77caf027684ccf73"
+  },
+  "product_id": "PROD188",
+  "name": "Table Lamp",
+  "segment": "other",
+  "description": "Table lamp designed for indoor lighting",
+  "dimensions": "20x20x40 cm",
+  "shipping_weight": "2.6kg",
+  "avg_rating": null,
+  "price_to_customer": 39.99,
+  "cost_to_amazone": 21.9,
+  "type": "home appliance",
+  "attributes": {
+    "colour": "cream",
+    "voltage": "220V",
+    "style": "retro"
+  }
+},
+{
+  "_id": {
+    "$oid": "6959b09e77caf027684ccf77"
+  },
+  "product_id": "PROD192",
+  "name": "Electric Radiator",
+  "segment": "other",
+  "description": "Electric radiator designed for room heating",
+  "dimensions": "50x25x60 cm",
+  "shipping_weight": "14.2kg",
+  "avg_rating": null,
+  "price_to_customer": 199.99,
+  "cost_to_amazone": 132.6,
+  "type": "home appliance",
+  "attributes": {
+    "colour": "grey",
+    "voltage": "240V",
+    "style": "compact"
+  }
+},
+{
+  "_id": {
+    "$oid": "6959b09e77caf027684ccf4f"
+  },
+  "product_id": "PROD152",
+  "name": "Toaster",
+  "segment": "other",
+  "description": "Toaster suitable for quick breakfast preparation",
+  "dimensions": "30x20x22 cm",
+  "shipping_weight": "2.1kg",
+  "avg_rating": null,
+  "price_to_customer": 39.99,
+  "cost_to_amazone": 21.3,
+  "type": "home appliance",
+  "attributes": {
+    "colour": "white",
+    "voltage": "220V",
+    "style": "classic"
+  }
+},
+{
+  "_id": {
+    "$oid": "6959b09e77caf027684ccf53"
+  },
+  "product_id": "PROD156",
+  "name": "Blender",
+  "segment": "other",
+  "description": "Blender intended for smoothies and light food preparation",
+  "dimensions": "18x18x40 cm",
+  "shipping_weight": "3.2kg",
+  "avg_rating": 4,
+  "price_to_customer": 59.99,
+  "cost_to_amazone": 34.6,
+  "type": "home appliance",
+  "attributes": {
+    "colour": "green",
+    "voltage": "220V",
+    "style": "compact"
+  }
+},
+{
+  "_id": {
+    "$oid": "6959b09e77caf027684ccf54"
+  },
+  "product_id": "PROD157",
+  "name": "Coffee Maker",
+  "segment": "other",
+  "description": "Coffee maker suitable for home brewing",
+  "dimensions": "25x20x32 cm",
+  "shipping_weight": "3.8kg",
+  "avg_rating": null,
+  "price_to_customer": 89.99,
+  "cost_to_amazone": 55.1,
+  "type": "home appliance",
+  "attributes": {
+    "colour": "black",
+    "voltage": "220V",
+    "style": "classic"
+  }
+},
+{
+  "_id": {
+    "$oid": "6959b09e77caf027684ccf59"
+  },
+  "product_id": "PROD162",
+  "name": "Space Heater",
+  "segment": "other",
+  "description": "Space heater suitable for warming small indoor areas",
+  "dimensions": "30x20x45 cm",
+  "shipping_weight": "6.8kg",
+  "avg_rating": null,
+  "price_to_customer": 119.99,
+  "cost_to_amazone": 74.2,
+  "type": "home appliance",
+  "attributes": {
+    "colour": "black",
+    "voltage": "240V",
+    "style": "compact"
+  }
+},
+{
+  "_id": {
+    "$oid": "6959b09e77caf027684ccf65"
+  },
+  "product_id": "PROD174",
+  "name": "Sandwich Press",
+  "segment": "other",
+  "description": "Sandwich press designed for preparing hot sandwiches",
+  "dimensions": "30x25x12 cm",
+  "shipping_weight": "3.1kg",
+  "avg_rating": 2,
+  "price_to_customer": 59.99,
+  "cost_to_amazone": 35.2,
+  "type": "home appliance",
+  "attributes": {
+    "colour": "black",
+    "voltage": "220V",
+    "style": "compact"
+  }
+},
+{
+  "_id": {
+    "$oid": "6959b09e77caf027684ccf7e"
+  },
+  "product_id": "PROD199",
+  "name": "Freezer",
+  "segment": "other",
+  "description": "Freezer suitable for long-term food preservation",
+  "dimensions": "70x65x170 cm",
+  "shipping_weight": "52.8kg",
+  "avg_rating": null,
+  "price_to_customer": 749.99,
+  "cost_to_amazone": 548.2,
+  "type": "home appliance",
+  "attributes": {
+    "colour": "white",
+    "voltage": "240V",
+    "style": "classic"
+  }
+},
+{
+  "_id": {
+    "$oid": "6959b09e77caf027684ccf7a"
+  },
+  "product_id": "PROD195",
+  "name": "Dishwasher",
+  "segment": "other",
+  "description": "Dishwasher suitable for automatic dish cleaning",
+  "dimensions": "60x60x85 cm",
+  "shipping_weight": "34.1kg",
+  "avg_rating": null,
+  "price_to_customer": 599.99,
+  "cost_to_amazone": 421.5,
+  "type": "home appliance",
+  "attributes": {
+    "colour": "silver",
+    "voltage": "240V",
+    "style": "minimalist"
+  }
+},
+{
+  "_id": {
+    "$oid": "6959b09e77caf027684ccf52"
+  },
+  "product_id": "PROD155",
+  "name": "Air Fryer",
+  "segment": "other",
+  "description": "Air fryer designed for oil-reduced home cooking",
+  "dimensions": "33x28x32 cm",
+  "shipping_weight": "4.9kg",
+  "avg_rating": null,
+  "price_to_customer": 99.99,
+  "cost_to_amazone": 62.7,
+  "type": "home appliance",
+  "attributes": {
+    "colour": "black",
+    "voltage": "240V",
+    "style": "modern"
+  }
+},
+{
+  "_id": {
+    "$oid": "6959b09e77caf027684ccf5a"
+  },
+  "product_id": "PROD163",
+  "name": "Humidifier",
+  "segment": "other",
+  "description": "Humidifier designed to improve indoor air moisture",
+  "dimensions": "25x20x30 cm",
+  "shipping_weight": "2.7kg",
+  "avg_rating": null,
+  "price_to_customer": 59.99,
+  "cost_to_amazone": 33.8,
+  "type": "home appliance",
+  "attributes": {
+    "colour": "white",
+    "voltage": "220V",
+    "style": "minimalist"
+  }
+},
+{
+  "_id": {
+    "$oid": "6959b09e77caf027684ccf51"
+  },
+  "product_id": "PROD154",
+  "name": "Vacuum Cleaner",
+  "segment": "other",
+  "description": "Vacuum cleaner suitable for routine household cleaning",
+  "dimensions": "40x30x25 cm",
+  "shipping_weight": "6.4kg",
+  "avg_rating": null,
+  "price_to_customer": 149.99,
+  "cost_to_amazone": 96.2,
+  "type": "home appliance",
+  "attributes": {
+    "colour": "red",
+    "voltage": "240V",
+    "style": "retro"
+  }
+},
+{
+  "_id": {
+    "$oid": "6959b09e77caf027684ccf57"
+  },
+  "product_id": "PROD160",
+  "name": "Stand Mixer",
+  "segment": "other",
+  "description": "Stand mixer designed for baking and ingredient mixing",
+  "dimensions": "40x35x38 cm",
+  "shipping_weight": "9.8kg",
+  "avg_rating": null,
+  "price_to_customer": 199.99,
+  "cost_to_amazone": 132.4,
+  "type": "home appliance",
+  "attributes": {
+    "colour": "silver",
+    "voltage": "240V",
+    "style": "retro"
+  }
+},
+{
+  "_id": {
+    "$oid": "6959b09e77caf027684ccf64"
+  },
+  "product_id": "PROD173",
+  "name": "Waffle Maker",
+  "segment": "other",
+  "description": "Waffle maker suitable for home breakfast preparation",
+  "dimensions": "25x20x12 cm",
+  "shipping_weight": "2.4kg",
+  "avg_rating": null,
+  "price_to_customer": 49.99,
+  "cost_to_amazone": 27.8,
+  "type": "home appliance",
+  "attributes": {
+    "colour": "silver",
+    "voltage": "220V",
+    "style": "classic"
+  }
+},
+{
+  "_id": {
+    "$oid": "6959b09e77caf027684ccf6b"
+  },
+  "product_id": "PROD180",
+  "name": "Air Purifier",
+  "segment": "other",
+  "description": "Air purifier designed to improve indoor air quality",
+  "dimensions": "30x25x50 cm",
+  "shipping_weight": "6.7kg",
+  "avg_rating": null,
+  "price_to_customer": 179.99,
+  "cost_to_amazone": 121.8,
+  "type": "home appliance",
+  "attributes": {
+    "colour": "white",
+    "voltage": "240V",
+    "style": "minimalist"
+  }
+},
+{
+  "_id": {
+    "$oid": "6959b09e77caf027684ccf74"
+  },
+  "product_id": "PROD189",
+  "name": "Floor Lamp",
+  "segment": "other",
+  "description": "Floor lamp suitable for ambient room lighting",
+  "dimensions": "30x30x150 cm",
+  "shipping_weight": "7.9kg",
+  "avg_rating": null,
+  "price_to_customer": 89.99,
+  "cost_to_amazone": 57.6,
+  "type": "home appliance",
+  "attributes": {
+    "colour": "black",
+    "voltage": "220V",
+    "style": "modern"
+  }
+},
+{
+  "_id": {
+    "$oid": "6959b09e77caf027684ccf69"
+  },
+  "product_id": "PROD178",
+  "name": "Dish Dryer",
+  "segment": "other",
+  "description": "Dish dryer designed for drying kitchenware",
+  "dimensions": "35x30x25 cm",
+  "shipping_weight": "4.8kg",
+  "avg_rating": null,
+  "price_to_customer": 69.99,
+  "cost_to_amazone": 41.5,
+  "type": "home appliance",
+  "attributes": {
+    "colour": "white",
+    "voltage": "220V",
+    "style": "classic"
+  }
+},
+{
+  "_id": {
+    "$oid": "6959b09e77caf027684ccf79"
+  },
+  "product_id": "PROD194",
+  "name": "Clothes Dryer",
+  "segment": "other",
+  "description": "Clothes dryer designed for household laundry drying",
+  "dimensions": "60x60x85 cm",
+  "shipping_weight": "32.4kg",
+  "avg_rating": null,
+  "price_to_customer": 549.99,
+  "cost_to_amazone": 389.2,
+  "type": "home appliance",
+  "attributes": {
+    "colour": "white",
+    "voltage": "240V",
+    "style": "modern"
+  }
+},
+{
+  "_id": {
+    "$oid": "6959b09e77caf027684ccf61"
+  },
+  "product_id": "PROD170",
+  "name": "Food Processor",
+  "segment": "other",
+  "description": "Food processor suitable for chopping and mixing",
+  "dimensions": "35x25x40 cm",
+  "shipping_weight": "7.2kg",
+  "avg_rating": null,
+  "price_to_customer": 149.99,
+  "cost_to_amazone": 97.3,
+  "type": "home appliance",
+  "attributes": {
+    "colour": "black",
+    "voltage": "240V",
+    "style": "modern"
+  }
+},
+{
+  "_id": {
+    "$oid": "6959b09e77caf027684ccf7b"
+  },
+  "product_id": "PROD196",
+  "name": "Washing Machine",
+  "segment": "other",
+  "description": "Washing machine designed for household laundry",
+  "dimensions": "60x60x85 cm",
+  "shipping_weight": "38.7kg",
+  "avg_rating": 1,
+  "price_to_customer": 649.99,
+  "cost_to_amazone": 462.3,
+  "type": "home appliance",
+  "attributes": {
+    "colour": "white",
+    "voltage": "240V",
+    "style": "modern"
+  }
+},
+{
+  "_id": {
+    "$oid": "6959b09e77caf027684ccf5c"
+  },
+  "product_id": "PROD165",
+  "name": "Steam Iron",
+  "segment": "other",
+  "description": "Steam iron suitable for regular household ironing",
+  "dimensions": "30x12x15 cm",
+  "shipping_weight": "1.9kg",
+  "avg_rating": null,
+  "price_to_customer": 39.99,
+  "cost_to_amazone": 22.4,
+  "type": "home appliance",
+  "attributes": {
+    "colour": "blue",
+    "voltage": "220V",
+    "style": "classic"
+  }
+},
+{
+  "_id": {
+    "$oid": "6959b09e77caf027684ccf5d"
+  },
+  "product_id": "PROD166",
+  "name": "Garment Steamer",
+  "segment": "other",
+  "description": "Garment steamer designed for removing clothing wrinkles",
+  "dimensions": "28x18x40 cm",
+  "shipping_weight": "3.6kg",
+  "avg_rating": null,
+  "price_to_customer": 79.99,
+  "cost_to_amazone": 49.2,
+  "type": "home appliance",
+  "attributes": {
+    "colour": "black",
+    "voltage": "240V",
+    "style": "compact"
+  }
+},
+{
+  "_id": {
+    "$oid": "6959b09e77caf027684ccf66"
+  },
+  "product_id": "PROD175",
+  "name": "Juicer",
+  "segment": "other",
+  "description": "Juicer designed for fresh fruit and vegetable drinks",
+  "dimensions": "35x20x40 cm",
+  "shipping_weight": "4.6kg",
+  "avg_rating": 5,
+  "price_to_customer": 89.99,
+  "cost_to_amazone": 55.7,
+  "type": "home appliance",
+  "attributes": {
+    "colour": "green",
+    "voltage": "240V",
+    "style": "modern"
+  }
+},
+{
+  "_id": {
+    "$oid": "6959b09e77caf027684ccf68"
+  },
+  "product_id": "PROD177",
+  "name": "Portable Oven",
+  "segment": "other",
+  "description": "Portable oven suitable for small kitchens",
+  "dimensions": "45x35x30 cm",
+  "shipping_weight": "9.1kg",
+  "avg_rating": 1,
+  "price_to_customer": 139.99,
+  "cost_to_amazone": 91.3,
+  "type": "home appliance",
+  "attributes": {
+    "colour": "silver",
+    "voltage": "240V",
+    "style": "compact"
+  }
+},
+{
+  "_id": {
+    "$oid": "6959b09e77caf027684ccf6f"
+  },
+  "product_id": "PROD184",
+  "name": "Ice Maker",
+  "segment": "other",
+  "description": "Ice maker designed for producing ice at home",
+  "dimensions": "30x25x35 cm",
+  "shipping_weight": "9.3kg",
+  "avg_rating": null,
+  "price_to_customer": 149.99,
+  "cost_to_amazone": 96.8,
+  "type": "home appliance",
+  "attributes": {
+    "colour": "silver",
+    "voltage": "220V",
+    "style": "modern"
+  }
+},
+{
+  "_id": {
+    "$oid": "6959b09e77caf027684ccf75"
+  },
+  "product_id": "PROD190",
+  "name": "Air Conditioner",
+  "segment": "other",
+  "description": "Air conditioner designed for indoor temperature control",
+  "dimensions": "80x30x55 cm",
+  "shipping_weight": "28.5kg",
+  "avg_rating": null,
+  "price_to_customer": 499.99,
+  "cost_to_amazone": 342.7,
+  "type": "home appliance",
+  "attributes": {
+    "colour": "white",
+    "voltage": "240V",
+    "style": "modern"
+  }
+},
+{
+  "_id": {
+    "$oid": "6959b09e77caf027684ccf7c"
+  },
+  "product_id": "PROD197",
+  "name": "Tumble Dryer",
+  "segment": "other",
+  "description": "Tumble dryer suitable for efficient clothes drying",
+  "dimensions": "60x60x85 cm",
+  "shipping_weight": "36.9kg",
+  "avg_rating": null,
+  "price_to_customer": 629.99,
+  "cost_to_amazone": 448.6,
+  "type": "home appliance",
+  "attributes": {
+    "colour": "grey",
+    "voltage": "240V",
+    "style": "classic"
+  }
+},
+{
+  "_id": {
+    "$oid": "6959b09e77caf027684ccf67"
+  },
+  "product_id": "PROD176",
+  "name": "Induction Cooktop",
+  "segment": "other",
+  "description": "Induction cooktop designed for efficient electric cooking",
+  "dimensions": "40x30x8 cm",
+  "shipping_weight": "6.3kg",
+  "avg_rating": null,
+  "price_to_customer": 159.99,
+  "cost_to_amazone": 104.6,
+  "type": "home appliance",
+  "attributes": {
+    "colour": "black",
+    "voltage": "240V",
+    "style": "minimalist"
+  }
+},
+{
+  "_id": {
+    "$oid": "6959b09e77caf027684ccf76"
+  },
+  "product_id": "PROD191",
+  "name": "Sewing Machine",
+  "segment": "other",
+  "description": "Sewing machine suitable for household sewing tasks",
+  "dimensions": "45x25x35 cm",
+  "shipping_weight": "9.6kg",
+  "avg_rating": 1,
+  "price_to_customer": 179.99,
+  "cost_to_amazone": 118.4,
+  "type": "home appliance",
+  "attributes": {
+    "colour": "white",
+    "voltage": "220V",
+    "style": "classic"
+  }
+}]

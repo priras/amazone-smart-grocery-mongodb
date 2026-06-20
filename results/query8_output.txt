@@ -1,0 +1,42 @@
+{
+  customer_id: 'CUST011',
+  product_being_bought: 'Berry Smoothie',
+  recommended_product: 'Butter Croissant',
+  times_bought_together: 3
+}
+{
+  customer_id: 'CUST011',
+  product_being_bought: 'Freakonomics: A Rogue Economist Explores the Hidden Side of Everything',
+  recommended_product: 'Fearless',
+  times_bought_together: 2
+}
+{
+  customer_id: 'CUST007',
+  product_being_bought: 'Samsung Galaxy M34',
+  recommended_product: 'Butter Croissant',
+  times_bought_together: 2
+}
+{
+  customer_id: 'CUST006',
+  product_being_bought: 'Big Data: Principles and Best Practices',
+  recommended_product: 'Database System Concepts, 7th Edition',
+  times_bought_together: 2
+}
+{
+  customer_id: 'CUST005',
+  product_being_bought: 'Database System Concepts, 7th Edition',
+  recommended_product: 'Big Data: Principles and Best Practices',
+  times_bought_together: 2
+}
+{
+  customer_id: 'CUST005',
+  product_being_bought: 'Butter Croissant',
+  recommended_product: 'Berry Smoothie',
+  times_bought_together: 3
+}
+{
+  customer_id: 'CUST007',
+  product_being_bought: 'Berry Smoothie',
+  recommended_product: 'Butter Croissant',
+  times_bought_together: 3
+}

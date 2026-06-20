@@ -1,0 +1,205 @@
+{
+  grand_total: [
+    {
+      grand_total_quantity: 58,
+      grand_total_spent: 12497.32,
+      distinct_products_count: 28
+    }
+  ],
+  category_analysis: [
+    {
+      total_quantity: 13,
+      total_spent: 9359.87,
+      purchased_products: [
+        'PROD127',
+        'PROD107',
+        'PROD117',
+        'PROD148',
+        'PROD144',
+        'PROD142',
+        'PROD149',
+        'PROD101',
+        'PROD114'
+      ],
+      spending_percentage: 74.9,
+      highly_rated_products: [
+        {
+          product_id: 'PROD114',
+          rating: 4,
+          product_name: 'Xiaomi Redmi Note 13 Pro'
+        },
+        {
+          product_id: 'PROD149',
+          rating: 4,
+          product_name: 'Google Pixel 6a'
+        }
+      ],
+      recommended_products: [
+        {
+          product_name: 'Tecno Phantom V Flip',
+          avg_rating: 4,
+          total_ratings: 2,
+          product_id: 'PROD143'
+        },
+        {
+          product_name: 'Google Pixel 8 Pro',
+          avg_rating: 4,
+          total_ratings: 1,
+          product_id: 'PROD105'
+        },
+        {
+          product_name: 'Xiaomi Poco X6 Pro',
+          avg_rating: 3,
+          total_ratings: 2,
+          product_id: 'PROD141'
+        }
+      ],
+      category: 'mobile_phone'
+    },
+    {
+      total_quantity: 15,
+      total_spent: 2739.85,
+      purchased_products: [
+        'PROD175',
+        'PROD172',
+        'PROD159',
+        'PROD161',
+        'PROD155',
+        'PROD194'
+      ],
+      spending_percentage: 21.9,
+      highly_rated_products: [
+        {
+          product_id: 'PROD175',
+          rating: 5,
+          product_name: 'Juicer'
+        }
+      ],
+      recommended_products: [
+        {
+          product_name: 'Pressure Cooker',
+          avg_rating: 4,
+          total_ratings: 1,
+          product_id: 'PROD186'
+        },
+        {
+          product_name: 'Blender',
+          avg_rating: 4,
+          total_ratings: 1,
+          product_id: 'PROD156'
+        },
+        {
+          product_name: 'Electric Hob',
+          avg_rating: 3,
+          total_ratings: 1,
+          product_id: 'PROD187'
+        }
+      ],
+      category: 'home appliance'
+    },
+    {
+      total_quantity: 7,
+      total_spent: 190.93,
+      purchased_products: [
+        'PROD046',
+        'PROD016',
+        'PROD044',
+        'PROD031'
+      ],
+      spending_percentage: 1.5,
+      highly_rated_products: [],
+      recommended_products: [
+        {
+          product_name: 'Thinking, Fast and Slow',
+          avg_rating: 5,
+          total_ratings: 1,
+          product_id: 'PROD025'
+        },
+        {
+          product_name: "Harry Potter and the Philosopher's Stone",
+          avg_rating: 5,
+          total_ratings: 1,
+          product_id: 'PROD001'
+        },
+        {
+          product_name: 'Designing Data-Intensive Applications',
+          avg_rating: 5,
+          total_ratings: 1,
+          product_id: 'PROD002'
+        }
+      ],
+      category: 'book'
+    },
+    {
+      total_quantity: 14,
+      total_spent: 178.45999999999998,
+      purchased_products: [
+        'PROD086',
+        'PROD087',
+        'PROD062',
+        'PROD063',
+        'PROD074',
+        'PROD089'
+      ],
+      spending_percentage: 1.4,
+      highly_rated_products: [],
+      recommended_products: [
+        {
+          product_name: 'Nevermind',
+          avg_rating: 5,
+          total_ratings: 1,
+          product_id: 'PROD056'
+        },
+        {
+          product_name: 'Born to Run',
+          avg_rating: 5,
+          total_ratings: 1,
+          product_id: 'PROD059'
+        },
+        {
+          product_name: 'Dangerous',
+          avg_rating: 4,
+          total_ratings: 1,
+          product_id: 'PROD095'
+        }
+      ],
+      category: 'cd'
+    },
+    {
+      total_quantity: 5,
+      total_spent: 17.450000000000003,
+      purchased_products: [
+        'PROD202'
+      ],
+      spending_percentage: 0.1,
+      highly_rated_products: [],
+      recommended_products: [
+        {
+          product_name: 'Butter Croissant',
+          avg_rating: 4,
+          total_ratings: 2,
+          product_id: 'PROD203'
+        },
+        {
+          product_name: 'Glazed Doughnut',
+          avg_rating: 4,
+          total_ratings: 1,
+          product_id: 'PROD205'
+        }
+      ],
+      category: 'bakery'
+    },
+    {
+      total_quantity: 4,
+      total_spent: 10.760000000000002,
+      purchased_products: [
+        'PROD212',
+        'PROD214'
+      ],
+      spending_percentage: 0.1,
+      highly_rated_products: [],
+      recommended_products: [],
+      category: 'fruits'
+    }
+  ]
+}

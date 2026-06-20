@@ -1,0 +1,19 @@
+{
+  "current_order_id": "ORD124",
+  "customer_id": "CUST001",
+  "address_id": "ADDR001",
+  "items": {
+    "others": [],
+    "fresh": [
+      {
+        "product_id": "PROD201",
+        "quantity": 3
+      }
+    ]
+  },
+  "total_price": 8.97,
+  "order_status": "Ordered",
+  "payment_status": "Paid",
+  "partner_id": null,
+  "date": "2026-01-15T23:59:14.486949+00:00"
+}

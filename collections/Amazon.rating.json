@@ -1,0 +1,1027 @@
+[{
+  "_id": {
+    "$oid": "6966c39877caf027684cd1db"
+  },
+  "customer_id": "CUST001",
+  "product_id": "PROD113",
+  "rating": 2,
+  "review_text": "Battery drains too fast, expected better.",
+  "has_recommended": false,
+  "review_date": {
+    "$date": "2025-12-30T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6966c39877caf027684cd1dc"
+  },
+  "customer_id": "CUST001",
+  "product_id": "PROD205",
+  "rating": 4,
+  "review_text": "Very fresh and tasty! Good quality.",
+  "has_recommended": true,
+  "review_date": {
+    "$date": "2025-12-25T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6966c39877caf027684cd1dd"
+  },
+  "customer_id": "CUST002",
+  "product_id": "PROD037",
+  "rating": 3,
+  "review_text": "It was an okay read, but a bit slow.",
+  "has_recommended": false,
+  "review_date": {
+    "$date": "2025-12-09T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6966c39877caf027684cd1de"
+  },
+  "customer_id": "CUST002",
+  "product_id": "PROD058",
+  "rating": 2,
+  "review_text": "Sound quality is muddy.",
+  "has_recommended": false,
+  "review_date": {
+    "$date": "2025-12-07T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6966c39877caf027684cd1df"
+  },
+  "customer_id": "CUST002",
+  "product_id": "PROD090",
+  "rating": 2,
+  "review_text": "Tracks are repetitive, not their best album.",
+  "has_recommended": false,
+  "review_date": {
+    "$date": "2025-12-09T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6966c39877caf027684cd1e0"
+  },
+  "customer_id": "CUST002",
+  "product_id": "PROD191",
+  "rating": 1,
+  "review_text": "Stopped working after two days. Useless.",
+  "has_recommended": false,
+  "review_date": {
+    "$date": "2025-12-12T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6966c39877caf027684cd1e1"
+  },
+  "customer_id": "CUST002",
+  "product_id": "PROD054",
+  "rating": 1,
+  "review_text": "Case arrived cracked and disc skips.",
+  "has_recommended": false,
+  "review_date": {
+    "$date": "2025-12-24T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6966c39877caf027684cd1e2"
+  },
+  "customer_id": "CUST002",
+  "product_id": "PROD080",
+  "rating": 2,
+  "review_text": "Only liked one song on the whole album.",
+  "has_recommended": false,
+  "review_date": {
+    "$date": "2025-12-22T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6966c39877caf027684cd1e3"
+  },
+  "customer_id": "CUST002",
+  "product_id": "PROD135",
+  "rating": 3,
+  "review_text": "Decent phone for the price, but camera is average.",
+  "has_recommended": false,
+  "review_date": {
+    "$date": "2025-12-22T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6966c39877caf027684cd1e4"
+  },
+  "customer_id": "CUST002",
+  "product_id": "PROD032",
+  "rating": 5,
+  "review_text": "A literary masterpiece! Couldn't put it down.",
+  "has_recommended": true,
+  "review_date": {
+    "$date": "2026-01-03T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6966c39877caf027684cd1e5"
+  },
+  "customer_id": "CUST002",
+  "product_id": "PROD077",
+  "rating": 3,
+  "review_text": "Good background music, but nothing special.",
+  "has_recommended": false,
+  "review_date": {
+    "$date": "2025-12-30T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6966c39877caf027684cd1e6"
+  },
+  "customer_id": "CUST002",
+  "product_id": "PROD103",
+  "rating": 2,
+  "review_text": "Touchscreen is not very responsive.",
+  "has_recommended": false,
+  "review_date": {
+    "$date": "2026-01-02T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6966c39877caf027684cd1e7"
+  },
+  "customer_id": "CUST002",
+  "product_id": "PROD056",
+  "rating": 5,
+  "review_text": "Incredible vocals and production. On repeat!",
+  "has_recommended": false,
+  "review_date": {
+    "$date": "2026-01-06T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6966c39877caf027684cd1e8"
+  },
+  "customer_id": "CUST002",
+  "product_id": "PROD098",
+  "rating": 3,
+  "review_text": "Average album, expected more.",
+  "has_recommended": false,
+  "review_date": {
+    "$date": "2026-01-03T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6966c39877caf027684cd1e9"
+  },
+  "customer_id": "CUST002",
+  "product_id": "PROD105",
+  "rating": 4,
+  "review_text": "Solid phone, battery lasts all day.",
+  "has_recommended": false,
+  "review_date": {
+    "$date": "2026-01-04T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6966c39877caf027684cd1ea"
+  },
+  "customer_id": "CUST002",
+  "product_id": "PROD117",
+  "rating": 3,
+  "review_text": "It works, but feels a bit plasticky.",
+  "has_recommended": false,
+  "review_date": {
+    "$date": "2026-01-08T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6966c39877caf027684cd1eb"
+  },
+  "customer_id": "CUST002",
+  "product_id": "PROD147",
+  "rating": 2,
+  "review_text": "Laggy interface, frustrating to use.",
+  "has_recommended": false,
+  "review_date": {
+    "$date": "2026-01-03T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6966c39877caf027684cd1ec"
+  },
+  "customer_id": "CUST002",
+  "product_id": "PROD161",
+  "rating": 1,
+  "review_text": "Loud noise and smells like burning plastic.",
+  "has_recommended": false,
+  "review_date": {
+    "$date": "2026-01-05T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6966c39877caf027684cd1ed"
+  },
+  "customer_id": "CUST002",
+  "product_id": "PROD094",
+  "rating": 4,
+  "review_text": "Great mix and high energy tracks.",
+  "has_recommended": false,
+  "review_date": {
+    "$date": "2026-01-12T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6966c39877caf027684cd1ee"
+  },
+  "customer_id": "CUST002",
+  "product_id": "PROD107",
+  "rating": 1,
+  "review_text": "Screen went black and won't turn on.",
+  "has_recommended": false,
+  "review_date": {
+    "$date": "2026-01-10T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6966c39877caf027684cd1ef"
+  },
+  "customer_id": "CUST002",
+  "product_id": "PROD141",
+  "rating": 3,
+  "review_text": "Good for calls, but not for gaming.",
+  "has_recommended": false,
+  "review_date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6966c39877caf027684cd1f0"
+  },
+  "customer_id": "CUST002",
+  "product_id": "PROD144",
+  "rating": 2,
+  "review_text": "Overheats when charging.",
+  "has_recommended": false,
+  "review_date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6966c39877caf027684cd1f1"
+  },
+  "customer_id": "CUST002",
+  "product_id": "PROD172",
+  "rating": 2,
+  "review_text": "Hard to clean and assemble.",
+  "has_recommended": false,
+  "review_date": {
+    "$date": "2026-01-10T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6966c39877caf027684cd1f2"
+  },
+  "customer_id": "CUST003",
+  "product_id": "PROD143",
+  "rating": 4,
+  "review_text": "Reliable daily driver, happy with it.",
+  "has_recommended": true,
+  "review_date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6966c39877caf027684cd1f3"
+  },
+  "customer_id": "CUST004",
+  "product_id": "PROD156",
+  "rating": 4,
+  "review_text": "Works exactly as advertised, very efficient.",
+  "has_recommended": true,
+  "review_date": {
+    "$date": "2025-12-29T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6966c39877caf027684cd1f4"
+  },
+  "customer_id": "CUST005",
+  "product_id": "PROD001",
+  "rating": 5,
+  "review_text": "A modern classic. Every chapter is engaging.",
+  "has_recommended": true,
+  "review_date": {
+    "$date": "2025-12-06T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6966c39877caf027684cd1f5"
+  },
+  "customer_id": "CUST005",
+  "product_id": "PROD081",
+  "rating": 4,
+  "review_text": "Really enjoyed the lyrics and melody.",
+  "has_recommended": false,
+  "review_date": {
+    "$date": "2025-12-04T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6966c39877caf027684cd1f6"
+  },
+  "customer_id": "CUST005",
+  "product_id": "PROD114",
+  "rating": 3,
+  "review_text": "Average battery life, but nice screen.",
+  "has_recommended": false,
+  "review_date": {
+    "$date": "2025-12-02T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6966c39877caf027684cd1f7"
+  },
+  "customer_id": "CUST005",
+  "product_id": "PROD203",
+  "rating": 4,
+  "review_text": "Came fresh and crisp. Good purchase.",
+  "has_recommended": false,
+  "review_date": {
+    "$date": "2025-12-06T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6966c39877caf027684cd1f8"
+  },
+  "customer_id": "CUST005",
+  "product_id": "PROD208",
+  "rating": 4,
+  "review_text": "Very tasty and good condition.",
+  "has_recommended": false,
+  "review_date": {
+    "$date": "2025-12-06T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6966c39877caf027684cd1f9"
+  },
+  "customer_id": "CUST005",
+  "product_id": "PROD025",
+  "rating": 5,
+  "review_text": "Beautifully written and very insightful.",
+  "has_recommended": false,
+  "review_date": {
+    "$date": "2025-12-17T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6966c39877caf027684cd1fa"
+  },
+  "customer_id": "CUST005",
+  "product_id": "PROD168",
+  "rating": 3,
+  "review_text": "Does the job, but a bit noisy.",
+  "has_recommended": false,
+  "review_date": {
+    "$date": "2025-12-17T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6966c39877caf027684cd1fb"
+  },
+  "customer_id": "CUST005",
+  "product_id": "PROD198",
+  "rating": 1,
+  "review_text": "Arrived broken. Very disappointed.",
+  "has_recommended": false,
+  "review_date": {
+    "$date": "2025-12-20T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6966c39877caf027684cd1fc"
+  },
+  "customer_id": "CUST005",
+  "product_id": "PROD014",
+  "rating": 1,
+  "review_text": "Confusing plot and poor writing.",
+  "has_recommended": false,
+  "review_date": {
+    "$date": "2025-12-21T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6966c39877caf027684cd1fd"
+  },
+  "customer_id": "CUST005",
+  "product_id": "PROD141",
+  "rating": 3,
+  "review_text": "It's fine for the price.",
+  "has_recommended": false,
+  "review_date": {
+    "$date": "2025-12-20T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6966c39877caf027684cd1fe"
+  },
+  "customer_id": "CUST005",
+  "product_id": "PROD143",
+  "rating": 4,
+  "review_text": "Fast charging is a great feature.",
+  "has_recommended": false,
+  "review_date": {
+    "$date": "2025-12-24T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6966c39877caf027684cd1ff"
+  },
+  "customer_id": "CUST005",
+  "product_id": "PROD032",
+  "rating": 1,
+  "review_text": "Boring plot and flat characters.",
+  "has_recommended": false,
+  "review_date": {
+    "$date": "2025-12-21T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6966c39877caf027684cd200"
+  },
+  "customer_id": "CUST005",
+  "product_id": "PROD063",
+  "rating": 2,
+  "review_text": "Not my style, too noisy.",
+  "has_recommended": false,
+  "review_date": {
+    "$date": "2025-12-26T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6966c39877caf027684cd201"
+  },
+  "customer_id": "CUST005",
+  "product_id": "PROD077",
+  "rating": 2,
+  "review_text": "Recording quality sounds low.",
+  "has_recommended": false,
+  "review_date": {
+    "$date": "2025-12-23T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6966c39877caf027684cd202"
+  },
+  "customer_id": "CUST005",
+  "product_id": "PROD107",
+  "rating": 1,
+  "review_text": "Screen cracked on its own!",
+  "has_recommended": false,
+  "review_date": {
+    "$date": "2025-12-23T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6966c39877caf027684cd203"
+  },
+  "customer_id": "CUST005",
+  "product_id": "PROD005",
+  "rating": 1,
+  "review_text": "Waste of money. Do not buy.",
+  "has_recommended": false,
+  "review_date": {
+    "$date": "2025-12-25T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6966c39877caf027684cd204"
+  },
+  "customer_id": "CUST005",
+  "product_id": "PROD099",
+  "rating": 1,
+  "review_text": "Disc skips constantly.",
+  "has_recommended": false,
+  "review_date": {
+    "$date": "2025-12-24T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6966c39877caf027684cd205"
+  },
+  "customer_id": "CUST005",
+  "product_id": "PROD133",
+  "rating": 3,
+  "review_text": "Decent phone, but heavy to hold.",
+  "has_recommended": false,
+  "review_date": {
+    "$date": "2025-12-30T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6966c39877caf027684cd206"
+  },
+  "customer_id": "CUST005",
+  "product_id": "PROD174",
+  "rating": 2,
+  "review_text": "Buttons are hard to press.",
+  "has_recommended": false,
+  "review_date": {
+    "$date": "2025-12-24T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6966c39877caf027684cd207"
+  },
+  "customer_id": "CUST005",
+  "product_id": "PROD002",
+  "rating": 5,
+  "review_text": "A true classic. Loved every page.",
+  "has_recommended": false,
+  "review_date": {
+    "$date": "2025-12-28T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6966c39877caf027684cd208"
+  },
+  "customer_id": "CUST005",
+  "product_id": "PROD171",
+  "rating": 1,
+  "review_text": "Complete garbage, broke immediately.",
+  "has_recommended": false,
+  "review_date": {
+    "$date": "2026-01-01T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6966c39877caf027684cd209"
+  },
+  "customer_id": "CUST005",
+  "product_id": "PROD177",
+  "rating": 1,
+  "review_text": "Dangerous! Sparked when plugged in.",
+  "has_recommended": false,
+  "review_date": {
+    "$date": "2025-12-27T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6966c39877caf027684cd20a"
+  },
+  "customer_id": "CUST005",
+  "product_id": "PROD023",
+  "rating": 3,
+  "review_text": "Okay read, but quite predictable.",
+  "has_recommended": false,
+  "review_date": {
+    "$date": "2026-01-01T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6966c39877caf027684cd20b"
+  },
+  "customer_id": "CUST005",
+  "product_id": "PROD120",
+  "rating": 3,
+  "review_text": "Good screen, but bad speaker.",
+  "has_recommended": false,
+  "review_date": {
+    "$date": "2025-12-29T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6966c39877caf027684cd20c"
+  },
+  "customer_id": "CUST005",
+  "product_id": "PROD210",
+  "rating": 5,
+  "review_text": "Super fresh! Will definitely order again.",
+  "has_recommended": false,
+  "review_date": {
+    "$date": "2026-01-04T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6966c39877caf027684cd20d"
+  },
+  "customer_id": "CUST006",
+  "product_id": "PROD059",
+  "rating": 5,
+  "review_text": "Music to my ears. Absolute perfection.",
+  "has_recommended": true,
+  "review_date": {
+    "$date": "2025-12-21T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6966c39877caf027684cd20e"
+  },
+  "customer_id": "CUST007",
+  "product_id": "PROD014",
+  "rating": 2,
+  "review_text": "Hard to follow the storyline.",
+  "has_recommended": false,
+  "review_date": {
+    "$date": "2026-01-11T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6966c39877caf027684cd20f"
+  },
+  "customer_id": "CUST007",
+  "product_id": "PROD017",
+  "rating": 4,
+  "review_text": "Engaging characters and great plot.",
+  "has_recommended": true,
+  "review_date": {
+    "$date": "2025-12-11T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6966c39877caf027684cd210"
+  },
+  "customer_id": "CUST008",
+  "product_id": "PROD067",
+  "rating": 1,
+  "review_text": "Terrible quality, I want a refund.",
+  "has_recommended": false,
+  "review_date": {
+    "$date": "2025-12-08T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6966c39877caf027684cd211"
+  },
+  "customer_id": "CUST008",
+  "product_id": "PROD144",
+  "rating": 5,
+  "review_text": "Blazing fast and looks stunning.",
+  "has_recommended": true,
+  "review_date": {
+    "$date": "2025-12-10T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6966c39877caf027684cd212"
+  },
+  "customer_id": "CUST008",
+  "product_id": "PROD182",
+  "rating": 3,
+  "review_text": "It works, but feels flimsy.",
+  "has_recommended": false,
+  "review_date": {
+    "$date": "2025-12-04T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6966c39877caf027684cd213"
+  },
+  "customer_id": "CUST008",
+  "product_id": "PROD203",
+  "rating": 4,
+  "review_text": "Good quality produce.",
+  "has_recommended": false,
+  "review_date": {
+    "$date": "2025-12-04T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6966c39877caf027684cd214"
+  },
+  "customer_id": "CUST008",
+  "product_id": "PROD208",
+  "rating": 2,
+  "review_text": "Arrived slightly bruised.",
+  "has_recommended": false,
+  "review_date": {
+    "$date": "2025-12-06T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6966c39877caf027684cd215"
+  },
+  "customer_id": "CUST008",
+  "product_id": "PROD008",
+  "rating": 3,
+  "review_text": "Average writing style, but okay story.",
+  "has_recommended": false,
+  "review_date": {
+    "$date": "2025-12-08T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6966c39877caf027684cd216"
+  },
+  "customer_id": "CUST008",
+  "product_id": "PROD028",
+  "rating": 1,
+  "review_text": "Did not enjoy this at all.",
+  "has_recommended": false,
+  "review_date": {
+    "$date": "2025-12-07T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6966c39877caf027684cd217"
+  },
+  "customer_id": "CUST008",
+  "product_id": "PROD022",
+  "rating": 1,
+  "review_text": "Print quality is poor.",
+  "has_recommended": false,
+  "review_date": {
+    "$date": "2025-12-09T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6966c39877caf027684cd218"
+  },
+  "customer_id": "CUST008",
+  "product_id": "PROD037",
+  "rating": 2,
+  "review_text": "Translation feels awkward.",
+  "has_recommended": false,
+  "review_date": {
+    "$date": "2025-12-15T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6966c39877caf027684cd219"
+  },
+  "customer_id": "CUST008",
+  "product_id": "PROD063",
+  "rating": 4,
+  "review_text": "Great vibes on this album.",
+  "has_recommended": false,
+  "review_date": {
+    "$date": "2025-12-13T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6966c39877caf027684cd21a"
+  },
+  "customer_id": "CUST008",
+  "product_id": "PROD073",
+  "rating": 2,
+  "review_text": "Songs all sound the same.",
+  "has_recommended": false,
+  "review_date": {
+    "$date": "2025-12-12T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6966c39877caf027684cd21b"
+  },
+  "customer_id": "CUST008",
+  "product_id": "PROD066",
+  "rating": 3,
+  "review_text": "It's okay listening.",
+  "has_recommended": false,
+  "review_date": {
+    "$date": "2025-12-14T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6966c39877caf027684cd21c"
+  },
+  "customer_id": "CUST008",
+  "product_id": "PROD095",
+  "rating": 4,
+  "review_text": "Solid tracks, good mix.",
+  "has_recommended": false,
+  "review_date": {
+    "$date": "2025-12-14T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6966c39877caf027684cd21d"
+  },
+  "customer_id": "CUST008",
+  "product_id": "PROD187",
+  "rating": 3,
+  "review_text": "A bit smaller than expected.",
+  "has_recommended": false,
+  "review_date": {
+    "$date": "2025-12-14T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6966c39877caf027684cd21e"
+  },
+  "customer_id": "CUST008",
+  "product_id": "PROD020",
+  "rating": 1,
+  "review_text": "Boring.",
+  "has_recommended": false,
+  "review_date": {
+    "$date": "2025-12-21T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6966c39877caf027684cd21f"
+  },
+  "customer_id": "CUST008",
+  "product_id": "PROD044",
+  "rating": 2,
+  "review_text": "Disappointing ending.",
+  "has_recommended": false,
+  "review_date": {
+    "$date": "2025-12-25T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6966c39877caf027684cd220"
+  },
+  "customer_id": "CUST008",
+  "product_id": "PROD047",
+  "rating": 4,
+  "review_text": "Thought-provoking read.",
+  "has_recommended": false,
+  "review_date": {
+    "$date": "2025-12-23T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6966c39877caf027684cd221"
+  },
+  "customer_id": "CUST008",
+  "product_id": "PROD091",
+  "rating": 1,
+  "review_text": "Hated every song.",
+  "has_recommended": false,
+  "review_date": {
+    "$date": "2025-12-23T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6966c39877caf027684cd222"
+  },
+  "customer_id": "CUST008",
+  "product_id": "PROD019",
+  "rating": 2,
+  "review_text": "Slow pacing, hard to finish.",
+  "has_recommended": false,
+  "review_date": {
+    "$date": "2025-12-28T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6966c39877caf027684cd223"
+  },
+  "customer_id": "CUST008",
+  "product_id": "PROD196",
+  "rating": 1,
+  "review_text": "Does not work at all. Returning it.",
+  "has_recommended": false,
+  "review_date": {
+    "$date": "2025-12-29T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6966c39877caf027684cd224"
+  },
+  "customer_id": "CUST010",
+  "product_id": "PROD186",
+  "rating": 4,
+  "review_text": "Good quality, would recommend.",
+  "has_recommended": true,
+  "review_date": {
+    "$date": "2025-12-09T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6966c39877caf027684cd225"
+  },
+  "customer_id": "CUST009",
+  "product_id": "PROD114",
+  "rating": 4,
+  "review_text": "Battery lasts all day, reliable.",
+  "has_recommended": true,
+  "review_date": {
+    "$date": "2025-12-26T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6966c39877caf027684cd226"
+  },
+  "customer_id": "CUST010",
+  "product_id": "PROD218",
+  "rating": 2,
+  "review_text": "Not very fresh, wilted quickly.",
+  "has_recommended": false,
+  "review_date": {
+    "$date": "2026-01-09T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6966c39877caf027684cd227"
+  },
+  "customer_id": "CUST009",
+  "product_id": "PROD149",
+  "rating": 4,
+  "review_text": "Screen is clear and responsive.",
+  "has_recommended": true,
+  "review_date": {
+    "$date": "2026-01-09T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6966c39877caf027684cd228"
+  },
+  "customer_id": "CUST011",
+  "product_id": "PROD063",
+  "rating": 4,
+  "review_text": "Very enjoyable music.",
+  "has_recommended": true,
+  "review_date": {
+    "$date": "2025-12-07T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6969013177caf027684cd229"
+  },
+  "customer_id": "CUST009",
+  "product_id": "PROD175",
+  "rating": 5,
+  "review_text": "Excellent product, highly recommended.",
+  "has_recommended": true,
+  "review_date": {
+    "$date": "2025-12-23T00:00:00.000Z"
+  }
+}]

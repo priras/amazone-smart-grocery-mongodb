@@ -1,0 +1,24 @@
+{
+  name: 'Google Pixel 6a',
+  product_id: 'PROD149',
+  type: 'mobile_phone',
+  price: 399.99,
+  avg_rating: 4,
+  recommendation_count: 1
+}
+{
+  name: 'Samsung Galaxy M34',
+  product_id: 'PROD144',
+  type: 'mobile_phone',
+  price: 279.99,
+  avg_rating: 3.5,
+  recommendation_count: 1
+}
+{
+  name: 'Xiaomi Redmi Note 13 Pro',
+  product_id: 'PROD114',
+  type: 'mobile_phone',
+  price: 399.99,
+  avg_rating: 3.5,
+  recommendation_count: 1
+}

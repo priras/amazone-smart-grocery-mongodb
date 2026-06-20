@@ -1,0 +1,4800 @@
+[{
+  "_id": {
+    "$oid": "6959b68777caf027684ccf9c"
+  },
+  "product_id": "PROD015",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 139,
+  "warehouse_location": "Manchester, Greater Manchester, UK",
+  "warehouse_name": "Manchester Central Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959b68777caf027684ccfda"
+  },
+  "product_id": "PROD046",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 99,
+  "warehouse_location": "Manchester, Greater Manchester, UK",
+  "warehouse_name": "Manchester Central Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959b68777caf027684ccfdd"
+  },
+  "product_id": "PROD047",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 143,
+  "warehouse_location": "Manchester, Greater Manchester, UK",
+  "warehouse_name": "Manchester Central Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959b68777caf027684ccfe0"
+  },
+  "product_id": "PROD049",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 170,
+  "warehouse_location": "Manchester, Greater Manchester, UK",
+  "warehouse_name": "Manchester Central Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959b68777caf027684ccf86"
+  },
+  "product_id": "PROD004",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 87,
+  "warehouse_location": "Manchester, Greater Manchester, UK",
+  "warehouse_name": "Manchester Central Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959b68777caf027684ccfbe"
+  },
+  "product_id": "PROD032",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 173,
+  "warehouse_location": "Manchester, Greater Manchester, UK",
+  "warehouse_name": "Manchester Central Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959b68777caf027684ccfc0"
+  },
+  "product_id": "PROD033",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 81,
+  "warehouse_location": "Manchester, Greater Manchester, UK",
+  "warehouse_name": "Manchester Central Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959b68777caf027684ccfd0"
+  },
+  "product_id": "PROD041",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 86,
+  "warehouse_location": "Manchester, Greater Manchester, UK",
+  "warehouse_name": "Manchester Central Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959b68777caf027684ccfd5"
+  },
+  "product_id": "PROD043",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 120,
+  "warehouse_location": "Manchester, Greater Manchester, UK",
+  "warehouse_name": "Manchester Central Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959b68777caf027684ccfd9"
+  },
+  "product_id": "PROD045",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 148,
+  "warehouse_location": "Manchester, Greater Manchester, UK",
+  "warehouse_name": "Manchester Central Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959b68777caf027684ccfa4"
+  },
+  "product_id": "PROD019",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 118,
+  "warehouse_location": "Manchester, Greater Manchester, UK",
+  "warehouse_name": "Manchester Central Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959b68777caf027684ccfb4"
+  },
+  "product_id": "PROD027",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 121,
+  "warehouse_location": "Manchester, Greater Manchester, UK",
+  "warehouse_name": "Manchester Central Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959b68777caf027684ccfcc"
+  },
+  "product_id": "PROD039",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 130,
+  "warehouse_location": "Manchester, Greater Manchester, UK",
+  "warehouse_name": "Manchester Central Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959b68777caf027684ccfd1"
+  },
+  "product_id": "PROD041",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 92,
+  "warehouse_location": "Manchester, Greater Manchester, UK",
+  "warehouse_name": "Manchester Central Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959b68777caf027684ccf87"
+  },
+  "product_id": "PROD004",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 91,
+  "warehouse_location": "Manchester, Greater Manchester, UK",
+  "warehouse_name": "Manchester Central Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959b68777caf027684ccf95"
+  },
+  "product_id": "PROD011",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 121,
+  "warehouse_location": "Manchester, Greater Manchester, UK",
+  "warehouse_name": "Manchester Central Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959b68777caf027684ccfac"
+  },
+  "product_id": "PROD023",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 146,
+  "warehouse_location": "Manchester, Greater Manchester, UK",
+  "warehouse_name": "Manchester Central Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959b68777caf027684ccfc2"
+  },
+  "product_id": "PROD034",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 147,
+  "warehouse_location": "Manchester, Greater Manchester, UK",
+  "warehouse_name": "Manchester Central Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959b68777caf027684ccfd3"
+  },
+  "product_id": "PROD042",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 138,
+  "warehouse_location": "Manchester, Greater Manchester, UK",
+  "warehouse_name": "Manchester Central Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959b68777caf027684ccfdc"
+  },
+  "product_id": "PROD047",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 137,
+  "warehouse_location": "Manchester, Greater Manchester, UK",
+  "warehouse_name": "Manchester Central Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959b68777caf027684ccfe1"
+  },
+  "product_id": "PROD049",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 163,
+  "warehouse_location": "Manchester, Greater Manchester, UK",
+  "warehouse_name": "Manchester Central Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959b68777caf027684ccf82"
+  },
+  "product_id": "PROD002",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 98,
+  "warehouse_location": "Manchester, Greater Manchester, UK",
+  "warehouse_name": "Manchester Central Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959b68777caf027684ccf88"
+  },
+  "product_id": "PROD005",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 132,
+  "warehouse_location": "Manchester, Greater Manchester, UK",
+  "warehouse_name": "Manchester Central Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959b68777caf027684ccf90"
+  },
+  "product_id": "PROD009",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 141,
+  "warehouse_location": "Manchester, Greater Manchester, UK",
+  "warehouse_name": "Manchester Central Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959b68777caf027684ccf9d"
+  },
+  "product_id": "PROD015",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 146,
+  "warehouse_location": "Manchester, Greater Manchester, UK",
+  "warehouse_name": "Manchester Central Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959b68777caf027684ccfb2"
+  },
+  "product_id": "PROD026",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 104,
+  "warehouse_location": "Manchester, Greater Manchester, UK",
+  "warehouse_name": "Manchester Central Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959b68777caf027684ccfb7"
+  },
+  "product_id": "PROD028",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 70,
+  "warehouse_location": "Manchester, Greater Manchester, UK",
+  "warehouse_name": "Manchester Central Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959b68777caf027684ccfbd"
+  },
+  "product_id": "PROD031",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 129,
+  "warehouse_location": "Manchester, Greater Manchester, UK",
+  "warehouse_name": "Manchester Central Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959b68777caf027684ccf80"
+  },
+  "product_id": "PROD001",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 120,
+  "warehouse_location": "Manchester, Greater Manchester, UK",
+  "warehouse_name": "Manchester Central Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959b68777caf027684ccf8d"
+  },
+  "product_id": "PROD007",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 158,
+  "warehouse_location": "Manchester, Greater Manchester, UK",
+  "warehouse_name": "Manchester Central Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959b68777caf027684ccf94"
+  },
+  "product_id": "PROD011",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 128,
+  "warehouse_location": "Manchester, Greater Manchester, UK",
+  "warehouse_name": "Manchester Central Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959b68777caf027684ccf99"
+  },
+  "product_id": "PROD013",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 168,
+  "warehouse_location": "Manchester, Greater Manchester, UK",
+  "warehouse_name": "Manchester Central Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959b68777caf027684ccfc7"
+  },
+  "product_id": "PROD036",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 73,
+  "warehouse_location": "Manchester, Greater Manchester, UK",
+  "warehouse_name": "Manchester Central Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959b68777caf027684ccfe2"
+  },
+  "product_id": "PROD050",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 118,
+  "warehouse_location": "Manchester, Greater Manchester, UK",
+  "warehouse_name": "Manchester Central Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959b68777caf027684ccf81"
+  },
+  "product_id": "PROD001",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 112,
+  "warehouse_location": "Manchester, Greater Manchester, UK",
+  "warehouse_name": "Manchester Central Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959b68777caf027684ccf84"
+  },
+  "product_id": "PROD003",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 150,
+  "warehouse_location": "Manchester, Greater Manchester, UK",
+  "warehouse_name": "Manchester Central Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959b68777caf027684ccf9e"
+  },
+  "product_id": "PROD016",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 67,
+  "warehouse_location": "Manchester, Greater Manchester, UK",
+  "warehouse_name": "Manchester Central Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959b68777caf027684ccfa0"
+  },
+  "product_id": "PROD017",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 154,
+  "warehouse_location": "Manchester, Greater Manchester, UK",
+  "warehouse_name": "Manchester Central Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959b68777caf027684ccfa1"
+  },
+  "product_id": "PROD017",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 149,
+  "warehouse_location": "Manchester, Greater Manchester, UK",
+  "warehouse_name": "Manchester Central Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959b68777caf027684ccfa2"
+  },
+  "product_id": "PROD018",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 90,
+  "warehouse_location": "Manchester, Greater Manchester, UK",
+  "warehouse_name": "Manchester Central Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959b68777caf027684ccfb1"
+  },
+  "product_id": "PROD025",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 164,
+  "warehouse_location": "Manchester, Greater Manchester, UK",
+  "warehouse_name": "Manchester Central Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959b68777caf027684ccfb6"
+  },
+  "product_id": "PROD028",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 66,
+  "warehouse_location": "Manchester, Greater Manchester, UK",
+  "warehouse_name": "Manchester Central Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959b68777caf027684ccfbb"
+  },
+  "product_id": "PROD030",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 98,
+  "warehouse_location": "Manchester, Greater Manchester, UK",
+  "warehouse_name": "Manchester Central Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959b68777caf027684ccfc8"
+  },
+  "product_id": "PROD037",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 160,
+  "warehouse_location": "Manchester, Greater Manchester, UK",
+  "warehouse_name": "Manchester Central Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959b68777caf027684ccfd2"
+  },
+  "product_id": "PROD042",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 144,
+  "warehouse_location": "Manchester, Greater Manchester, UK",
+  "warehouse_name": "Manchester Central Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959b68777caf027684ccfdb"
+  },
+  "product_id": "PROD046",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 94,
+  "warehouse_location": "Manchester, Greater Manchester, UK",
+  "warehouse_name": "Manchester Central Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959b68777caf027684ccf8a"
+  },
+  "product_id": "PROD006",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 110,
+  "warehouse_location": "Manchester, Greater Manchester, UK",
+  "warehouse_name": "Manchester Central Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959b68777caf027684ccf8f"
+  },
+  "product_id": "PROD008",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 79,
+  "warehouse_location": "Manchester, Greater Manchester, UK",
+  "warehouse_name": "Manchester Central Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959b68777caf027684ccfa8"
+  },
+  "product_id": "PROD021",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 75,
+  "warehouse_location": "Manchester, Greater Manchester, UK",
+  "warehouse_name": "Manchester Central Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959b68777caf027684ccfaf"
+  },
+  "product_id": "PROD024",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 93,
+  "warehouse_location": "Manchester, Greater Manchester, UK",
+  "warehouse_name": "Manchester Central Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959b68777caf027684ccf8e"
+  },
+  "product_id": "PROD008",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 73,
+  "warehouse_location": "Manchester, Greater Manchester, UK",
+  "warehouse_name": "Manchester Central Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959b68777caf027684ccfa3"
+  },
+  "product_id": "PROD018",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 86,
+  "warehouse_location": "Manchester, Greater Manchester, UK",
+  "warehouse_name": "Manchester Central Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959b68777caf027684ccfab"
+  },
+  "product_id": "PROD022",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 127,
+  "warehouse_location": "Manchester, Greater Manchester, UK",
+  "warehouse_name": "Manchester Central Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959b68777caf027684ccfad"
+  },
+  "product_id": "PROD023",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 140,
+  "warehouse_location": "Manchester, Greater Manchester, UK",
+  "warehouse_name": "Manchester Central Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959b68777caf027684ccfc5"
+  },
+  "product_id": "PROD035",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 122,
+  "warehouse_location": "Manchester, Greater Manchester, UK",
+  "warehouse_name": "Manchester Central Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959b68777caf027684ccfd6"
+  },
+  "product_id": "PROD044",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 71,
+  "warehouse_location": "Manchester, Greater Manchester, UK",
+  "warehouse_name": "Manchester Central Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959b68777caf027684ccfd7"
+  },
+  "product_id": "PROD044",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 77,
+  "warehouse_location": "Manchester, Greater Manchester, UK",
+  "warehouse_name": "Manchester Central Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959b68777caf027684ccfde"
+  },
+  "product_id": "PROD048",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 82,
+  "warehouse_location": "Manchester, Greater Manchester, UK",
+  "warehouse_name": "Manchester Central Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959b68777caf027684ccfe3"
+  },
+  "product_id": "PROD050",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 111,
+  "warehouse_location": "Manchester, Greater Manchester, UK",
+  "warehouse_name": "Manchester Central Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959b68777caf027684ccf8c"
+  },
+  "product_id": "PROD007",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 165,
+  "warehouse_location": "Manchester, Greater Manchester, UK",
+  "warehouse_name": "Manchester Central Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959b68777caf027684ccf9a"
+  },
+  "product_id": "PROD014",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 102,
+  "warehouse_location": "Manchester, Greater Manchester, UK",
+  "warehouse_name": "Manchester Central Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959b68777caf027684ccfbc"
+  },
+  "product_id": "PROD031",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 136,
+  "warehouse_location": "Manchester, Greater Manchester, UK",
+  "warehouse_name": "Manchester Central Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959b68777caf027684ccfbf"
+  },
+  "product_id": "PROD032",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 180,
+  "warehouse_location": "Manchester, Greater Manchester, UK",
+  "warehouse_name": "Manchester Central Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959b68777caf027684ccfc4"
+  },
+  "product_id": "PROD035",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 116,
+  "warehouse_location": "Manchester, Greater Manchester, UK",
+  "warehouse_name": "Manchester Central Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959b68777caf027684ccfd8"
+  },
+  "product_id": "PROD045",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 155,
+  "warehouse_location": "Manchester, Greater Manchester, UK",
+  "warehouse_name": "Manchester Central Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959b68777caf027684ccfdf"
+  },
+  "product_id": "PROD048",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 88,
+  "warehouse_location": "Manchester, Greater Manchester, UK",
+  "warehouse_name": "Manchester Central Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959b68777caf027684ccf83"
+  },
+  "product_id": "PROD002",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 105,
+  "warehouse_location": "Manchester, Greater Manchester, UK",
+  "warehouse_name": "Manchester Central Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959b68777caf027684ccf92"
+  },
+  "product_id": "PROD010",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 95,
+  "warehouse_location": "Manchester, Greater Manchester, UK",
+  "warehouse_name": "Manchester Central Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959b68777caf027684ccf9b"
+  },
+  "product_id": "PROD014",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 97,
+  "warehouse_location": "Manchester, Greater Manchester, UK",
+  "warehouse_name": "Manchester Central Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959b68777caf027684ccfb0"
+  },
+  "product_id": "PROD025",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 171,
+  "warehouse_location": "Manchester, Greater Manchester, UK",
+  "warehouse_name": "Manchester Central Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959b68777caf027684ccfb5"
+  },
+  "product_id": "PROD027",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 128,
+  "warehouse_location": "Manchester, Greater Manchester, UK",
+  "warehouse_name": "Manchester Central Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959b68777caf027684ccfc1"
+  },
+  "product_id": "PROD033",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 76,
+  "warehouse_location": "Manchester, Greater Manchester, UK",
+  "warehouse_name": "Manchester Central Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959b68777caf027684ccfc6"
+  },
+  "product_id": "PROD036",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 69,
+  "warehouse_location": "Manchester, Greater Manchester, UK",
+  "warehouse_name": "Manchester Central Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959b68777caf027684ccfca"
+  },
+  "product_id": "PROD038",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 94,
+  "warehouse_location": "Manchester, Greater Manchester, UK",
+  "warehouse_name": "Manchester Central Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959b68777caf027684ccfce"
+  },
+  "product_id": "PROD040",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 178,
+  "warehouse_location": "Manchester, Greater Manchester, UK",
+  "warehouse_name": "Manchester Central Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959b68777caf027684ccf85"
+  },
+  "product_id": "PROD003",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 143,
+  "warehouse_location": "Manchester, Greater Manchester, UK",
+  "warehouse_name": "Manchester Central Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959b68777caf027684ccf91"
+  },
+  "product_id": "PROD009",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 135,
+  "warehouse_location": "Manchester, Greater Manchester, UK",
+  "warehouse_name": "Manchester Central Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959b68777caf027684ccfa5"
+  },
+  "product_id": "PROD019",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 110,
+  "warehouse_location": "Manchester, Greater Manchester, UK",
+  "warehouse_name": "Manchester Central Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959b68777caf027684ccfb3"
+  },
+  "product_id": "PROD026",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 99,
+  "warehouse_location": "Manchester, Greater Manchester, UK",
+  "warehouse_name": "Manchester Central Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959b68777caf027684ccfcf"
+  },
+  "product_id": "PROD040",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 171,
+  "warehouse_location": "Manchester, Greater Manchester, UK",
+  "warehouse_name": "Manchester Central Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959b68777caf027684ccf8b"
+  },
+  "product_id": "PROD006",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 104,
+  "warehouse_location": "Manchester, Greater Manchester, UK",
+  "warehouse_name": "Manchester Central Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959b68777caf027684ccf97"
+  },
+  "product_id": "PROD012",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 90,
+  "warehouse_location": "Manchester, Greater Manchester, UK",
+  "warehouse_name": "Manchester Central Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959b68777caf027684ccf98"
+  },
+  "product_id": "PROD013",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 176,
+  "warehouse_location": "Manchester, Greater Manchester, UK",
+  "warehouse_name": "Manchester Central Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959b68777caf027684ccf9f"
+  },
+  "product_id": "PROD016",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 72,
+  "warehouse_location": "Manchester, Greater Manchester, UK",
+  "warehouse_name": "Manchester Central Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959b68777caf027684ccfc3"
+  },
+  "product_id": "PROD034",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 140,
+  "warehouse_location": "Manchester, Greater Manchester, UK",
+  "warehouse_name": "Manchester Central Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959b68777caf027684ccfc9"
+  },
+  "product_id": "PROD037",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 154,
+  "warehouse_location": "Manchester, Greater Manchester, UK",
+  "warehouse_name": "Manchester Central Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959b68777caf027684ccfa6"
+  },
+  "product_id": "PROD020",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 162,
+  "warehouse_location": "Manchester, Greater Manchester, UK",
+  "warehouse_name": "Manchester Central Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959b68777caf027684ccfaa"
+  },
+  "product_id": "PROD022",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 133,
+  "warehouse_location": "Manchester, Greater Manchester, UK",
+  "warehouse_name": "Manchester Central Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959b68777caf027684ccfba"
+  },
+  "product_id": "PROD030",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 92,
+  "warehouse_location": "Manchester, Greater Manchester, UK",
+  "warehouse_name": "Manchester Central Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959b68777caf027684ccfcb"
+  },
+  "product_id": "PROD038",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 89,
+  "warehouse_location": "Manchester, Greater Manchester, UK",
+  "warehouse_name": "Manchester Central Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959b68777caf027684ccf93"
+  },
+  "product_id": "PROD010",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 101,
+  "warehouse_location": "Manchester, Greater Manchester, UK",
+  "warehouse_name": "Manchester Central Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959b68777caf027684ccf96"
+  },
+  "product_id": "PROD012",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 84,
+  "warehouse_location": "Manchester, Greater Manchester, UK",
+  "warehouse_name": "Manchester Central Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959b68777caf027684ccfa7"
+  },
+  "product_id": "PROD020",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 169,
+  "warehouse_location": "Manchester, Greater Manchester, UK",
+  "warehouse_name": "Manchester Central Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959b68777caf027684ccfae"
+  },
+  "product_id": "PROD024",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 88,
+  "warehouse_location": "Manchester, Greater Manchester, UK",
+  "warehouse_name": "Manchester Central Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959b68777caf027684ccfb9"
+  },
+  "product_id": "PROD029",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 151,
+  "warehouse_location": "Manchester, Greater Manchester, UK",
+  "warehouse_name": "Manchester Central Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959b68777caf027684ccfd4"
+  },
+  "product_id": "PROD043",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 114,
+  "warehouse_location": "Manchester, Greater Manchester, UK",
+  "warehouse_name": "Manchester Central Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959b68777caf027684ccf89"
+  },
+  "product_id": "PROD005",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 126,
+  "warehouse_location": "Manchester, Greater Manchester, UK",
+  "warehouse_name": "Manchester Central Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959b68777caf027684ccfa9"
+  },
+  "product_id": "PROD021",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 80,
+  "warehouse_location": "Manchester, Greater Manchester, UK",
+  "warehouse_name": "Manchester Central Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959b68777caf027684ccfb8"
+  },
+  "product_id": "PROD029",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 157,
+  "warehouse_location": "Manchester, Greater Manchester, UK",
+  "warehouse_name": "Manchester Central Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959b68777caf027684ccfcd"
+  },
+  "product_id": "PROD039",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 123,
+  "warehouse_location": "Manchester, Greater Manchester, UK",
+  "warehouse_name": "Manchester Central Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959b6f777caf027684ccffc"
+  },
+  "product_id": "PROD063",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 176,
+  "warehouse_location": "Salford, Greater Manchester, UK",
+  "warehouse_name": "Salford Distribution Centre"
+},
+{
+  "_id": {
+    "$oid": "6959b6f777caf027684cd00d"
+  },
+  "product_id": "PROD071",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 81,
+  "warehouse_location": "Salford, Greater Manchester, UK",
+  "warehouse_name": "Salford Distribution Centre"
+},
+{
+  "_id": {
+    "$oid": "6959b6f777caf027684cd021"
+  },
+  "product_id": "PROD081",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 130,
+  "warehouse_location": "Salford, Greater Manchester, UK",
+  "warehouse_name": "Salford Distribution Centre"
+},
+{
+  "_id": {
+    "$oid": "6959b6f777caf027684cd029"
+  },
+  "product_id": "PROD085",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 121,
+  "warehouse_location": "Salford, Greater Manchester, UK",
+  "warehouse_name": "Salford Distribution Centre"
+},
+{
+  "_id": {
+    "$oid": "6959b6f777caf027684cd02c"
+  },
+  "product_id": "PROD087",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 159,
+  "warehouse_location": "Salford, Greater Manchester, UK",
+  "warehouse_name": "Salford Distribution Centre"
+},
+{
+  "_id": {
+    "$oid": "6959b6f777caf027684cd037"
+  },
+  "product_id": "PROD092",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 137,
+  "warehouse_location": "Salford, Greater Manchester, UK",
+  "warehouse_name": "Salford Distribution Centre"
+},
+{
+  "_id": {
+    "$oid": "6959b6f777caf027684ccfea"
+  },
+  "product_id": "PROD054",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 82,
+  "warehouse_location": "Salford, Greater Manchester, UK",
+  "warehouse_name": "Salford Distribution Centre"
+},
+{
+  "_id": {
+    "$oid": "6959b6f777caf027684cd022"
+  },
+  "product_id": "PROD082",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 174,
+  "warehouse_location": "Salford, Greater Manchester, UK",
+  "warehouse_name": "Salford Distribution Centre"
+},
+{
+  "_id": {
+    "$oid": "6959b6f777caf027684cd031"
+  },
+  "product_id": "PROD089",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 124,
+  "warehouse_location": "Salford, Greater Manchester, UK",
+  "warehouse_name": "Salford Distribution Centre"
+},
+{
+  "_id": {
+    "$oid": "6959b6f777caf027684ccfe9"
+  },
+  "product_id": "PROD053",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 148,
+  "warehouse_location": "Salford, Greater Manchester, UK",
+  "warehouse_name": "Salford Distribution Centre"
+},
+{
+  "_id": {
+    "$oid": "6959b6f777caf027684ccfee"
+  },
+  "product_id": "PROD056",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 109,
+  "warehouse_location": "Salford, Greater Manchester, UK",
+  "warehouse_name": "Salford Distribution Centre"
+},
+{
+  "_id": {
+    "$oid": "6959b6f777caf027684ccff0"
+  },
+  "product_id": "PROD057",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 168,
+  "warehouse_location": "Salford, Greater Manchester, UK",
+  "warehouse_name": "Salford Distribution Centre"
+},
+{
+  "_id": {
+    "$oid": "6959b6f777caf027684ccff2"
+  },
+  "product_id": "PROD058",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 74,
+  "warehouse_location": "Salford, Greater Manchester, UK",
+  "warehouse_name": "Salford Distribution Centre"
+},
+{
+  "_id": {
+    "$oid": "6959b6f777caf027684cd006"
+  },
+  "product_id": "PROD068",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 91,
+  "warehouse_location": "Salford, Greater Manchester, UK",
+  "warehouse_name": "Salford Distribution Centre"
+},
+{
+  "_id": {
+    "$oid": "6959b6f777caf027684cd01e"
+  },
+  "product_id": "PROD080",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 93,
+  "warehouse_location": "Salford, Greater Manchester, UK",
+  "warehouse_name": "Salford Distribution Centre"
+},
+{
+  "_id": {
+    "$oid": "6959b6f777caf027684cd032"
+  },
+  "product_id": "PROD090",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 177,
+  "warehouse_location": "Salford, Greater Manchester, UK",
+  "warehouse_name": "Salford Distribution Centre"
+},
+{
+  "_id": {
+    "$oid": "6959b6f777caf027684cd038"
+  },
+  "product_id": "PROD093",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 116,
+  "warehouse_location": "Salford, Greater Manchester, UK",
+  "warehouse_name": "Salford Distribution Centre"
+},
+{
+  "_id": {
+    "$oid": "6959b6f777caf027684cd03c"
+  },
+  "product_id": "PROD095",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 156,
+  "warehouse_location": "Salford, Greater Manchester, UK",
+  "warehouse_name": "Salford Distribution Centre"
+},
+{
+  "_id": {
+    "$oid": "6959b6f777caf027684cd03f"
+  },
+  "product_id": "PROD096",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 95,
+  "warehouse_location": "Salford, Greater Manchester, UK",
+  "warehouse_name": "Salford Distribution Centre"
+},
+{
+  "_id": {
+    "$oid": "6959b6f777caf027684cd041"
+  },
+  "product_id": "PROD097",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 144,
+  "warehouse_location": "Salford, Greater Manchester, UK",
+  "warehouse_name": "Salford Distribution Centre"
+},
+{
+  "_id": {
+    "$oid": "6959b6f777caf027684ccfed"
+  },
+  "product_id": "PROD055",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 127,
+  "warehouse_location": "Salford, Greater Manchester, UK",
+  "warehouse_name": "Salford Distribution Centre"
+},
+{
+  "_id": {
+    "$oid": "6959b6f777caf027684ccff1"
+  },
+  "product_id": "PROD057",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 161,
+  "warehouse_location": "Salford, Greater Manchester, UK",
+  "warehouse_name": "Salford Distribution Centre"
+},
+{
+  "_id": {
+    "$oid": "6959b6f777caf027684cd002"
+  },
+  "product_id": "PROD066",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 68,
+  "warehouse_location": "Salford, Greater Manchester, UK",
+  "warehouse_name": "Salford Distribution Centre"
+},
+{
+  "_id": {
+    "$oid": "6959b6f777caf027684cd010"
+  },
+  "product_id": "PROD073",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 145,
+  "warehouse_location": "Salford, Greater Manchester, UK",
+  "warehouse_name": "Salford Distribution Centre"
+},
+{
+  "_id": {
+    "$oid": "6959b6f777caf027684ccfec"
+  },
+  "product_id": "PROD055",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 134,
+  "warehouse_location": "Salford, Greater Manchester, UK",
+  "warehouse_name": "Salford Distribution Centre"
+},
+{
+  "_id": {
+    "$oid": "6959b6f777caf027684ccfef"
+  },
+  "product_id": "PROD056",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 114,
+  "warehouse_location": "Salford, Greater Manchester, UK",
+  "warehouse_name": "Salford Distribution Centre"
+},
+{
+  "_id": {
+    "$oid": "6959b6f777caf027684cd007"
+  },
+  "product_id": "PROD068",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 87,
+  "warehouse_location": "Salford, Greater Manchester, UK",
+  "warehouse_name": "Salford Distribution Centre"
+},
+{
+  "_id": {
+    "$oid": "6959b6f777caf027684cd00e"
+  },
+  "product_id": "PROD072",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 133,
+  "warehouse_location": "Salford, Greater Manchester, UK",
+  "warehouse_name": "Salford Distribution Centre"
+},
+{
+  "_id": {
+    "$oid": "6959b6f777caf027684cd00f"
+  },
+  "product_id": "PROD072",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 126,
+  "warehouse_location": "Salford, Greater Manchester, UK",
+  "warehouse_name": "Salford Distribution Centre"
+},
+{
+  "_id": {
+    "$oid": "6959b6f777caf027684cd015"
+  },
+  "product_id": "PROD075",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 165,
+  "warehouse_location": "Salford, Greater Manchester, UK",
+  "warehouse_name": "Salford Distribution Centre"
+},
+{
+  "_id": {
+    "$oid": "6959b6f777caf027684cd036"
+  },
+  "product_id": "PROD092",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 143,
+  "warehouse_location": "Salford, Greater Manchester, UK",
+  "warehouse_name": "Salford Distribution Centre"
+},
+{
+  "_id": {
+    "$oid": "6959b6f777caf027684cd045"
+  },
+  "product_id": "PROD099",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 162,
+  "warehouse_location": "Salford, Greater Manchester, UK",
+  "warehouse_name": "Salford Distribution Centre"
+},
+{
+  "_id": {
+    "$oid": "6959b6f777caf027684cd009"
+  },
+  "product_id": "PROD069",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 112,
+  "warehouse_location": "Salford, Greater Manchester, UK",
+  "warehouse_name": "Salford Distribution Centre"
+},
+{
+  "_id": {
+    "$oid": "6959b6f777caf027684cd018"
+  },
+  "product_id": "PROD077",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 121,
+  "warehouse_location": "Salford, Greater Manchester, UK",
+  "warehouse_name": "Salford Distribution Centre"
+},
+{
+  "_id": {
+    "$oid": "6959b6f777caf027684cd024"
+  },
+  "product_id": "PROD083",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 81,
+  "warehouse_location": "Salford, Greater Manchester, UK",
+  "warehouse_name": "Salford Distribution Centre"
+},
+{
+  "_id": {
+    "$oid": "6959b6f777caf027684cd02a"
+  },
+  "product_id": "PROD086",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 70,
+  "warehouse_location": "Salford, Greater Manchester, UK",
+  "warehouse_name": "Salford Distribution Centre"
+},
+{
+  "_id": {
+    "$oid": "6959b6f777caf027684cd02b"
+  },
+  "product_id": "PROD086",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 75,
+  "warehouse_location": "Salford, Greater Manchester, UK",
+  "warehouse_name": "Salford Distribution Centre"
+},
+{
+  "_id": {
+    "$oid": "6959b6f777caf027684ccfff"
+  },
+  "product_id": "PROD064",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 97,
+  "warehouse_location": "Salford, Greater Manchester, UK",
+  "warehouse_name": "Salford Distribution Centre"
+},
+{
+  "_id": {
+    "$oid": "6959b6f777caf027684cd011"
+  },
+  "product_id": "PROD073",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 139,
+  "warehouse_location": "Salford, Greater Manchester, UK",
+  "warehouse_name": "Salford Distribution Centre"
+},
+{
+  "_id": {
+    "$oid": "6959b6f777caf027684cd028"
+  },
+  "product_id": "PROD085",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 115,
+  "warehouse_location": "Salford, Greater Manchester, UK",
+  "warehouse_name": "Salford Distribution Centre"
+},
+{
+  "_id": {
+    "$oid": "6959b6f777caf027684cd042"
+  },
+  "product_id": "PROD098",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 83,
+  "warehouse_location": "Salford, Greater Manchester, UK",
+  "warehouse_name": "Salford Distribution Centre"
+},
+{
+  "_id": {
+    "$oid": "6959b6f777caf027684ccfe6"
+  },
+  "product_id": "PROD052",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 97,
+  "warehouse_location": "Salford, Greater Manchester, UK",
+  "warehouse_name": "Salford Distribution Centre"
+},
+{
+  "_id": {
+    "$oid": "6959b6f777caf027684ccfe8"
+  },
+  "product_id": "PROD053",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 155,
+  "warehouse_location": "Salford, Greater Manchester, UK",
+  "warehouse_name": "Salford Distribution Centre"
+},
+{
+  "_id": {
+    "$oid": "6959b6f777caf027684ccfeb"
+  },
+  "product_id": "PROD054",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 88,
+  "warehouse_location": "Salford, Greater Manchester, UK",
+  "warehouse_name": "Salford Distribution Centre"
+},
+{
+  "_id": {
+    "$oid": "6959b6f777caf027684cd01d"
+  },
+  "product_id": "PROD079",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 151,
+  "warehouse_location": "Salford, Greater Manchester, UK",
+  "warehouse_name": "Salford Distribution Centre"
+},
+{
+  "_id": {
+    "$oid": "6959b6f777caf027684cd027"
+  },
+  "product_id": "PROD084",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 142,
+  "warehouse_location": "Salford, Greater Manchester, UK",
+  "warehouse_name": "Salford Distribution Centre"
+},
+{
+  "_id": {
+    "$oid": "6959b6f777caf027684cd03b"
+  },
+  "product_id": "PROD094",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 78,
+  "warehouse_location": "Salford, Greater Manchester, UK",
+  "warehouse_name": "Salford Distribution Centre"
+},
+{
+  "_id": {
+    "$oid": "6959b6f777caf027684ccfe4"
+  },
+  "product_id": "PROD051",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 122,
+  "warehouse_location": "Salford, Greater Manchester, UK",
+  "warehouse_name": "Salford Distribution Centre"
+},
+{
+  "_id": {
+    "$oid": "6959b6f777caf027684cd001"
+  },
+  "product_id": "PROD065",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 145,
+  "warehouse_location": "Salford, Greater Manchester, UK",
+  "warehouse_name": "Salford Distribution Centre"
+},
+{
+  "_id": {
+    "$oid": "6959b6f777caf027684cd017"
+  },
+  "product_id": "PROD076",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 99,
+  "warehouse_location": "Salford, Greater Manchester, UK",
+  "warehouse_name": "Salford Distribution Centre"
+},
+{
+  "_id": {
+    "$oid": "6959b6f777caf027684cd003"
+  },
+  "product_id": "PROD066",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 72,
+  "warehouse_location": "Salford, Greater Manchester, UK",
+  "warehouse_name": "Salford Distribution Centre"
+},
+{
+  "_id": {
+    "$oid": "6959b6f777caf027684cd004"
+  },
+  "product_id": "PROD067",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 153,
+  "warehouse_location": "Salford, Greater Manchester, UK",
+  "warehouse_name": "Salford Distribution Centre"
+},
+{
+  "_id": {
+    "$oid": "6959b6f777caf027684cd005"
+  },
+  "product_id": "PROD067",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 147,
+  "warehouse_location": "Salford, Greater Manchester, UK",
+  "warehouse_name": "Salford Distribution Centre"
+},
+{
+  "_id": {
+    "$oid": "6959b6f777caf027684cd019"
+  },
+  "product_id": "PROD077",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 127,
+  "warehouse_location": "Salford, Greater Manchester, UK",
+  "warehouse_name": "Salford Distribution Centre"
+},
+{
+  "_id": {
+    "$oid": "6959b6f777caf027684cd01c"
+  },
+  "product_id": "PROD079",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 158,
+  "warehouse_location": "Salford, Greater Manchester, UK",
+  "warehouse_name": "Salford Distribution Centre"
+},
+{
+  "_id": {
+    "$oid": "6959b6f777caf027684cd03d"
+  },
+  "product_id": "PROD095",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 149,
+  "warehouse_location": "Salford, Greater Manchester, UK",
+  "warehouse_name": "Salford Distribution Centre"
+},
+{
+  "_id": {
+    "$oid": "6959b6f777caf027684ccff4"
+  },
+  "product_id": "PROD059",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 141,
+  "warehouse_location": "Salford, Greater Manchester, UK",
+  "warehouse_name": "Salford Distribution Centre"
+},
+{
+  "_id": {
+    "$oid": "6959b6f777caf027684ccff5"
+  },
+  "product_id": "PROD059",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 136,
+  "warehouse_location": "Salford, Greater Manchester, UK",
+  "warehouse_name": "Salford Distribution Centre"
+},
+{
+  "_id": {
+    "$oid": "6959b6f777caf027684cd016"
+  },
+  "product_id": "PROD076",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 104,
+  "warehouse_location": "Salford, Greater Manchester, UK",
+  "warehouse_name": "Salford Distribution Centre"
+},
+{
+  "_id": {
+    "$oid": "6959b6f777caf027684cd034"
+  },
+  "product_id": "PROD091",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 86,
+  "warehouse_location": "Salford, Greater Manchester, UK",
+  "warehouse_name": "Salford Distribution Centre"
+},
+{
+  "_id": {
+    "$oid": "6959b6f777caf027684cd035"
+  },
+  "product_id": "PROD091",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 92,
+  "warehouse_location": "Salford, Greater Manchester, UK",
+  "warehouse_name": "Salford Distribution Centre"
+},
+{
+  "_id": {
+    "$oid": "6959b6f777caf027684cd046"
+  },
+  "product_id": "PROD100",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 119,
+  "warehouse_location": "Salford, Greater Manchester, UK",
+  "warehouse_name": "Salford Distribution Centre"
+},
+{
+  "_id": {
+    "$oid": "6959b6f777caf027684ccfe7"
+  },
+  "product_id": "PROD052",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 103,
+  "warehouse_location": "Salford, Greater Manchester, UK",
+  "warehouse_name": "Salford Distribution Centre"
+},
+{
+  "_id": {
+    "$oid": "6959b6f777caf027684ccff3"
+  },
+  "product_id": "PROD058",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 79,
+  "warehouse_location": "Salford, Greater Manchester, UK",
+  "warehouse_name": "Salford Distribution Centre"
+},
+{
+  "_id": {
+    "$oid": "6959b6f777caf027684ccff7"
+  },
+  "product_id": "PROD060",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 101,
+  "warehouse_location": "Salford, Greater Manchester, UK",
+  "warehouse_name": "Salford Distribution Centre"
+},
+{
+  "_id": {
+    "$oid": "6959b6f777caf027684ccffa"
+  },
+  "product_id": "PROD062",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 83,
+  "warehouse_location": "Salford, Greater Manchester, UK",
+  "warehouse_name": "Salford Distribution Centre"
+},
+{
+  "_id": {
+    "$oid": "6959b6f777caf027684cd00a"
+  },
+  "product_id": "PROD070",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 161,
+  "warehouse_location": "Salford, Greater Manchester, UK",
+  "warehouse_name": "Salford Distribution Centre"
+},
+{
+  "_id": {
+    "$oid": "6959b6f777caf027684cd00c"
+  },
+  "product_id": "PROD071",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 76,
+  "warehouse_location": "Salford, Greater Manchester, UK",
+  "warehouse_name": "Salford Distribution Centre"
+},
+{
+  "_id": {
+    "$oid": "6959b6f777caf027684cd013"
+  },
+  "product_id": "PROD074",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 94,
+  "warehouse_location": "Salford, Greater Manchester, UK",
+  "warehouse_name": "Salford Distribution Centre"
+},
+{
+  "_id": {
+    "$oid": "6959b6f777caf027684cd01b"
+  },
+  "product_id": "PROD078",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 71,
+  "warehouse_location": "Salford, Greater Manchester, UK",
+  "warehouse_name": "Salford Distribution Centre"
+},
+{
+  "_id": {
+    "$oid": "6959b6f777caf027684cd02d"
+  },
+  "product_id": "PROD087",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 153,
+  "warehouse_location": "Salford, Greater Manchester, UK",
+  "warehouse_name": "Salford Distribution Centre"
+},
+{
+  "_id": {
+    "$oid": "6959b6f777caf027684cd02e"
+  },
+  "product_id": "PROD088",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 95,
+  "warehouse_location": "Salford, Greater Manchester, UK",
+  "warehouse_name": "Salford Distribution Centre"
+},
+{
+  "_id": {
+    "$oid": "6959b6f777caf027684cd030"
+  },
+  "product_id": "PROD089",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 131,
+  "warehouse_location": "Salford, Greater Manchester, UK",
+  "warehouse_name": "Salford Distribution Centre"
+},
+{
+  "_id": {
+    "$oid": "6959b6f777caf027684cd039"
+  },
+  "product_id": "PROD093",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 122,
+  "warehouse_location": "Salford, Greater Manchester, UK",
+  "warehouse_name": "Salford Distribution Centre"
+},
+{
+  "_id": {
+    "$oid": "6959b6f777caf027684cd03a"
+  },
+  "product_id": "PROD094",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 72,
+  "warehouse_location": "Salford, Greater Manchester, UK",
+  "warehouse_name": "Salford Distribution Centre"
+},
+{
+  "_id": {
+    "$oid": "6959b6f777caf027684cd044"
+  },
+  "product_id": "PROD099",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 169,
+  "warehouse_location": "Salford, Greater Manchester, UK",
+  "warehouse_name": "Salford Distribution Centre"
+},
+{
+  "_id": {
+    "$oid": "6959b6f777caf027684cd047"
+  },
+  "product_id": "PROD100",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 113,
+  "warehouse_location": "Salford, Greater Manchester, UK",
+  "warehouse_name": "Salford Distribution Centre"
+},
+{
+  "_id": {
+    "$oid": "6959b6f777caf027684ccffd"
+  },
+  "product_id": "PROD063",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 169,
+  "warehouse_location": "Salford, Greater Manchester, UK",
+  "warehouse_name": "Salford Distribution Centre"
+},
+{
+  "_id": {
+    "$oid": "6959b6f777caf027684cd000"
+  },
+  "product_id": "PROD065",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 139,
+  "warehouse_location": "Salford, Greater Manchester, UK",
+  "warehouse_name": "Salford Distribution Centre"
+},
+{
+  "_id": {
+    "$oid": "6959b6f777caf027684cd008"
+  },
+  "product_id": "PROD069",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 118,
+  "warehouse_location": "Salford, Greater Manchester, UK",
+  "warehouse_name": "Salford Distribution Centre"
+},
+{
+  "_id": {
+    "$oid": "6959b6f777caf027684cd00b"
+  },
+  "product_id": "PROD070",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 168,
+  "warehouse_location": "Salford, Greater Manchester, UK",
+  "warehouse_name": "Salford Distribution Centre"
+},
+{
+  "_id": {
+    "$oid": "6959b6f777caf027684cd023"
+  },
+  "product_id": "PROD082",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 180,
+  "warehouse_location": "Salford, Greater Manchester, UK",
+  "warehouse_name": "Salford Distribution Centre"
+},
+{
+  "_id": {
+    "$oid": "6959b6f777caf027684ccff8"
+  },
+  "product_id": "PROD061",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 128,
+  "warehouse_location": "Salford, Greater Manchester, UK",
+  "warehouse_name": "Salford Distribution Centre"
+},
+{
+  "_id": {
+    "$oid": "6959b6f777caf027684ccff9"
+  },
+  "product_id": "PROD061",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 122,
+  "warehouse_location": "Salford, Greater Manchester, UK",
+  "warehouse_name": "Salford Distribution Centre"
+},
+{
+  "_id": {
+    "$oid": "6959b6f777caf027684ccffb"
+  },
+  "product_id": "PROD062",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 89,
+  "warehouse_location": "Salford, Greater Manchester, UK",
+  "warehouse_name": "Salford Distribution Centre"
+},
+{
+  "_id": {
+    "$oid": "6959b6f777caf027684ccffe"
+  },
+  "product_id": "PROD064",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 102,
+  "warehouse_location": "Salford, Greater Manchester, UK",
+  "warehouse_name": "Salford Distribution Centre"
+},
+{
+  "_id": {
+    "$oid": "6959b6f777caf027684cd012"
+  },
+  "product_id": "PROD074",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 88,
+  "warehouse_location": "Salford, Greater Manchester, UK",
+  "warehouse_name": "Salford Distribution Centre"
+},
+{
+  "_id": {
+    "$oid": "6959b6f777caf027684cd01a"
+  },
+  "product_id": "PROD078",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 67,
+  "warehouse_location": "Salford, Greater Manchester, UK",
+  "warehouse_name": "Salford Distribution Centre"
+},
+{
+  "_id": {
+    "$oid": "6959b6f777caf027684cd020"
+  },
+  "product_id": "PROD081",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 137,
+  "warehouse_location": "Salford, Greater Manchester, UK",
+  "warehouse_name": "Salford Distribution Centre"
+},
+{
+  "_id": {
+    "$oid": "6959b6f777caf027684cd025"
+  },
+  "product_id": "PROD083",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 76,
+  "warehouse_location": "Salford, Greater Manchester, UK",
+  "warehouse_name": "Salford Distribution Centre"
+},
+{
+  "_id": {
+    "$oid": "6959b6f777caf027684cd026"
+  },
+  "product_id": "PROD084",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 148,
+  "warehouse_location": "Salford, Greater Manchester, UK",
+  "warehouse_name": "Salford Distribution Centre"
+},
+{
+  "_id": {
+    "$oid": "6959b6f777caf027684cd043"
+  },
+  "product_id": "PROD098",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 89,
+  "warehouse_location": "Salford, Greater Manchester, UK",
+  "warehouse_name": "Salford Distribution Centre"
+},
+{
+  "_id": {
+    "$oid": "6959b6f777caf027684ccfe5"
+  },
+  "product_id": "PROD051",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 116,
+  "warehouse_location": "Salford, Greater Manchester, UK",
+  "warehouse_name": "Salford Distribution Centre"
+},
+{
+  "_id": {
+    "$oid": "6959b6f777caf027684cd01f"
+  },
+  "product_id": "PROD080",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 98,
+  "warehouse_location": "Salford, Greater Manchester, UK",
+  "warehouse_name": "Salford Distribution Centre"
+},
+{
+  "_id": {
+    "$oid": "6959b6f777caf027684cd02f"
+  },
+  "product_id": "PROD088",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 90,
+  "warehouse_location": "Salford, Greater Manchester, UK",
+  "warehouse_name": "Salford Distribution Centre"
+},
+{
+  "_id": {
+    "$oid": "6959b6f777caf027684cd03e"
+  },
+  "product_id": "PROD096",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 100,
+  "warehouse_location": "Salford, Greater Manchester, UK",
+  "warehouse_name": "Salford Distribution Centre"
+},
+{
+  "_id": {
+    "$oid": "6959b6f777caf027684cd040"
+  },
+  "product_id": "PROD097",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 138,
+  "warehouse_location": "Salford, Greater Manchester, UK",
+  "warehouse_name": "Salford Distribution Centre"
+},
+{
+  "_id": {
+    "$oid": "6959b6f777caf027684ccff6"
+  },
+  "product_id": "PROD060",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 96,
+  "warehouse_location": "Salford, Greater Manchester, UK",
+  "warehouse_name": "Salford Distribution Centre"
+},
+{
+  "_id": {
+    "$oid": "6959b6f777caf027684cd014"
+  },
+  "product_id": "PROD075",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 172,
+  "warehouse_location": "Salford, Greater Manchester, UK",
+  "warehouse_name": "Salford Distribution Centre"
+},
+{
+  "_id": {
+    "$oid": "6959b6f777caf027684cd033"
+  },
+  "product_id": "PROD090",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 170,
+  "warehouse_location": "Salford, Greater Manchester, UK",
+  "warehouse_name": "Salford Distribution Centre"
+},
+{
+  "_id": {
+    "$oid": "6959b94877caf027684cd053"
+  },
+  "product_id": "PROD106",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 115,
+  "warehouse_location": "Trafford, Greater Manchester, UK",
+  "warehouse_name": "Trafford Logistics Hub"
+},
+{
+  "_id": {
+    "$oid": "6959b94877caf027684cd06c"
+  },
+  "product_id": "PROD119",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 117,
+  "warehouse_location": "Trafford, Greater Manchester, UK",
+  "warehouse_name": "Trafford Logistics Hub"
+},
+{
+  "_id": {
+    "$oid": "6959b94877caf027684cd06f"
+  },
+  "product_id": "PROD120",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 169,
+  "warehouse_location": "Trafford, Greater Manchester, UK",
+  "warehouse_name": "Trafford Logistics Hub"
+},
+{
+  "_id": {
+    "$oid": "6959b94877caf027684cd071"
+  },
+  "product_id": "PROD121",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 81,
+  "warehouse_location": "Trafford, Greater Manchester, UK",
+  "warehouse_name": "Trafford Logistics Hub"
+},
+{
+  "_id": {
+    "$oid": "6959b94877caf027684cd098"
+  },
+  "product_id": "PROD141",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 87,
+  "warehouse_location": "Trafford, Greater Manchester, UK",
+  "warehouse_name": "Trafford Logistics Hub"
+},
+{
+  "_id": {
+    "$oid": "6959b94877caf027684cd099"
+  },
+  "product_id": "PROD141",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 93,
+  "warehouse_location": "Trafford, Greater Manchester, UK",
+  "warehouse_name": "Trafford Logistics Hub"
+},
+{
+  "_id": {
+    "$oid": "6959b94877caf027684cd048"
+  },
+  "product_id": "PROD101",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 121,
+  "warehouse_location": "Trafford, Greater Manchester, UK",
+  "warehouse_name": "Trafford Logistics Hub"
+},
+{
+  "_id": {
+    "$oid": "6959b94877caf027684cd05c"
+  },
+  "product_id": "PROD111",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 129,
+  "warehouse_location": "Trafford, Greater Manchester, UK",
+  "warehouse_name": "Trafford Logistics Hub"
+},
+{
+  "_id": {
+    "$oid": "6959b94877caf027684cd066"
+  },
+  "product_id": "PROD116",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 69,
+  "warehouse_location": "Trafford, Greater Manchester, UK",
+  "warehouse_name": "Trafford Logistics Hub"
+},
+{
+  "_id": {
+    "$oid": "6959b94877caf027684cd079"
+  },
+  "product_id": "PROD125",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 164,
+  "warehouse_location": "Trafford, Greater Manchester, UK",
+  "warehouse_name": "Trafford Logistics Hub"
+},
+{
+  "_id": {
+    "$oid": "6959b94877caf027684cd07e"
+  },
+  "product_id": "PROD128",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 68,
+  "warehouse_location": "Trafford, Greater Manchester, UK",
+  "warehouse_name": "Trafford Logistics Hub"
+},
+{
+  "_id": {
+    "$oid": "6959b94877caf027684cd09f"
+  },
+  "product_id": "PROD144",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 79,
+  "warehouse_location": "Trafford, Greater Manchester, UK",
+  "warehouse_name": "Trafford Logistics Hub"
+},
+{
+  "_id": {
+    "$oid": "6959b94877caf027684cd04d"
+  },
+  "product_id": "PROD103",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 149,
+  "warehouse_location": "Trafford, Greater Manchester, UK",
+  "warehouse_name": "Trafford Logistics Hub"
+},
+{
+  "_id": {
+    "$oid": "6959b94877caf027684cd074"
+  },
+  "product_id": "PROD123",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 146,
+  "warehouse_location": "Trafford, Greater Manchester, UK",
+  "warehouse_name": "Trafford Logistics Hub"
+},
+{
+  "_id": {
+    "$oid": "6959b94877caf027684cd07b"
+  },
+  "product_id": "PROD126",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 100,
+  "warehouse_location": "Trafford, Greater Manchester, UK",
+  "warehouse_name": "Trafford Logistics Hub"
+},
+{
+  "_id": {
+    "$oid": "6959b94877caf027684cd084"
+  },
+  "product_id": "PROD131",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 138,
+  "warehouse_location": "Trafford, Greater Manchester, UK",
+  "warehouse_name": "Trafford Logistics Hub"
+},
+{
+  "_id": {
+    "$oid": "6959b94877caf027684cd088"
+  },
+  "product_id": "PROD133",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 82,
+  "warehouse_location": "Trafford, Greater Manchester, UK",
+  "warehouse_name": "Trafford Logistics Hub"
+},
+{
+  "_id": {
+    "$oid": "6959b94877caf027684cd089"
+  },
+  "product_id": "PROD133",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 77,
+  "warehouse_location": "Trafford, Greater Manchester, UK",
+  "warehouse_name": "Trafford Logistics Hub"
+},
+{
+  "_id": {
+    "$oid": "6959b94877caf027684cd08b"
+  },
+  "product_id": "PROD134",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 143,
+  "warehouse_location": "Trafford, Greater Manchester, UK",
+  "warehouse_name": "Trafford Logistics Hub"
+},
+{
+  "_id": {
+    "$oid": "6959b94877caf027684cd093"
+  },
+  "product_id": "PROD138",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 90,
+  "warehouse_location": "Trafford, Greater Manchester, UK",
+  "warehouse_name": "Trafford Logistics Hub"
+},
+{
+  "_id": {
+    "$oid": "6959b94877caf027684cd095"
+  },
+  "product_id": "PROD139",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 123,
+  "warehouse_location": "Trafford, Greater Manchester, UK",
+  "warehouse_name": "Trafford Logistics Hub"
+},
+{
+  "_id": {
+    "$oid": "6959b94877caf027684cd0a4"
+  },
+  "product_id": "PROD147",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 137,
+  "warehouse_location": "Trafford, Greater Manchester, UK",
+  "warehouse_name": "Trafford Logistics Hub"
+},
+{
+  "_id": {
+    "$oid": "6959b94877caf027684cd069"
+  },
+  "product_id": "PROD117",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 146,
+  "warehouse_location": "Trafford, Greater Manchester, UK",
+  "warehouse_name": "Trafford Logistics Hub"
+},
+{
+  "_id": {
+    "$oid": "6959b94877caf027684cd06d"
+  },
+  "product_id": "PROD119",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 111,
+  "warehouse_location": "Trafford, Greater Manchester, UK",
+  "warehouse_name": "Trafford Logistics Hub"
+},
+{
+  "_id": {
+    "$oid": "6959b94877caf027684cd080"
+  },
+  "product_id": "PROD129",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 157,
+  "warehouse_location": "Trafford, Greater Manchester, UK",
+  "warehouse_name": "Trafford Logistics Hub"
+},
+{
+  "_id": {
+    "$oid": "6959b94877caf027684cd08e"
+  },
+  "product_id": "PROD136",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 71,
+  "warehouse_location": "Trafford, Greater Manchester, UK",
+  "warehouse_name": "Trafford Logistics Hub"
+},
+{
+  "_id": {
+    "$oid": "6959b94877caf027684cd0a9"
+  },
+  "product_id": "PROD149",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 162,
+  "warehouse_location": "Trafford, Greater Manchester, UK",
+  "warehouse_name": "Trafford Logistics Hub"
+},
+{
+  "_id": {
+    "$oid": "6959b94877caf027684cd083"
+  },
+  "product_id": "PROD130",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 99,
+  "warehouse_location": "Trafford, Greater Manchester, UK",
+  "warehouse_name": "Trafford Logistics Hub"
+},
+{
+  "_id": {
+    "$oid": "6959b94877caf027684cd086"
+  },
+  "product_id": "PROD132",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 174,
+  "warehouse_location": "Trafford, Greater Manchester, UK",
+  "warehouse_name": "Trafford Logistics Hub"
+},
+{
+  "_id": {
+    "$oid": "6959b94877caf027684cd097"
+  },
+  "product_id": "PROD140",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 171,
+  "warehouse_location": "Trafford, Greater Manchester, UK",
+  "warehouse_name": "Trafford Logistics Hub"
+},
+{
+  "_id": {
+    "$oid": "6959b94877caf027684cd04f"
+  },
+  "product_id": "PROD104",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 89,
+  "warehouse_location": "Trafford, Greater Manchester, UK",
+  "warehouse_name": "Trafford Logistics Hub"
+},
+{
+  "_id": {
+    "$oid": "6959b94877caf027684cd060"
+  },
+  "product_id": "PROD113",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 175,
+  "warehouse_location": "Trafford, Greater Manchester, UK",
+  "warehouse_name": "Trafford Logistics Hub"
+},
+{
+  "_id": {
+    "$oid": "6959b94877caf027684cd063"
+  },
+  "product_id": "PROD114",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 96,
+  "warehouse_location": "Trafford, Greater Manchester, UK",
+  "warehouse_name": "Trafford Logistics Hub"
+},
+{
+  "_id": {
+    "$oid": "6959b94877caf027684cd070"
+  },
+  "product_id": "PROD121",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 76,
+  "warehouse_location": "Trafford, Greater Manchester, UK",
+  "warehouse_name": "Trafford Logistics Hub"
+},
+{
+  "_id": {
+    "$oid": "6959b94877caf027684cd073"
+  },
+  "product_id": "PROD122",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 125,
+  "warehouse_location": "Trafford, Greater Manchester, UK",
+  "warehouse_name": "Trafford Logistics Hub"
+},
+{
+  "_id": {
+    "$oid": "6959b94877caf027684cd076"
+  },
+  "product_id": "PROD124",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 89,
+  "warehouse_location": "Trafford, Greater Manchester, UK",
+  "warehouse_name": "Trafford Logistics Hub"
+},
+{
+  "_id": {
+    "$oid": "6959b94877caf027684cd091"
+  },
+  "product_id": "PROD137",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 153,
+  "warehouse_location": "Trafford, Greater Manchester, UK",
+  "warehouse_name": "Trafford Logistics Hub"
+},
+{
+  "_id": {
+    "$oid": "6959b94877caf027684cd04c"
+  },
+  "product_id": "PROD103",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 156,
+  "warehouse_location": "Trafford, Greater Manchester, UK",
+  "warehouse_name": "Trafford Logistics Hub"
+},
+{
+  "_id": {
+    "$oid": "6959b94877caf027684cd05e"
+  },
+  "product_id": "PROD112",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 84,
+  "warehouse_location": "Trafford, Greater Manchester, UK",
+  "warehouse_name": "Trafford Logistics Hub"
+},
+{
+  "_id": {
+    "$oid": "6959b94877caf027684cd08a"
+  },
+  "product_id": "PROD134",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 149,
+  "warehouse_location": "Trafford, Greater Manchester, UK",
+  "warehouse_name": "Trafford Logistics Hub"
+},
+{
+  "_id": {
+    "$oid": "6959b94877caf027684cd090"
+  },
+  "product_id": "PROD137",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 160,
+  "warehouse_location": "Trafford, Greater Manchester, UK",
+  "warehouse_name": "Trafford Logistics Hub"
+},
+{
+  "_id": {
+    "$oid": "6959b94877caf027684cd0a1"
+  },
+  "product_id": "PROD145",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 148,
+  "warehouse_location": "Trafford, Greater Manchester, UK",
+  "warehouse_name": "Trafford Logistics Hub"
+},
+{
+  "_id": {
+    "$oid": "6959b94877caf027684cd05b"
+  },
+  "product_id": "PROD110",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 103,
+  "warehouse_location": "Trafford, Greater Manchester, UK",
+  "warehouse_name": "Trafford Logistics Hub"
+},
+{
+  "_id": {
+    "$oid": "6959b94877caf027684cd061"
+  },
+  "product_id": "PROD113",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 168,
+  "warehouse_location": "Trafford, Greater Manchester, UK",
+  "warehouse_name": "Trafford Logistics Hub"
+},
+{
+  "_id": {
+    "$oid": "6959b94877caf027684cd064"
+  },
+  "product_id": "PROD115",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 140,
+  "warehouse_location": "Trafford, Greater Manchester, UK",
+  "warehouse_name": "Trafford Logistics Hub"
+},
+{
+  "_id": {
+    "$oid": "6959b94877caf027684cd067"
+  },
+  "product_id": "PROD116",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 73,
+  "warehouse_location": "Trafford, Greater Manchester, UK",
+  "warehouse_name": "Trafford Logistics Hub"
+},
+{
+  "_id": {
+    "$oid": "6959b94877caf027684cd07c"
+  },
+  "product_id": "PROD127",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 120,
+  "warehouse_location": "Trafford, Greater Manchester, UK",
+  "warehouse_name": "Trafford Logistics Hub"
+},
+{
+  "_id": {
+    "$oid": "6959b94877caf027684cd085"
+  },
+  "product_id": "PROD131",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 131,
+  "warehouse_location": "Trafford, Greater Manchester, UK",
+  "warehouse_name": "Trafford Logistics Hub"
+},
+{
+  "_id": {
+    "$oid": "6959b94877caf027684cd09b"
+  },
+  "product_id": "PROD142",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 138,
+  "warehouse_location": "Trafford, Greater Manchester, UK",
+  "warehouse_name": "Trafford Logistics Hub"
+},
+{
+  "_id": {
+    "$oid": "6959b94877caf027684cd0a0"
+  },
+  "product_id": "PROD145",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 155,
+  "warehouse_location": "Trafford, Greater Manchester, UK",
+  "warehouse_name": "Trafford Logistics Hub"
+},
+{
+  "_id": {
+    "$oid": "6959b94877caf027684cd04a"
+  },
+  "product_id": "PROD102",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 96,
+  "warehouse_location": "Trafford, Greater Manchester, UK",
+  "warehouse_name": "Trafford Logistics Hub"
+},
+{
+  "_id": {
+    "$oid": "6959b94877caf027684cd05f"
+  },
+  "product_id": "PROD112",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 90,
+  "warehouse_location": "Trafford, Greater Manchester, UK",
+  "warehouse_name": "Trafford Logistics Hub"
+},
+{
+  "_id": {
+    "$oid": "6959b94877caf027684cd08c"
+  },
+  "product_id": "PROD135",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 114,
+  "warehouse_location": "Trafford, Greater Manchester, UK",
+  "warehouse_name": "Trafford Logistics Hub"
+},
+{
+  "_id": {
+    "$oid": "6959b94877caf027684cd08d"
+  },
+  "product_id": "PROD135",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 120,
+  "warehouse_location": "Trafford, Greater Manchester, UK",
+  "warehouse_name": "Trafford Logistics Hub"
+},
+{
+  "_id": {
+    "$oid": "6959b94877caf027684cd09d"
+  },
+  "product_id": "PROD143",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 121,
+  "warehouse_location": "Trafford, Greater Manchester, UK",
+  "warehouse_name": "Trafford Logistics Hub"
+},
+{
+  "_id": {
+    "$oid": "6959b94877caf027684cd0a5"
+  },
+  "product_id": "PROD147",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 143,
+  "warehouse_location": "Trafford, Greater Manchester, UK",
+  "warehouse_name": "Trafford Logistics Hub"
+},
+{
+  "_id": {
+    "$oid": "6959b94877caf027684cd04e"
+  },
+  "product_id": "PROD104",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 83,
+  "warehouse_location": "Trafford, Greater Manchester, UK",
+  "warehouse_name": "Trafford Logistics Hub"
+},
+{
+  "_id": {
+    "$oid": "6959b94877caf027684cd06a"
+  },
+  "product_id": "PROD118",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 92,
+  "warehouse_location": "Trafford, Greater Manchester, UK",
+  "warehouse_name": "Trafford Logistics Hub"
+},
+{
+  "_id": {
+    "$oid": "6959b94877caf027684cd081"
+  },
+  "product_id": "PROD129",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 150,
+  "warehouse_location": "Trafford, Greater Manchester, UK",
+  "warehouse_name": "Trafford Logistics Hub"
+},
+{
+  "_id": {
+    "$oid": "6959b94877caf027684cd094"
+  },
+  "product_id": "PROD139",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 130,
+  "warehouse_location": "Trafford, Greater Manchester, UK",
+  "warehouse_name": "Trafford Logistics Hub"
+},
+{
+  "_id": {
+    "$oid": "6959b94877caf027684cd096"
+  },
+  "product_id": "PROD140",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 178,
+  "warehouse_location": "Trafford, Greater Manchester, UK",
+  "warehouse_name": "Trafford Logistics Hub"
+},
+{
+  "_id": {
+    "$oid": "6959b94877caf027684cd0a6"
+  },
+  "product_id": "PROD148",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 83,
+  "warehouse_location": "Trafford, Greater Manchester, UK",
+  "warehouse_name": "Trafford Logistics Hub"
+},
+{
+  "_id": {
+    "$oid": "6959b94877caf027684cd050"
+  },
+  "product_id": "PROD105",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 135,
+  "warehouse_location": "Trafford, Greater Manchester, UK",
+  "warehouse_name": "Trafford Logistics Hub"
+},
+{
+  "_id": {
+    "$oid": "6959b94877caf027684cd052"
+  },
+  "product_id": "PROD106",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 110,
+  "warehouse_location": "Trafford, Greater Manchester, UK",
+  "warehouse_name": "Trafford Logistics Hub"
+},
+{
+  "_id": {
+    "$oid": "6959b94877caf027684cd055"
+  },
+  "product_id": "PROD107",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 160,
+  "warehouse_location": "Trafford, Greater Manchester, UK",
+  "warehouse_name": "Trafford Logistics Hub"
+},
+{
+  "_id": {
+    "$oid": "6959b94877caf027684cd056"
+  },
+  "product_id": "PROD108",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 75,
+  "warehouse_location": "Trafford, Greater Manchester, UK",
+  "warehouse_name": "Trafford Logistics Hub"
+},
+{
+  "_id": {
+    "$oid": "6959b94877caf027684cd059"
+  },
+  "product_id": "PROD109",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 136,
+  "warehouse_location": "Trafford, Greater Manchester, UK",
+  "warehouse_name": "Trafford Logistics Hub"
+},
+{
+  "_id": {
+    "$oid": "6959b94877caf027684cd0ab"
+  },
+  "product_id": "PROD150",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 113,
+  "warehouse_location": "Trafford, Greater Manchester, UK",
+  "warehouse_name": "Trafford Logistics Hub"
+},
+{
+  "_id": {
+    "$oid": "6959b94877caf027684cd057"
+  },
+  "product_id": "PROD108",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 80,
+  "warehouse_location": "Trafford, Greater Manchester, UK",
+  "warehouse_name": "Trafford Logistics Hub"
+},
+{
+  "_id": {
+    "$oid": "6959b94877caf027684cd062"
+  },
+  "product_id": "PROD114",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 101,
+  "warehouse_location": "Trafford, Greater Manchester, UK",
+  "warehouse_name": "Trafford Logistics Hub"
+},
+{
+  "_id": {
+    "$oid": "6959b94877caf027684cd072"
+  },
+  "product_id": "PROD122",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 132,
+  "warehouse_location": "Trafford, Greater Manchester, UK",
+  "warehouse_name": "Trafford Logistics Hub"
+},
+{
+  "_id": {
+    "$oid": "6959b94877caf027684cd078"
+  },
+  "product_id": "PROD125",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 171,
+  "warehouse_location": "Trafford, Greater Manchester, UK",
+  "warehouse_name": "Trafford Logistics Hub"
+},
+{
+  "_id": {
+    "$oid": "6959b94877caf027684cd092"
+  },
+  "product_id": "PROD138",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 95,
+  "warehouse_location": "Trafford, Greater Manchester, UK",
+  "warehouse_name": "Trafford Logistics Hub"
+},
+{
+  "_id": {
+    "$oid": "6959b94877caf027684cd068"
+  },
+  "product_id": "PROD117",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 152,
+  "warehouse_location": "Trafford, Greater Manchester, UK",
+  "warehouse_name": "Trafford Logistics Hub"
+},
+{
+  "_id": {
+    "$oid": "6959b94877caf027684cd06b"
+  },
+  "product_id": "PROD118",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 87,
+  "warehouse_location": "Trafford, Greater Manchester, UK",
+  "warehouse_name": "Trafford Logistics Hub"
+},
+{
+  "_id": {
+    "$oid": "6959b94877caf027684cd06e"
+  },
+  "product_id": "PROD120",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 162,
+  "warehouse_location": "Trafford, Greater Manchester, UK",
+  "warehouse_name": "Trafford Logistics Hub"
+},
+{
+  "_id": {
+    "$oid": "6959b94877caf027684cd07f"
+  },
+  "product_id": "PROD128",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 72,
+  "warehouse_location": "Trafford, Greater Manchester, UK",
+  "warehouse_name": "Trafford Logistics Hub"
+},
+{
+  "_id": {
+    "$oid": "6959b94877caf027684cd082"
+  },
+  "product_id": "PROD130",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 94,
+  "warehouse_location": "Trafford, Greater Manchester, UK",
+  "warehouse_name": "Trafford Logistics Hub"
+},
+{
+  "_id": {
+    "$oid": "6959b94877caf027684cd08f"
+  },
+  "product_id": "PROD136",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 76,
+  "warehouse_location": "Trafford, Greater Manchester, UK",
+  "warehouse_name": "Trafford Logistics Hub"
+},
+{
+  "_id": {
+    "$oid": "6959b94877caf027684cd09c"
+  },
+  "product_id": "PROD143",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 115,
+  "warehouse_location": "Trafford, Greater Manchester, UK",
+  "warehouse_name": "Trafford Logistics Hub"
+},
+{
+  "_id": {
+    "$oid": "6959b94877caf027684cd04b"
+  },
+  "product_id": "PROD102",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 102,
+  "warehouse_location": "Trafford, Greater Manchester, UK",
+  "warehouse_name": "Trafford Logistics Hub"
+},
+{
+  "_id": {
+    "$oid": "6959b94877caf027684cd051"
+  },
+  "product_id": "PROD105",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 128,
+  "warehouse_location": "Trafford, Greater Manchester, UK",
+  "warehouse_name": "Trafford Logistics Hub"
+},
+{
+  "_id": {
+    "$oid": "6959b94877caf027684cd058"
+  },
+  "product_id": "PROD109",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 142,
+  "warehouse_location": "Trafford, Greater Manchester, UK",
+  "warehouse_name": "Trafford Logistics Hub"
+},
+{
+  "_id": {
+    "$oid": "6959b94877caf027684cd05a"
+  },
+  "product_id": "PROD110",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 97,
+  "warehouse_location": "Trafford, Greater Manchester, UK",
+  "warehouse_name": "Trafford Logistics Hub"
+},
+{
+  "_id": {
+    "$oid": "6959b94877caf027684cd065"
+  },
+  "product_id": "PROD115",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 146,
+  "warehouse_location": "Trafford, Greater Manchester, UK",
+  "warehouse_name": "Trafford Logistics Hub"
+},
+{
+  "_id": {
+    "$oid": "6959b94877caf027684cd087"
+  },
+  "product_id": "PROD132",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 180,
+  "warehouse_location": "Trafford, Greater Manchester, UK",
+  "warehouse_name": "Trafford Logistics Hub"
+},
+{
+  "_id": {
+    "$oid": "6959b94877caf027684cd0a2"
+  },
+  "product_id": "PROD146",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 99,
+  "warehouse_location": "Trafford, Greater Manchester, UK",
+  "warehouse_name": "Trafford Logistics Hub"
+},
+{
+  "_id": {
+    "$oid": "6959b94877caf027684cd0a3"
+  },
+  "product_id": "PROD146",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 94,
+  "warehouse_location": "Trafford, Greater Manchester, UK",
+  "warehouse_name": "Trafford Logistics Hub"
+},
+{
+  "_id": {
+    "$oid": "6959b94877caf027684cd0aa"
+  },
+  "product_id": "PROD150",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 118,
+  "warehouse_location": "Trafford, Greater Manchester, UK",
+  "warehouse_name": "Trafford Logistics Hub"
+},
+{
+  "_id": {
+    "$oid": "6959b94877caf027684cd049"
+  },
+  "product_id": "PROD101",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 115,
+  "warehouse_location": "Trafford, Greater Manchester, UK",
+  "warehouse_name": "Trafford Logistics Hub"
+},
+{
+  "_id": {
+    "$oid": "6959b94877caf027684cd054"
+  },
+  "product_id": "PROD107",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 167,
+  "warehouse_location": "Trafford, Greater Manchester, UK",
+  "warehouse_name": "Trafford Logistics Hub"
+},
+{
+  "_id": {
+    "$oid": "6959b94877caf027684cd09a"
+  },
+  "product_id": "PROD142",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 144,
+  "warehouse_location": "Trafford, Greater Manchester, UK",
+  "warehouse_name": "Trafford Logistics Hub"
+},
+{
+  "_id": {
+    "$oid": "6959b94877caf027684cd09e"
+  },
+  "product_id": "PROD144",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 73,
+  "warehouse_location": "Trafford, Greater Manchester, UK",
+  "warehouse_name": "Trafford Logistics Hub"
+},
+{
+  "_id": {
+    "$oid": "6959b94877caf027684cd05d"
+  },
+  "product_id": "PROD111",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 123,
+  "warehouse_location": "Trafford, Greater Manchester, UK",
+  "warehouse_name": "Trafford Logistics Hub"
+},
+{
+  "_id": {
+    "$oid": "6959b94877caf027684cd075"
+  },
+  "product_id": "PROD123",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 140,
+  "warehouse_location": "Trafford, Greater Manchester, UK",
+  "warehouse_name": "Trafford Logistics Hub"
+},
+{
+  "_id": {
+    "$oid": "6959b94877caf027684cd077"
+  },
+  "product_id": "PROD124",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 94,
+  "warehouse_location": "Trafford, Greater Manchester, UK",
+  "warehouse_name": "Trafford Logistics Hub"
+},
+{
+  "_id": {
+    "$oid": "6959b94877caf027684cd07a"
+  },
+  "product_id": "PROD126",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 105,
+  "warehouse_location": "Trafford, Greater Manchester, UK",
+  "warehouse_name": "Trafford Logistics Hub"
+},
+{
+  "_id": {
+    "$oid": "6959b94877caf027684cd07d"
+  },
+  "product_id": "PROD127",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 126,
+  "warehouse_location": "Trafford, Greater Manchester, UK",
+  "warehouse_name": "Trafford Logistics Hub"
+},
+{
+  "_id": {
+    "$oid": "6959b94877caf027684cd0a7"
+  },
+  "product_id": "PROD148",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 89,
+  "warehouse_location": "Trafford, Greater Manchester, UK",
+  "warehouse_name": "Trafford Logistics Hub"
+},
+{
+  "_id": {
+    "$oid": "6959b94877caf027684cd0a8"
+  },
+  "product_id": "PROD149",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 169,
+  "warehouse_location": "Trafford, Greater Manchester, UK",
+  "warehouse_name": "Trafford Logistics Hub"
+},
+{
+  "_id": {
+    "$oid": "6959ba2b77caf027684cd0ba"
+  },
+  "product_id": "PROD158",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 74,
+  "warehouse_location": "Stockport, Greater Manchester, UK",
+  "warehouse_name": "Stockport Regional Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959ba2b77caf027684cd0c7"
+  },
+  "product_id": "PROD164",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 97,
+  "warehouse_location": "Stockport, Greater Manchester, UK",
+  "warehouse_name": "Stockport Regional Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959ba2b77caf027684cd0c9"
+  },
+  "product_id": "PROD165",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 145,
+  "warehouse_location": "Stockport, Greater Manchester, UK",
+  "warehouse_name": "Stockport Regional Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959ba2b77caf027684cd0cc"
+  },
+  "product_id": "PROD167",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 153,
+  "warehouse_location": "Stockport, Greater Manchester, UK",
+  "warehouse_name": "Stockport Regional Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959ba2b77caf027684cd0d3"
+  },
+  "product_id": "PROD170",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 168,
+  "warehouse_location": "Stockport, Greater Manchester, UK",
+  "warehouse_name": "Stockport Regional Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959ba2b77caf027684cd0fe"
+  },
+  "product_id": "PROD192",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 143,
+  "warehouse_location": "Stockport, Greater Manchester, UK",
+  "warehouse_name": "Stockport Regional Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959ba2b77caf027684cd106"
+  },
+  "product_id": "PROD196",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 100,
+  "warehouse_location": "Stockport, Greater Manchester, UK",
+  "warehouse_name": "Stockport Regional Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959ba2b77caf027684cd108"
+  },
+  "product_id": "PROD197",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 138,
+  "warehouse_location": "Stockport, Greater Manchester, UK",
+  "warehouse_name": "Stockport Regional Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959ba2b77caf027684cd0b1"
+  },
+  "product_id": "PROD153",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 148,
+  "warehouse_location": "Stockport, Greater Manchester, UK",
+  "warehouse_name": "Stockport Regional Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959ba2b77caf027684cd0b9"
+  },
+  "product_id": "PROD157",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 160,
+  "warehouse_location": "Stockport, Greater Manchester, UK",
+  "warehouse_name": "Stockport Regional Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959ba2b77caf027684cd0d6"
+  },
+  "product_id": "PROD172",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 133,
+  "warehouse_location": "Stockport, Greater Manchester, UK",
+  "warehouse_name": "Stockport Regional Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959ba2b77caf027684cd0f8"
+  },
+  "product_id": "PROD189",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 131,
+  "warehouse_location": "Stockport, Greater Manchester, UK",
+  "warehouse_name": "Stockport Regional Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959ba2b77caf027684cd0f9"
+  },
+  "product_id": "PROD189",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 124,
+  "warehouse_location": "Stockport, Greater Manchester, UK",
+  "warehouse_name": "Stockport Regional Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959ba2b77caf027684cd102"
+  },
+  "product_id": "PROD194",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 72,
+  "warehouse_location": "Stockport, Greater Manchester, UK",
+  "warehouse_name": "Stockport Regional Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959ba2b77caf027684cd109"
+  },
+  "product_id": "PROD197",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 144,
+  "warehouse_location": "Stockport, Greater Manchester, UK",
+  "warehouse_name": "Stockport Regional Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959ba2b77caf027684cd0af"
+  },
+  "product_id": "PROD152",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 103,
+  "warehouse_location": "Stockport, Greater Manchester, UK",
+  "warehouse_name": "Stockport Regional Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959ba2b77caf027684cd0b2"
+  },
+  "product_id": "PROD154",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 82,
+  "warehouse_location": "Stockport, Greater Manchester, UK",
+  "warehouse_name": "Stockport Regional Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959ba2b77caf027684cd0c0"
+  },
+  "product_id": "PROD161",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 128,
+  "warehouse_location": "Stockport, Greater Manchester, UK",
+  "warehouse_name": "Stockport Regional Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959ba2b77caf027684cd0c8"
+  },
+  "product_id": "PROD165",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 139,
+  "warehouse_location": "Stockport, Greater Manchester, UK",
+  "warehouse_name": "Stockport Regional Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959ba2b77caf027684cd0ce"
+  },
+  "product_id": "PROD168",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 91,
+  "warehouse_location": "Stockport, Greater Manchester, UK",
+  "warehouse_name": "Stockport Regional Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959ba2b77caf027684cd0cf"
+  },
+  "product_id": "PROD168",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 87,
+  "warehouse_location": "Stockport, Greater Manchester, UK",
+  "warehouse_name": "Stockport Regional Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959ba2b77caf027684cd0d8"
+  },
+  "product_id": "PROD173",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 145,
+  "warehouse_location": "Stockport, Greater Manchester, UK",
+  "warehouse_name": "Stockport Regional Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959ba2b77caf027684cd0e8"
+  },
+  "product_id": "PROD181",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 137,
+  "warehouse_location": "Stockport, Greater Manchester, UK",
+  "warehouse_name": "Stockport Regional Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959ba2b77caf027684cd0ef"
+  },
+  "product_id": "PROD184",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 142,
+  "warehouse_location": "Stockport, Greater Manchester, UK",
+  "warehouse_name": "Stockport Regional Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959ba2b77caf027684cd10d"
+  },
+  "product_id": "PROD199",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 162,
+  "warehouse_location": "Stockport, Greater Manchester, UK",
+  "warehouse_name": "Stockport Regional Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959ba2b77caf027684cd0c5"
+  },
+  "product_id": "PROD163",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 169,
+  "warehouse_location": "Stockport, Greater Manchester, UK",
+  "warehouse_name": "Stockport Regional Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959ba2b77caf027684cd0d2"
+  },
+  "product_id": "PROD170",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 161,
+  "warehouse_location": "Stockport, Greater Manchester, UK",
+  "warehouse_name": "Stockport Regional Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959ba2b77caf027684cd103"
+  },
+  "product_id": "PROD194",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 78,
+  "warehouse_location": "Stockport, Greater Manchester, UK",
+  "warehouse_name": "Stockport Regional Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959ba2b77caf027684cd0c3"
+  },
+  "product_id": "PROD162",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 89,
+  "warehouse_location": "Stockport, Greater Manchester, UK",
+  "warehouse_name": "Stockport Regional Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959ba2b77caf027684cd0d7"
+  },
+  "product_id": "PROD172",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 126,
+  "warehouse_location": "Stockport, Greater Manchester, UK",
+  "warehouse_name": "Stockport Regional Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959ba2b77caf027684cd0d9"
+  },
+  "product_id": "PROD173",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 139,
+  "warehouse_location": "Stockport, Greater Manchester, UK",
+  "warehouse_name": "Stockport Regional Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959ba2b77caf027684cd0e1"
+  },
+  "product_id": "PROD177",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 127,
+  "warehouse_location": "Stockport, Greater Manchester, UK",
+  "warehouse_name": "Stockport Regional Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959ba2b77caf027684cd0f1"
+  },
+  "product_id": "PROD185",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 121,
+  "warehouse_location": "Stockport, Greater Manchester, UK",
+  "warehouse_name": "Stockport Regional Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959ba2b77caf027684cd0f4"
+  },
+  "product_id": "PROD187",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 159,
+  "warehouse_location": "Stockport, Greater Manchester, UK",
+  "warehouse_name": "Stockport Regional Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959ba2b77caf027684cd0ad"
+  },
+  "product_id": "PROD151",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 116,
+  "warehouse_location": "Stockport, Greater Manchester, UK",
+  "warehouse_name": "Stockport Regional Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959ba2b77caf027684cd0b3"
+  },
+  "product_id": "PROD154",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 88,
+  "warehouse_location": "Stockport, Greater Manchester, UK",
+  "warehouse_name": "Stockport Regional Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959ba2b77caf027684cd0b5"
+  },
+  "product_id": "PROD155",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 127,
+  "warehouse_location": "Stockport, Greater Manchester, UK",
+  "warehouse_name": "Stockport Regional Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959ba2b77caf027684cd0b8"
+  },
+  "product_id": "PROD157",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 168,
+  "warehouse_location": "Stockport, Greater Manchester, UK",
+  "warehouse_name": "Stockport Regional Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959ba2b77caf027684cd0bf"
+  },
+  "product_id": "PROD160",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 101,
+  "warehouse_location": "Stockport, Greater Manchester, UK",
+  "warehouse_name": "Stockport Regional Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959ba2b77caf027684cd0cd"
+  },
+  "product_id": "PROD167",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 147,
+  "warehouse_location": "Stockport, Greater Manchester, UK",
+  "warehouse_name": "Stockport Regional Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959ba2b77caf027684cd0e0"
+  },
+  "product_id": "PROD177",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 121,
+  "warehouse_location": "Stockport, Greater Manchester, UK",
+  "warehouse_name": "Stockport Regional Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959ba2b77caf027684cd0ed"
+  },
+  "product_id": "PROD183",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 76,
+  "warehouse_location": "Stockport, Greater Manchester, UK",
+  "warehouse_name": "Stockport Regional Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959ba2b77caf027684cd0fa"
+  },
+  "product_id": "PROD190",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 177,
+  "warehouse_location": "Stockport, Greater Manchester, UK",
+  "warehouse_name": "Stockport Regional Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959ba2b77caf027684cd100"
+  },
+  "product_id": "PROD193",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 116,
+  "warehouse_location": "Stockport, Greater Manchester, UK",
+  "warehouse_name": "Stockport Regional Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959ba2b77caf027684cd101"
+  },
+  "product_id": "PROD193",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 122,
+  "warehouse_location": "Stockport, Greater Manchester, UK",
+  "warehouse_name": "Stockport Regional Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959ba2b77caf027684cd0ea"
+  },
+  "product_id": "PROD182",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 174,
+  "warehouse_location": "Stockport, Greater Manchester, UK",
+  "warehouse_name": "Stockport Regional Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959ba2b77caf027684cd0f5"
+  },
+  "product_id": "PROD187",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 153,
+  "warehouse_location": "Stockport, Greater Manchester, UK",
+  "warehouse_name": "Stockport Regional Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959ba2b77caf027684cd0fb"
+  },
+  "product_id": "PROD190",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 170,
+  "warehouse_location": "Stockport, Greater Manchester, UK",
+  "warehouse_name": "Stockport Regional Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959ba2b77caf027684cd0b4"
+  },
+  "product_id": "PROD155",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 134,
+  "warehouse_location": "Stockport, Greater Manchester, UK",
+  "warehouse_name": "Stockport Regional Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959ba2b77caf027684cd0b6"
+  },
+  "product_id": "PROD156",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 109,
+  "warehouse_location": "Stockport, Greater Manchester, UK",
+  "warehouse_name": "Stockport Regional Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959ba2b77caf027684cd0c6"
+  },
+  "product_id": "PROD164",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 102,
+  "warehouse_location": "Stockport, Greater Manchester, UK",
+  "warehouse_name": "Stockport Regional Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959ba2b77caf027684cd0d4"
+  },
+  "product_id": "PROD171",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 76,
+  "warehouse_location": "Stockport, Greater Manchester, UK",
+  "warehouse_name": "Stockport Regional Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959ba2b77caf027684cd0e3"
+  },
+  "product_id": "PROD178",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 71,
+  "warehouse_location": "Stockport, Greater Manchester, UK",
+  "warehouse_name": "Stockport Regional Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959ba2b77caf027684cd0dc"
+  },
+  "product_id": "PROD175",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 172,
+  "warehouse_location": "Stockport, Greater Manchester, UK",
+  "warehouse_name": "Stockport Regional Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959ba2b77caf027684cd0dd"
+  },
+  "product_id": "PROD175",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 165,
+  "warehouse_location": "Stockport, Greater Manchester, UK",
+  "warehouse_name": "Stockport Regional Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959ba2b77caf027684cd0e7"
+  },
+  "product_id": "PROD180",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 98,
+  "warehouse_location": "Stockport, Greater Manchester, UK",
+  "warehouse_name": "Stockport Regional Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959ba2b77caf027684cd0ee"
+  },
+  "product_id": "PROD184",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 148,
+  "warehouse_location": "Stockport, Greater Manchester, UK",
+  "warehouse_name": "Stockport Regional Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959ba2b77caf027684cd0cb"
+  },
+  "product_id": "PROD166",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 72,
+  "warehouse_location": "Stockport, Greater Manchester, UK",
+  "warehouse_name": "Stockport Regional Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959ba2b77caf027684cd0f0"
+  },
+  "product_id": "PROD185",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 115,
+  "warehouse_location": "Stockport, Greater Manchester, UK",
+  "warehouse_name": "Stockport Regional Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959ba2b77caf027684cd10f"
+  },
+  "product_id": "PROD200",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 113,
+  "warehouse_location": "Stockport, Greater Manchester, UK",
+  "warehouse_name": "Stockport Regional Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959ba2b77caf027684cd0ac"
+  },
+  "product_id": "PROD151",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 122,
+  "warehouse_location": "Stockport, Greater Manchester, UK",
+  "warehouse_name": "Stockport Regional Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959ba2b77caf027684cd0d0"
+  },
+  "product_id": "PROD169",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 118,
+  "warehouse_location": "Stockport, Greater Manchester, UK",
+  "warehouse_name": "Stockport Regional Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959ba2b77caf027684cd0e5"
+  },
+  "product_id": "PROD179",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 151,
+  "warehouse_location": "Stockport, Greater Manchester, UK",
+  "warehouse_name": "Stockport Regional Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959ba2b77caf027684cd0f7"
+  },
+  "product_id": "PROD188",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 90,
+  "warehouse_location": "Stockport, Greater Manchester, UK",
+  "warehouse_name": "Stockport Regional Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959ba2b77caf027684cd0c2"
+  },
+  "product_id": "PROD162",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 83,
+  "warehouse_location": "Stockport, Greater Manchester, UK",
+  "warehouse_name": "Stockport Regional Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959ba2b77caf027684cd0ca"
+  },
+  "product_id": "PROD166",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 68,
+  "warehouse_location": "Stockport, Greater Manchester, UK",
+  "warehouse_name": "Stockport Regional Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959ba2b77caf027684cd0db"
+  },
+  "product_id": "PROD174",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 94,
+  "warehouse_location": "Stockport, Greater Manchester, UK",
+  "warehouse_name": "Stockport Regional Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959ba2b77caf027684cd0f2"
+  },
+  "product_id": "PROD186",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 70,
+  "warehouse_location": "Stockport, Greater Manchester, UK",
+  "warehouse_name": "Stockport Regional Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959ba2b77caf027684cd0f3"
+  },
+  "product_id": "PROD186",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 75,
+  "warehouse_location": "Stockport, Greater Manchester, UK",
+  "warehouse_name": "Stockport Regional Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959ba2b77caf027684cd0ff"
+  },
+  "product_id": "PROD192",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 137,
+  "warehouse_location": "Stockport, Greater Manchester, UK",
+  "warehouse_name": "Stockport Regional Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959ba2b77caf027684cd10e"
+  },
+  "product_id": "PROD200",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 119,
+  "warehouse_location": "Stockport, Greater Manchester, UK",
+  "warehouse_name": "Stockport Regional Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959ba2b77caf027684cd0b0"
+  },
+  "product_id": "PROD153",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 155,
+  "warehouse_location": "Stockport, Greater Manchester, UK",
+  "warehouse_name": "Stockport Regional Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959ba2b77caf027684cd0be"
+  },
+  "product_id": "PROD160",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 96,
+  "warehouse_location": "Stockport, Greater Manchester, UK",
+  "warehouse_name": "Stockport Regional Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959ba2b77caf027684cd0c1"
+  },
+  "product_id": "PROD161",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 122,
+  "warehouse_location": "Stockport, Greater Manchester, UK",
+  "warehouse_name": "Stockport Regional Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959ba2b77caf027684cd0e4"
+  },
+  "product_id": "PROD179",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 158,
+  "warehouse_location": "Stockport, Greater Manchester, UK",
+  "warehouse_name": "Stockport Regional Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959ba2b77caf027684cd0e6"
+  },
+  "product_id": "PROD180",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 93,
+  "warehouse_location": "Stockport, Greater Manchester, UK",
+  "warehouse_name": "Stockport Regional Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959ba2b77caf027684cd10a"
+  },
+  "product_id": "PROD198",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 83,
+  "warehouse_location": "Stockport, Greater Manchester, UK",
+  "warehouse_name": "Stockport Regional Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959ba2b77caf027684cd0ae"
+  },
+  "product_id": "PROD152",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 97,
+  "warehouse_location": "Stockport, Greater Manchester, UK",
+  "warehouse_name": "Stockport Regional Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959ba2b77caf027684cd0bb"
+  },
+  "product_id": "PROD158",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 79,
+  "warehouse_location": "Stockport, Greater Manchester, UK",
+  "warehouse_name": "Stockport Regional Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959ba2b77caf027684cd0de"
+  },
+  "product_id": "PROD176",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 104,
+  "warehouse_location": "Stockport, Greater Manchester, UK",
+  "warehouse_name": "Stockport Regional Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959ba2b77caf027684cd0df"
+  },
+  "product_id": "PROD176",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 99,
+  "warehouse_location": "Stockport, Greater Manchester, UK",
+  "warehouse_name": "Stockport Regional Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959ba2b77caf027684cd0e2"
+  },
+  "product_id": "PROD178",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 67,
+  "warehouse_location": "Stockport, Greater Manchester, UK",
+  "warehouse_name": "Stockport Regional Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959ba2b77caf027684cd0e9"
+  },
+  "product_id": "PROD181",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 130,
+  "warehouse_location": "Stockport, Greater Manchester, UK",
+  "warehouse_name": "Stockport Regional Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959ba2b77caf027684cd0fc"
+  },
+  "product_id": "PROD191",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 86,
+  "warehouse_location": "Stockport, Greater Manchester, UK",
+  "warehouse_name": "Stockport Regional Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959ba2b77caf027684cd0fd"
+  },
+  "product_id": "PROD191",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 92,
+  "warehouse_location": "Stockport, Greater Manchester, UK",
+  "warehouse_name": "Stockport Regional Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959ba2b77caf027684cd10c"
+  },
+  "product_id": "PROD199",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 169,
+  "warehouse_location": "Stockport, Greater Manchester, UK",
+  "warehouse_name": "Stockport Regional Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959ba2b77caf027684cd0c4"
+  },
+  "product_id": "PROD163",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 176,
+  "warehouse_location": "Stockport, Greater Manchester, UK",
+  "warehouse_name": "Stockport Regional Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959ba2b77caf027684cd0d1"
+  },
+  "product_id": "PROD169",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 112,
+  "warehouse_location": "Stockport, Greater Manchester, UK",
+  "warehouse_name": "Stockport Regional Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959ba2b77caf027684cd0d5"
+  },
+  "product_id": "PROD171",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 81,
+  "warehouse_location": "Stockport, Greater Manchester, UK",
+  "warehouse_name": "Stockport Regional Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959ba2b77caf027684cd0eb"
+  },
+  "product_id": "PROD182",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 180,
+  "warehouse_location": "Stockport, Greater Manchester, UK",
+  "warehouse_name": "Stockport Regional Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959ba2b77caf027684cd107"
+  },
+  "product_id": "PROD196",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 95,
+  "warehouse_location": "Stockport, Greater Manchester, UK",
+  "warehouse_name": "Stockport Regional Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959ba2b77caf027684cd0b7"
+  },
+  "product_id": "PROD156",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 114,
+  "warehouse_location": "Stockport, Greater Manchester, UK",
+  "warehouse_name": "Stockport Regional Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959ba2b77caf027684cd0bc"
+  },
+  "product_id": "PROD159",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 141,
+  "warehouse_location": "Stockport, Greater Manchester, UK",
+  "warehouse_name": "Stockport Regional Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959ba2b77caf027684cd0bd"
+  },
+  "product_id": "PROD159",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 136,
+  "warehouse_location": "Stockport, Greater Manchester, UK",
+  "warehouse_name": "Stockport Regional Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959ba2b77caf027684cd0da"
+  },
+  "product_id": "PROD174",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 88,
+  "warehouse_location": "Stockport, Greater Manchester, UK",
+  "warehouse_name": "Stockport Regional Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959ba2b77caf027684cd0ec"
+  },
+  "product_id": "PROD183",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 81,
+  "warehouse_location": "Stockport, Greater Manchester, UK",
+  "warehouse_name": "Stockport Regional Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959ba2b77caf027684cd0f6"
+  },
+  "product_id": "PROD188",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 95,
+  "warehouse_location": "Stockport, Greater Manchester, UK",
+  "warehouse_name": "Stockport Regional Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959ba2b77caf027684cd104"
+  },
+  "product_id": "PROD195",
+  "date": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "inventory_quantity": 156,
+  "warehouse_location": "Stockport, Greater Manchester, UK",
+  "warehouse_name": "Stockport Regional Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959ba2b77caf027684cd105"
+  },
+  "product_id": "PROD195",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 149,
+  "warehouse_location": "Stockport, Greater Manchester, UK",
+  "warehouse_name": "Stockport Regional Warehouse"
+},
+{
+  "_id": {
+    "$oid": "6959ba2b77caf027684cd10b"
+  },
+  "product_id": "PROD198",
+  "date": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "inventory_quantity": 89,
+  "warehouse_location": "Stockport, Greater Manchester, UK",
+  "warehouse_name": "Stockport Regional Warehouse"
+}]

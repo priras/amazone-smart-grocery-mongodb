@@ -1,0 +1,15 @@
+{
+  customer_id: 'CUST009',
+  recommended_product: 'Sourdough Bread',
+  last_purchase_date: '2025-12-21'
+}
+{
+  customer_id: 'CUST004',
+  recommended_product: 'Strawberries',
+  last_purchase_date: '2026-01-01'
+}
+{
+  customer_id: 'CUST007',
+  recommended_product: 'Butter Croissant',
+  last_purchase_date: '2025-12-25'
+}

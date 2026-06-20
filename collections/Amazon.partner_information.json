@@ -1,0 +1,96 @@
+[{
+  "_id": {
+    "$oid": "69552e7f67672e42f94ea28a"
+  },
+  "partner_id": "PAR001",
+  "name": "Thomas Williams",
+  "gender": "Male",
+  "age": 27,
+  "address": {
+    "house_number": "123",
+    "street": "Grafton Street",
+    "city": "Manchester",
+    "country": "United Kingdom",
+    "postcode": "M13 9PL"
+  }
+},
+{
+  "_id": {
+    "$oid": "6956ab6820e7d6c0c7a66e6a"
+  },
+  "partner_id": "PAR002",
+  "name": "Emily Johnson",
+  "gender": "Female",
+  "age": 29,
+  "address": {
+    "house_number": "45",
+    "street": "Oxford Road",
+    "city": "Manchester",
+    "country": "United Kingdom",
+    "postcode": "M01 7ED"
+  }
+},
+{
+  "_id": {
+    "$oid": "6956abb820e7d6c0c7a66e6c"
+  },
+  "partner_id": "PAR003",
+  "name": "Liam Patel",
+  "gender": "Male",
+  "age": 32,
+  "address": {
+    "house_number": "18",
+    "street": "Rusholme Place",
+    "city": "Manchester",
+    "country": "United Kingdom",
+    "postcode": "M14 5RJ"
+  }
+},
+{
+  "_id": {
+    "$oid": "6956abd220e7d6c0c7a66e6e"
+  },
+  "partner_id": "PAR004",
+  "name": "Hannah Wilson",
+  "gender": "Female",
+  "age": 25,
+  "address": {
+    "house_number": "302",
+    "street": "Great Ancoats Street",
+    "city": "Manchester",
+    "country": "United Kingdom",
+    "postcode": "M04 6AG"
+  }
+},
+{
+  "_id": {
+    "$oid": "6956abf320e7d6c0c7a66e70"
+  },
+  "partner_id": "PAR005",
+  "name": "Isabella Green",
+  "gender": "Female",
+  "age": 30,
+  "address": {
+    "house_number": "41",
+    "street": "Princess Street",
+    "city": "Manchester",
+    "country": "United Kingdom",
+    "postcode": "M01 6DD"
+  }
+},
+{
+  "_id": {
+    "$oid": "6956ac1020e7d6c0c7a66e72"
+  },
+  "partner_id": "PAR006",
+  "name": "Callum Roberts",
+  "gender": "Male",
+  "age": 34,
+  "address": {
+    "house_number": "9",
+    "street": "Castlefield Avenue",
+    "city": "Manchester",
+    "country": "United Kingdom",
+    "postcode": "M15 4FT"
+  }
+}]

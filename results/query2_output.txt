@@ -1,0 +1,75 @@
+{
+  customer: {
+    id: 'CUST003',
+    name: 'Liam Johnson',
+    email: 'liam.johnson@gmail.com',
+    delivery_postcode: 'M15 6BH'
+  },
+  search_summary: {
+    location_criteria: 'Stores in M15 district',
+    total_stores_found: 2,
+    total_products_found: 22
+  },
+  available_stores: [
+    {
+      store_id: 'S002',
+      store_name: 'Morrizon',
+      store_address: 'Oxford Road, Manchester, UK',
+      store_postcode: 'M15 6BH',
+      products: [
+        {
+          product_id: 'PROD202',
+          product_name: 'Sourdough Bread',
+          price: 3.49,
+          quantity: 4,
+          expiry_date: 2026-01-20T10:00:00.000Z
+        },
+        {
+          product_id: 'PROD204',
+          product_name: 'Brown Bread Loaf',
+          price: 2.49,
+          quantity: 20,
+          expiry_date: 2026-01-21T09:00:00.000Z
+        },
+        {
+          product_id: 'PROD205',
+          product_name: 'Glazed Doughnut',
+          price: 1.29,
+          quantity: 7,
+          expiry_date: 2026-01-21T06:00:00.000Z
+        }
+      ],
+      product_count: 10
+    },
+    {
+      store_id: 'S003',
+      store_name: 'Morrizon',
+      store_address: 'Deansgate, Manchester, UK',
+      store_postcode: 'M15 4FZ',
+      products: [
+        {
+          product_id: 'PROD201',
+          product_name: 'Organic Wholemeal Bread',
+          price: 2.99,
+          quantity: 14,
+          expiry_date: 2026-01-29T10:00:00.000Z
+        },
+        {
+          product_id: 'PROD203',
+          product_name: 'Butter Croissant',
+          price: 1.99,
+          quantity: 28,
+          expiry_date: 2026-01-20T08:00:00.000Z
+        },
+        {
+          product_id: 'PROD204',
+          product_name: 'Brown Bread Loaf',
+          price: 2.49,
+          quantity: 16,
+          expiry_date: 2026-01-21T09:00:00.000Z
+        }
+      ],
+      product_count: 12
+    }
+  ]
+}

@@ -1,0 +1,183 @@
+[{
+  "_id": {
+    "$oid": "69551eea1aaec7e72f213e3c"
+  },
+  "customer_id": "CUST001",
+  "name": "Oliver Brown",
+  "gender": "Male",
+  "age": 25,
+  "contact": {
+    "email": "oliver@gmail.com",
+    "phone": "+44 7700900123",
+    "address_ids": [
+      "ADDR001",
+      "ADDR002"
+    ]
+  }
+},
+{
+  "_id": {
+    "$oid": "6956ed613464319b27c4aae3"
+  },
+  "customer_id": "CUST008",
+  "name": "Sophia Martinez",
+  "gender": "Female",
+  "age": 29,
+  "contact": {
+    "email": "sophia.martinez@gmail.com",
+    "phone": "+44 7700900678",
+    "address_ids": [
+      "ADDR012",
+      "ADDR013"
+    ]
+  }
+},
+{
+  "_id": {
+    "$oid": "6956ed613464319b27c4aadf"
+  },
+  "customer_id": "CUST004",
+  "name": "Olivia Williams",
+  "gender": "Female",
+  "age": 35,
+  "contact": {
+    "email": "olivia.williams@gmail.com",
+    "phone": "+44 7700900124",
+    "address_ids": [
+      "ADDR006",
+      "ADDR007"
+    ]
+  }
+},
+{
+  "_id": {
+    "$oid": "6956ed613464319b27c4aae4"
+  },
+  "customer_id": "CUST009",
+  "name": "James Davis",
+  "gender": "Male",
+  "age": 31,
+  "contact": {
+    "email": "james.davis@gmail.com",
+    "phone": "+44 7700900450",
+    "address_ids": [
+      "ADDR014"
+    ]
+  }
+},
+{
+  "_id": {
+    "$oid": "6956ed613464319b27c4aae6"
+  },
+  "customer_id": "CUST011",
+  "name": "Henry Taylor",
+  "gender": "Male",
+  "age": 38,
+  "contact": {
+    "email": "henry.taylor@gmail.com",
+    "phone": "+44 7700900111",
+    "address_ids": [
+      "ADDR018"
+    ]
+  }
+},
+{
+  "_id": {
+    "$oid": "6956ed613464319b27c4aae5"
+  },
+  "customer_id": "CUST010",
+  "name": "Isabella Wilson",
+  "gender": "Female",
+  "age": 26,
+  "contact": {
+    "email": "isabella.wilson@gmail.com",
+    "phone": "+44 7700900780",
+    "address_ids": [
+      "ADDR015",
+      "ADDR016",
+      "ADDR017"
+    ]
+  }
+},
+{
+  "_id": {
+    "$oid": "6956ed613464319b27c4aadd"
+  },
+  "customer_id": "CUST002",
+  "name": "Emma Smith",
+  "gender": "Female",
+  "age": 30,
+  "contact": {
+    "email": "emma.smith@gmail.com",
+    "phone": "+44 7700900456",
+    "address_ids": [
+      "ADDR003",
+      "ADDR004"
+    ]
+  }
+},
+{
+  "_id": {
+    "$oid": "6956ed613464319b27c4aae1"
+  },
+  "customer_id": "CUST006",
+  "name": "Ava Jones",
+  "gender": "Female",
+  "age": 27,
+  "contact": {
+    "email": "ava.jones@gmail.com",
+    "phone": "+44 7700900890",
+    "address_ids": [
+      "ADDR009",
+      "ADDR010"
+    ]
+  }
+},
+{
+  "_id": {
+    "$oid": "6956ed613464319b27c4aade"
+  },
+  "customer_id": "CUST003",
+  "name": "Liam Johnson",
+  "gender": "Male",
+  "age": 28,
+  "contact": {
+    "email": "liam.johnson@gmail.com",
+    "phone": "+44 7700900789",
+    "address_ids": [
+      "ADDR005"
+    ]
+  }
+},
+{
+  "_id": {
+    "$oid": "6956ed613464319b27c4aae0"
+  },
+  "customer_id": "CUST005",
+  "name": "Noah Brown",
+  "gender": "Male",
+  "age": 40,
+  "contact": {
+    "email": "noah.brown@gmail.com",
+    "phone": "+44 7700900567",
+    "address_ids": [
+      "ADDR008"
+    ]
+  }
+},
+{
+  "_id": {
+    "$oid": "6956ed613464319b27c4aae2"
+  },
+  "customer_id": "CUST007",
+  "name": "William Garcia",
+  "gender": "Male",
+  "age": 33,
+  "contact": {
+    "email": "william.garcia@gmail.com",
+    "phone": "+44 7700900234",
+    "address_ids": [
+      "ADDR011"
+    ]
+  }
+}]

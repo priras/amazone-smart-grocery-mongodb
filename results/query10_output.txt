@@ -1,0 +1,13 @@
+{
+  product_name: 'Sourdough Bread',
+  product_id: 'PROD202',
+  transfer_qty: 6,
+  to_store_id: 'S002',
+  current_qty: 4,
+  from_store_id: 'S001',
+  from_qty: 18,
+  rules: {
+    target_stock: 10,
+    safety_stock: 5
+  }
+}

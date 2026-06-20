@@ -1,0 +1,47 @@
+
+{
+  orders_delivered_30d: 3,
+  rating_count_30d: 3,
+  partner_id: 'PAR004',
+  avg_rating_30d: 4.67,
+  base_payout: 4.5,
+  rating_pay: 0.9,
+  total_payout: 5.4
+}
+{
+  orders_delivered_30d: 3,
+  rating_count_30d: 3,
+  partner_id: 'PAR002',
+  avg_rating_30d: 4.33,
+  base_payout: 4.5,
+  rating_pay: 0.8,
+  total_payout: 5.3
+}
+{
+  orders_delivered_30d: 2,
+  rating_count_30d: 1,
+  partner_id: 'PAR006',
+  avg_rating_30d: 4,
+  base_payout: 3,
+  rating_pay: 0.8,
+  total_payout: 3.8
+}
+{
+  orders_delivered_30d: 2,
+  rating_count_30d: 1,
+  partner_id: 'PAR003',
+  avg_rating_30d: 3,
+  base_payout: 3,
+  rating_pay: 0.6,
+  total_payout: 3.6
+}
+{
+  orders_delivered_30d: 1,
+  rating_count_30d: 1,
+  partner_id: 'PAR005',
+  avg_rating_30d: 5,
+  base_payout: 1.5,
+  rating_pay: 0.9,
+  total_payout: 2.4
+}
+

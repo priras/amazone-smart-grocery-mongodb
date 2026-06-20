@@ -1,0 +1,2392 @@
+[{
+  "_id": {
+    "$oid": "69667efbafb15843d55acf1f"
+  },
+  "past_order_id": "ORD001",
+  "customer_id": "CUST001",
+  "address_id": "ADDR002",
+  "items": {
+    "others": [
+      {
+        "product_id": "PROD136",
+        "quantity": 1
+      },
+      {
+        "product_id": "PROD021",
+        "quantity": 1
+      },
+      {
+        "product_id": "PROD003",
+        "quantity": 1
+      }
+    ],
+    "fresh": []
+  },
+  "total_price": 594.97,
+  "partner_id": null,
+  "date": {
+    "$date": "2025-12-01T04:10:03.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69667efbafb15843d55acf20"
+  },
+  "past_order_id": "ORD002",
+  "customer_id": "CUST005",
+  "address_id": "ADDR008",
+  "items": {
+    "others": [
+      {
+        "product_id": "PROD001",
+        "quantity": 2
+      },
+      {
+        "product_id": "PROD081",
+        "quantity": 1
+      },
+      {
+        "product_id": "PROD114",
+        "quantity": 1
+      }
+    ],
+    "fresh": [
+      {
+        "product_id": "PROD203",
+        "quantity": 3
+      },
+      {
+        "product_id": "PROD208",
+        "quantity": 2
+      }
+    ]
+  },
+  "total_price": 419.47,
+  "partner_id": "PAR003",
+  "date": {
+    "$date": "2025-12-01T04:55:20.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69667efbafb15843d55acf21"
+  },
+  "past_order_id": "ORD003",
+  "customer_id": "CUST007",
+  "address_id": "ADDR011",
+  "items": {
+    "others": [
+      {
+        "product_id": "PROD026",
+        "quantity": 2
+      },
+      {
+        "product_id": "PROD084",
+        "quantity": 2
+      }
+    ],
+    "fresh": [
+      {
+        "product_id": "PROD208",
+        "quantity": 1
+      },
+      {
+        "product_id": "PROD203",
+        "quantity": 1
+      }
+    ]
+  },
+  "total_price": 52.24,
+  "partner_id": "PAR002",
+  "date": {
+    "$date": "2025-12-03T01:38:29.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69667efbafb15843d55acf22"
+  },
+  "past_order_id": "ORD004",
+  "customer_id": "CUST003",
+  "address_id": "ADDR005",
+  "items": {
+    "others": [
+      {
+        "product_id": "PROD147",
+        "quantity": 3
+      },
+      {
+        "product_id": "PROD003",
+        "quantity": 2
+      },
+      {
+        "product_id": "PROD021",
+        "quantity": 2
+      }
+    ],
+    "fresh": []
+  },
+  "total_price": 793.97,
+  "partner_id": null,
+  "date": {
+    "$date": "2025-12-03T12:04:22.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69667efbafb15843d55acf23"
+  },
+  "past_order_id": "ORD005",
+  "customer_id": "CUST008",
+  "address_id": "ADDR013",
+  "items": {
+    "others": [
+      {
+        "product_id": "PROD182",
+        "quantity": 3
+      },
+      {
+        "product_id": "PROD144",
+        "quantity": 1
+      },
+      {
+        "product_id": "PROD067",
+        "quantity": 2
+      }
+    ],
+    "fresh": [
+      {
+        "product_id": "PROD203",
+        "quantity": 1
+      },
+      {
+        "product_id": "PROD208",
+        "quantity": 1
+      }
+    ]
+  },
+  "total_price": 500.76,
+  "partner_id": "PAR005",
+  "date": {
+    "$date": "2025-12-03T16:47:18.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69667efbafb15843d55acf24"
+  },
+  "past_order_id": "ORD006",
+  "customer_id": "CUST004",
+  "address_id": "ADDR006",
+  "items": {
+    "others": [
+      {
+        "product_id": "PROD092",
+        "quantity": 3
+      },
+      {
+        "product_id": "PROD004",
+        "quantity": 3
+      }
+    ],
+    "fresh": []
+  },
+  "total_price": 65.94,
+  "partner_id": null,
+  "date": {
+    "$date": "2025-12-04T05:34:35.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69667efbafb15843d55acf25"
+  },
+  "past_order_id": "ORD007",
+  "customer_id": "CUST009",
+  "address_id": "ADDR014",
+  "items": {
+    "others": [
+      {
+        "product_id": "PROD101",
+        "quantity": 2
+      },
+      {
+        "product_id": "PROD172",
+        "quantity": 2
+      },
+      {
+        "product_id": "PROD127",
+        "quantity": 2
+      }
+    ],
+    "fresh": [
+      {
+        "product_id": "PROD212",
+        "quantity": 1
+      }
+    ]
+  },
+  "total_price": 5601.73,
+  "partner_id": "PAR004",
+  "date": {
+    "$date": "2025-12-05T03:10:41.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69667efbafb15843d55acf26"
+  },
+  "past_order_id": "ORD008",
+  "customer_id": "CUST001",
+  "address_id": "ADDR002",
+  "items": {
+    "others": [
+      {
+        "product_id": "PROD043",
+        "quantity": 2
+      },
+      {
+        "product_id": "PROD068",
+        "quantity": 3
+      },
+      {
+        "product_id": "PROD165",
+        "quantity": 2
+      },
+      {
+        "product_id": "PROD112",
+        "quantity": 1
+      }
+    ],
+    "fresh": []
+  },
+  "total_price": 630.42,
+  "partner_id": null,
+  "date": {
+    "$date": "2025-12-05T07:07:33.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69667efbafb15843d55acf27"
+  },
+  "past_order_id": "ORD009",
+  "customer_id": "CUST011",
+  "address_id": "ADDR018",
+  "items": {
+    "others": [
+      {
+        "product_id": "PROD082",
+        "quantity": 2
+      },
+      {
+        "product_id": "PROD002",
+        "quantity": 3
+      }
+    ],
+    "fresh": [
+      {
+        "product_id": "PROD205",
+        "quantity": 2
+      }
+    ]
+  },
+  "total_price": 176.53,
+  "partner_id": "PAR005",
+  "date": {
+    "$date": "2025-12-05T08:12:13.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69667efbafb15843d55acf28"
+  },
+  "past_order_id": "ORD010",
+  "customer_id": "CUST011",
+  "address_id": "ADDR018",
+  "items": {
+    "others": [
+      {
+        "product_id": "PROD085",
+        "quantity": 2
+      },
+      {
+        "product_id": "PROD189",
+        "quantity": 3
+      },
+      {
+        "product_id": "PROD037",
+        "quantity": 1
+      }
+    ],
+    "fresh": []
+  },
+  "total_price": 304.94,
+  "partner_id": null,
+  "date": {
+    "$date": "2025-12-05T19:43:18.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69667efbafb15843d55acf29"
+  },
+  "past_order_id": "ORD011",
+  "customer_id": "CUST002",
+  "address_id": "ADDR004",
+  "items": {
+    "others": [
+      {
+        "product_id": "PROD090",
+        "quantity": 1
+      },
+      {
+        "product_id": "PROD058",
+        "quantity": 3
+      },
+      {
+        "product_id": "PROD037",
+        "quantity": 2
+      },
+      {
+        "product_id": "PROD191",
+        "quantity": 3
+      }
+    ],
+    "fresh": []
+  },
+  "total_price": 613.91,
+  "partner_id": null,
+  "date": {
+    "$date": "2025-12-06T06:48:38.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69667efbafb15843d55acf2a"
+  },
+  "past_order_id": "ORD012",
+  "customer_id": "CUST011",
+  "address_id": "ADDR018",
+  "items": {
+    "others": [
+      {
+        "product_id": "PROD063",
+        "quantity": 1
+      },
+      {
+        "product_id": "PROD058",
+        "quantity": 1
+      },
+      {
+        "product_id": "PROD146",
+        "quantity": 1
+      }
+    ],
+    "fresh": []
+  },
+  "total_price": 477.57,
+  "partner_id": null,
+  "date": {
+    "$date": "2025-12-06T08:55:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69667efbafb15843d55acf2b"
+  },
+  "past_order_id": "ORD013",
+  "customer_id": "CUST008",
+  "address_id": "ADDR013",
+  "items": {
+    "others": [
+      {
+        "product_id": "PROD008",
+        "quantity": 3
+      },
+      {
+        "product_id": "PROD028",
+        "quantity": 3
+      }
+    ],
+    "fresh": []
+  },
+  "total_price": 65.94,
+  "partner_id": null,
+  "date": {
+    "$date": "2025-12-06T15:11:38.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69667efbafb15843d55acf2c"
+  },
+  "past_order_id": "ORD014",
+  "customer_id": "CUST006",
+  "address_id": "ADDR009",
+  "items": {
+    "others": [
+      {
+        "product_id": "PROD091",
+        "quantity": 2
+      },
+      {
+        "product_id": "PROD049",
+        "quantity": 1
+      },
+      {
+        "product_id": "PROD054",
+        "quantity": 3
+      }
+    ],
+    "fresh": []
+  },
+  "total_price": 70.04,
+  "partner_id": null,
+  "date": {
+    "$date": "2025-12-08T08:11:21.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69667efbafb15843d55acf2d"
+  },
+  "past_order_id": "ORD015",
+  "customer_id": "CUST009",
+  "address_id": "ADDR014",
+  "items": {
+    "others": [
+      {
+        "product_id": "PROD087",
+        "quantity": 1
+      },
+      {
+        "product_id": "PROD086",
+        "quantity": 3
+      }
+    ],
+    "fresh": [
+      {
+        "product_id": "PROD202",
+        "quantity": 3
+      }
+    ]
+  },
+  "total_price": 63.23,
+  "partner_id": "PAR004",
+  "date": {
+    "$date": "2025-12-08T09:42:13.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69667efbafb15843d55acf2e"
+  },
+  "past_order_id": "ORD016",
+  "customer_id": "CUST008",
+  "address_id": "ADDR012",
+  "items": {
+    "others": [
+      {
+        "product_id": "PROD063",
+        "quantity": 3
+      },
+      {
+        "product_id": "PROD022",
+        "quantity": 3
+      },
+      {
+        "product_id": "PROD073",
+        "quantity": 1
+      },
+      {
+        "product_id": "PROD037",
+        "quantity": 3
+      }
+    ],
+    "fresh": []
+  },
+  "total_price": 101.2,
+  "partner_id": null,
+  "date": {
+    "$date": "2025-12-08T10:37:27.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69667efbafb15843d55acf2f"
+  },
+  "past_order_id": "ORD017",
+  "customer_id": "CUST009",
+  "address_id": "ADDR014",
+  "items": {
+    "others": [
+      {
+        "product_id": "PROD031",
+        "quantity": 2
+      },
+      {
+        "product_id": "PROD107",
+        "quantity": 2
+      },
+      {
+        "product_id": "PROD142",
+        "quantity": 1
+      }
+    ],
+    "fresh": [
+      {
+        "product_id": "PROD214",
+        "quantity": 3
+      }
+    ]
+  },
+  "total_price": 1806.92,
+  "partner_id": "PAR005",
+  "date": {
+    "$date": "2025-12-08T22:30:13.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69667efbafb15843d55acf30"
+  },
+  "past_order_id": "ORD018",
+  "customer_id": "CUST011",
+  "address_id": "ADDR018",
+  "items": {
+    "others": [
+      {
+        "product_id": "PROD121",
+        "quantity": 1
+      },
+      {
+        "product_id": "PROD082",
+        "quantity": 3
+      },
+      {
+        "product_id": "PROD040",
+        "quantity": 1
+      }
+    ],
+    "fresh": []
+  },
+  "total_price": 988.95,
+  "partner_id": null,
+  "date": {
+    "$date": "2025-12-10T07:30:36.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69667efbafb15843d55acf31"
+  },
+  "past_order_id": "ORD019",
+  "customer_id": "CUST007",
+  "address_id": "ADDR011",
+  "items": {
+    "others": [
+      {
+        "product_id": "PROD017",
+        "quantity": 3
+      },
+      {
+        "product_id": "PROD099",
+        "quantity": 3
+      }
+    ],
+    "fresh": []
+  },
+  "total_price": 116.97,
+  "partner_id": null,
+  "date": {
+    "$date": "2025-12-10T12:59:03.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69667efbafb15843d55acf32"
+  },
+  "past_order_id": "ORD020",
+  "customer_id": "CUST006",
+  "address_id": "ADDR009",
+  "items": {
+    "others": [
+      {
+        "product_id": "PROD197",
+        "quantity": 3
+      },
+      {
+        "product_id": "PROD180",
+        "quantity": 1
+      },
+      {
+        "product_id": "PROD067",
+        "quantity": 3
+      }
+    ],
+    "fresh": []
+  },
+  "total_price": 2108.93,
+  "partner_id": null,
+  "date": {
+    "$date": "2025-12-12T01:42:14.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69667efbafb15843d55acf33"
+  },
+  "past_order_id": "ORD021",
+  "customer_id": "CUST008",
+  "address_id": "ADDR013",
+  "items": {
+    "others": [
+      {
+        "product_id": "PROD187",
+        "quantity": 3
+      },
+      {
+        "product_id": "PROD095",
+        "quantity": 3
+      },
+      {
+        "product_id": "PROD066",
+        "quantity": 2
+      },
+      {
+        "product_id": "PROD037",
+        "quantity": 2
+      }
+    ],
+    "fresh": []
+  },
+  "total_price": 685.4,
+  "partner_id": null,
+  "date": {
+    "$date": "2025-12-12T11:15:10.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69667efbafb15843d55acf34"
+  },
+  "past_order_id": "ORD022",
+  "customer_id": "CUST007",
+  "address_id": "ADDR011",
+  "items": {
+    "others": [
+      {
+        "product_id": "PROD083",
+        "quantity": 1
+      },
+      {
+        "product_id": "PROD119",
+        "quantity": 3
+      },
+      {
+        "product_id": "PROD160",
+        "quantity": 2
+      }
+    ],
+    "fresh": [
+      {
+        "product_id": "PROD218",
+        "quantity": 2
+      },
+      {
+        "product_id": "PROD203",
+        "quantity": 1
+      }
+    ]
+  },
+  "total_price": 4319.41,
+  "partner_id": "PAR002",
+  "date": {
+    "$date": "2025-12-15T19:06:33.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69667efbafb15843d55acf35"
+  },
+  "past_order_id": "ORD023",
+  "customer_id": "CUST004",
+  "address_id": "ADDR006",
+  "items": {
+    "others": [
+      {
+        "product_id": "PROD032",
+        "quantity": 1
+      },
+      {
+        "product_id": "PROD044",
+        "quantity": 1
+      },
+      {
+        "product_id": "PROD178",
+        "quantity": 1
+      }
+    ],
+    "fresh": []
+  },
+  "total_price": 114.97,
+  "partner_id": null,
+  "date": {
+    "$date": "2025-12-16T10:31:02.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69667efbafb15843d55acf36"
+  },
+  "past_order_id": "ORD024",
+  "customer_id": "CUST005",
+  "address_id": "ADDR008",
+  "items": {
+    "others": [
+      {
+        "product_id": "PROD198",
+        "quantity": 1
+      },
+      {
+        "product_id": "PROD081",
+        "quantity": 1
+      },
+      {
+        "product_id": "PROD168",
+        "quantity": 3
+      },
+      {
+        "product_id": "PROD025",
+        "quantity": 1
+      }
+    ],
+    "fresh": []
+  },
+  "total_price": 972.44,
+  "partner_id": null,
+  "date": {
+    "$date": "2025-12-16T22:26:21.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69667efbafb15843d55acf37"
+  },
+  "past_order_id": "ORD025",
+  "customer_id": "CUST006",
+  "address_id": "ADDR009",
+  "items": {
+    "others": [
+      {
+        "product_id": "PROD064",
+        "quantity": 2
+      },
+      {
+        "product_id": "PROD028",
+        "quantity": 1
+      },
+      {
+        "product_id": "PROD059",
+        "quantity": 2
+      },
+      {
+        "product_id": "PROD030",
+        "quantity": 3
+      }
+    ],
+    "fresh": []
+  },
+  "total_price": 142.92,
+  "partner_id": null,
+  "date": {
+    "$date": "2025-12-17T15:45:28.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69667efbafb15843d55acf38"
+  },
+  "past_order_id": "ORD026",
+  "customer_id": "CUST008",
+  "address_id": "ADDR012",
+  "items": {
+    "others": [
+      {
+        "product_id": "PROD020",
+        "quantity": 3
+      },
+      {
+        "product_id": "PROD091",
+        "quantity": 2
+      },
+      {
+        "product_id": "PROD047",
+        "quantity": 3
+      },
+      {
+        "product_id": "PROD044",
+        "quantity": 3
+      }
+    ],
+    "fresh": []
+  },
+  "total_price": 215.49,
+  "partner_id": null,
+  "date": {
+    "$date": "2025-12-18T01:57:46.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69667efbafb15843d55acf39"
+  },
+  "past_order_id": "ORD027",
+  "customer_id": "CUST005",
+  "address_id": "ADDR008",
+  "items": {
+    "others": [
+      {
+        "product_id": "PROD143",
+        "quantity": 2
+      },
+      {
+        "product_id": "PROD014",
+        "quantity": 3
+      },
+      {
+        "product_id": "PROD141",
+        "quantity": 3
+      }
+    ],
+    "fresh": []
+  },
+  "total_price": 2503.92,
+  "partner_id": null,
+  "date": {
+    "$date": "2025-12-18T11:51:30.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69667efbafb15843d55acf3a"
+  },
+  "past_order_id": "ORD028",
+  "customer_id": "CUST005",
+  "address_id": "ADDR008",
+  "items": {
+    "others": [
+      {
+        "product_id": "PROD063",
+        "quantity": 3
+      },
+      {
+        "product_id": "PROD107",
+        "quantity": 2
+      },
+      {
+        "product_id": "PROD032",
+        "quantity": 2
+      },
+      {
+        "product_id": "PROD077",
+        "quantity": 1
+      }
+    ],
+    "fresh": []
+  },
+  "total_price": 1572.72,
+  "partner_id": null,
+  "date": {
+    "$date": "2025-12-19T04:45:25.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69667efbafb15843d55acf3b"
+  },
+  "past_order_id": "ORD029",
+  "customer_id": "CUST009",
+  "address_id": "ADDR014",
+  "items": {
+    "others": [
+      {
+        "product_id": "PROD046",
+        "quantity": 1
+      },
+      {
+        "product_id": "PROD117",
+        "quantity": 2
+      },
+      {
+        "product_id": "PROD159",
+        "quantity": 1
+      },
+      {
+        "product_id": "PROD114",
+        "quantity": 1
+      }
+    ],
+    "fresh": []
+  },
+  "total_price": 1028.95,
+  "partner_id": null,
+  "date": {
+    "$date": "2025-12-19T14:46:29.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69667efbafb15843d55acf3c"
+  },
+  "past_order_id": "ORD030",
+  "customer_id": "CUST003",
+  "address_id": "ADDR005",
+  "items": {
+    "others": [
+      {
+        "product_id": "PROD046",
+        "quantity": 1
+      },
+      {
+        "product_id": "PROD056",
+        "quantity": 2
+      },
+      {
+        "product_id": "PROD060",
+        "quantity": 3
+      }
+    ],
+    "fresh": [
+      {
+        "product_id": "PROD206",
+        "quantity": 3
+      }
+    ]
+  },
+  "total_price": 134.21,
+  "partner_id": "PAR002",
+  "date": {
+    "$date": "2025-12-20T06:30:31.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69667efbafb15843d55acf3d"
+  },
+  "past_order_id": "ORD031",
+  "customer_id": "CUST001",
+  "address_id": "ADDR002",
+  "items": {
+    "others": [
+      {
+        "product_id": "PROD024",
+        "quantity": 2
+      },
+      {
+        "product_id": "PROD122",
+        "quantity": 1
+      },
+      {
+        "product_id": "PROD111",
+        "quantity": 1
+      }
+    ],
+    "fresh": [
+      {
+        "product_id": "PROD205",
+        "quantity": 1
+      }
+    ]
+  },
+  "total_price": 1237.25,
+  "partner_id": "PAR003",
+  "date": {
+    "$date": "2025-12-20T19:03:12.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69667efbafb15843d55acf3e"
+  },
+  "past_order_id": "ORD032",
+  "customer_id": "CUST010",
+  "address_id": "ADDR017",
+  "items": {
+    "others": [
+      {
+        "product_id": "PROD020",
+        "quantity": 3
+      },
+      {
+        "product_id": "PROD186",
+        "quantity": 2
+      }
+    ],
+    "fresh": []
+  },
+  "total_price": 376.95,
+  "partner_id": null,
+  "date": {
+    "$date": "2025-12-21T02:26:04.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69667efbafb15843d55acf3f"
+  },
+  "past_order_id": "ORD033",
+  "customer_id": "CUST009",
+  "address_id": "ADDR014",
+  "items": {
+    "others": [
+      {
+        "product_id": "PROD175",
+        "quantity": 3
+      },
+      {
+        "product_id": "PROD161",
+        "quantity": 1
+      },
+      {
+        "product_id": "PROD074",
+        "quantity": 2
+      },
+      {
+        "product_id": "PROD063",
+        "quantity": 2
+      }
+    ],
+    "fresh": [
+      {
+        "product_id": "PROD202",
+        "quantity": 2
+      }
+    ]
+  },
+  "total_price": 377.7,
+  "partner_id": "PAR004",
+  "date": {
+    "$date": "2025-12-21T08:18:48.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69667efbafb15843d55acf40"
+  },
+  "past_order_id": "ORD034",
+  "customer_id": "CUST002",
+  "address_id": "ADDR003",
+  "items": {
+    "others": [
+      {
+        "product_id": "PROD054",
+        "quantity": 3
+      },
+      {
+        "product_id": "PROD135",
+        "quantity": 2
+      },
+      {
+        "product_id": "PROD080",
+        "quantity": 3
+      }
+    ],
+    "fresh": []
+  },
+  "total_price": 1874.32,
+  "partner_id": null,
+  "date": {
+    "$date": "2025-12-21T22:27:45.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69667efbafb15843d55acf41"
+  },
+  "past_order_id": "ORD035",
+  "customer_id": "CUST006",
+  "address_id": "ADDR010",
+  "items": {
+    "others": [
+      {
+        "product_id": "PROD067",
+        "quantity": 1
+      },
+      {
+        "product_id": "PROD085",
+        "quantity": 2
+      }
+    ],
+    "fresh": []
+  },
+  "total_price": 38.97,
+  "partner_id": null,
+  "date": {
+    "$date": "2025-12-22T03:45:06.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69667efbafb15843d55acf42"
+  },
+  "past_order_id": "ORD036",
+  "customer_id": "CUST004",
+  "address_id": "ADDR007",
+  "items": {
+    "others": [
+      {
+        "product_id": "PROD156",
+        "quantity": 1
+      },
+      {
+        "product_id": "PROD044",
+        "quantity": 3
+      },
+      {
+        "product_id": "PROD079",
+        "quantity": 2
+      }
+    ],
+    "fresh": []
+  },
+  "total_price": 189.94,
+  "partner_id": null,
+  "date": {
+    "$date": "2025-12-22T16:03:22.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69667efbafb15843d55acf43"
+  },
+  "past_order_id": "ORD037",
+  "customer_id": "CUST005",
+  "address_id": "ADDR008",
+  "items": {
+    "others": [
+      {
+        "product_id": "PROD133",
+        "quantity": 3
+      },
+      {
+        "product_id": "PROD174",
+        "quantity": 3
+      },
+      {
+        "product_id": "PROD005",
+        "quantity": 3
+      },
+      {
+        "product_id": "PROD099",
+        "quantity": 2
+      }
+    ],
+    "fresh": []
+  },
+  "total_price": 3306.89,
+  "partner_id": null,
+  "date": {
+    "$date": "2025-12-23T14:57:25.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69667efbafb15843d55acf44"
+  },
+  "past_order_id": "ORD038",
+  "customer_id": "CUST008",
+  "address_id": "ADDR012",
+  "items": {
+    "others": [
+      {
+        "product_id": "PROD196",
+        "quantity": 1
+      },
+      {
+        "product_id": "PROD019",
+        "quantity": 3
+      }
+    ],
+    "fresh": []
+  },
+  "total_price": 694.96,
+  "partner_id": null,
+  "date": {
+    "$date": "2025-12-23T22:44:13.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69667efbafb15843d55acf45"
+  },
+  "past_order_id": "ORD039",
+  "customer_id": "CUST004",
+  "address_id": "ADDR007",
+  "items": {
+    "others": [
+      {
+        "product_id": "PROD117",
+        "quantity": 2
+      },
+      {
+        "product_id": "PROD042",
+        "quantity": 3
+      },
+      {
+        "product_id": "PROD118",
+        "quantity": 2
+      },
+      {
+        "product_id": "PROD055",
+        "quantity": 3
+      }
+    ],
+    "fresh": [
+      {
+        "product_id": "PROD213",
+        "quantity": 2
+      }
+    ]
+  },
+  "total_price": 2641.78,
+  "partner_id": "PAR003",
+  "date": {
+    "$date": "2025-12-24T04:07:54.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69667efbafb15843d55acf46"
+  },
+  "past_order_id": "ORD040",
+  "customer_id": "CUST005",
+  "address_id": "ADDR008",
+  "items": {
+    "others": [
+      {
+        "product_id": "PROD177",
+        "quantity": 3
+      },
+      {
+        "product_id": "PROD171",
+        "quantity": 1
+      },
+      {
+        "product_id": "PROD002",
+        "quantity": 1
+      }
+    ],
+    "fresh": []
+  },
+  "total_price": 499.95,
+  "partner_id": null,
+  "date": {
+    "$date": "2025-12-25T02:42:58.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69667efbafb15843d55acf47"
+  },
+  "past_order_id": "ORD041",
+  "customer_id": "CUST011",
+  "address_id": "ADDR018",
+  "items": {
+    "others": [
+      {
+        "product_id": "PROD018",
+        "quantity": 1
+      },
+      {
+        "product_id": "PROD151",
+        "quantity": 2
+      },
+      {
+        "product_id": "PROD056",
+        "quantity": 2
+      }
+    ],
+    "fresh": [
+      {
+        "product_id": "PROD209",
+        "quantity": 2
+      }
+    ]
+  },
+  "total_price": 183.34,
+  "partner_id": "PAR006",
+  "date": {
+    "$date": "2025-12-25T08:00:54.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69667efbafb15843d55acf48"
+  },
+  "past_order_id": "ORD042",
+  "customer_id": "CUST007",
+  "address_id": "ADDR011",
+  "items": {
+    "others": [
+      {
+        "product_id": "PROD097",
+        "quantity": 3
+      },
+      {
+        "product_id": "PROD144",
+        "quantity": 1
+      }
+    ],
+    "fresh": [
+      {
+        "product_id": "PROD215",
+        "quantity": 3
+      },
+      {
+        "product_id": "PROD203",
+        "quantity": 2
+      }
+    ]
+  },
+  "total_price": 332.21,
+  "partner_id": "PAR004",
+  "date": {
+    "$date": "2025-12-25T14:23:50.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69667efbafb15843d55acf49"
+  },
+  "past_order_id": "ORD043",
+  "customer_id": "CUST009",
+  "address_id": "ADDR014",
+  "items": {
+    "others": [
+      {
+        "product_id": "PROD148",
+        "quantity": 1
+      },
+      {
+        "product_id": "PROD144",
+        "quantity": 1
+      },
+      {
+        "product_id": "PROD044",
+        "quantity": 3
+      },
+      {
+        "product_id": "PROD194",
+        "quantity": 3
+      }
+    ],
+    "fresh": []
+  },
+  "total_price": 2634.92,
+  "partner_id": null,
+  "date": {
+    "$date": "2025-12-26T11:22:41.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69667efbafb15843d55acf4a"
+  },
+  "past_order_id": "ORD044",
+  "customer_id": "CUST011",
+  "address_id": "ADDR018",
+  "items": {
+    "others": [
+      {
+        "product_id": "PROD080",
+        "quantity": 2
+      },
+      {
+        "product_id": "PROD086",
+        "quantity": 1
+      },
+      {
+        "product_id": "PROD150",
+        "quantity": 3
+      }
+    ],
+    "fresh": []
+  },
+  "total_price": 1688.04,
+  "partner_id": null,
+  "date": {
+    "$date": "2025-12-27T14:45:32.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69667efbafb15843d55acf4b"
+  },
+  "past_order_id": "ORD045",
+  "customer_id": "CUST005",
+  "address_id": "ADDR008",
+  "items": {
+    "others": [
+      {
+        "product_id": "PROD032",
+        "quantity": 3
+      },
+      {
+        "product_id": "PROD120",
+        "quantity": 3
+      },
+      {
+        "product_id": "PROD023",
+        "quantity": 2
+      }
+    ],
+    "fresh": [
+      {
+        "product_id": "PROD210",
+        "quantity": 2
+      }
+    ]
+  },
+  "total_price": 2449.9,
+  "partner_id": "PAR005",
+  "date": {
+    "$date": "2025-12-28T15:10:28.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69667efbafb15843d55acf4c"
+  },
+  "past_order_id": "ORD046",
+  "customer_id": "CUST002",
+  "address_id": "ADDR003",
+  "items": {
+    "others": [
+      {
+        "product_id": "PROD032",
+        "quantity": 1
+      },
+      {
+        "product_id": "PROD103",
+        "quantity": 3
+      },
+      {
+        "product_id": "PROD077",
+        "quantity": 1
+      }
+    ],
+    "fresh": []
+  },
+  "total_price": 3621.95,
+  "partner_id": null,
+  "date": {
+    "$date": "2025-12-28T16:38:50.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69667efbafb15843d55acf4d"
+  },
+  "past_order_id": "ORD047",
+  "customer_id": "CUST011",
+  "address_id": "ADDR018",
+  "items": {
+    "others": [
+      {
+        "product_id": "PROD022",
+        "quantity": 3
+      },
+      {
+        "product_id": "PROD159",
+        "quantity": 3
+      },
+      {
+        "product_id": "PROD162",
+        "quantity": 1
+      },
+      {
+        "product_id": "PROD078",
+        "quantity": 1
+      }
+    ],
+    "fresh": [
+      {
+        "product_id": "PROD204",
+        "quantity": 2
+      }
+    ]
+  },
+  "total_price": 369.9,
+  "partner_id": "PAR004",
+  "date": {
+    "$date": "2025-12-29T00:47:49.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69667efbafb15843d55acf4e"
+  },
+  "past_order_id": "ORD048",
+  "customer_id": "CUST001",
+  "address_id": "ADDR002",
+  "items": {
+    "others": [
+      {
+        "product_id": "PROD113",
+        "quantity": 2
+      },
+      {
+        "product_id": "PROD107",
+        "quantity": 2
+      }
+    ],
+    "fresh": []
+  },
+  "total_price": 2399.96,
+  "partner_id": null,
+  "date": {
+    "$date": "2025-12-29T04:48:08.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69667efbafb15843d55acf4f"
+  },
+  "past_order_id": "ORD049",
+  "customer_id": "CUST011",
+  "address_id": "ADDR018",
+  "items": {
+    "others": [
+      {
+        "product_id": "PROD176",
+        "quantity": 2
+      },
+      {
+        "product_id": "PROD151",
+        "quantity": 2
+      },
+      {
+        "product_id": "PROD047",
+        "quantity": 2
+      }
+    ],
+    "fresh": []
+  },
+  "total_price": 439.94,
+  "partner_id": null,
+  "date": {
+    "$date": "2025-12-29T16:21:47.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69667efbafb15843d55acf50"
+  },
+  "past_order_id": "ORD050",
+  "customer_id": "CUST004",
+  "address_id": "ADDR007",
+  "items": {
+    "others": [
+      {
+        "product_id": "PROD091",
+        "quantity": 2
+      },
+      {
+        "product_id": "PROD090",
+        "quantity": 2
+      },
+      {
+        "product_id": "PROD199",
+        "quantity": 3
+      },
+      {
+        "product_id": "PROD167",
+        "quantity": 3
+      }
+    ],
+    "fresh": []
+  },
+  "total_price": 2391.5,
+  "partner_id": null,
+  "date": {
+    "$date": "2025-12-31T04:58:38.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69667efbafb15843d55acf51"
+  },
+  "past_order_id": "ORD051",
+  "customer_id": "CUST010",
+  "address_id": "ADDR016",
+  "items": {
+    "others": [
+      {
+        "product_id": "PROD023",
+        "quantity": 3
+      },
+      {
+        "product_id": "PROD052",
+        "quantity": 1
+      },
+      {
+        "product_id": "PROD031",
+        "quantity": 3
+      },
+      {
+        "product_id": "PROD133",
+        "quantity": 2
+      }
+    ],
+    "fresh": []
+  },
+  "total_price": 2061.41,
+  "partner_id": null,
+  "date": {
+    "$date": "2025-12-31T12:04:50.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69667efbafb15843d55acf52"
+  },
+  "past_order_id": "ORD052",
+  "customer_id": "CUST003",
+  "address_id": "ADDR005",
+  "items": {
+    "others": [
+      {
+        "product_id": "PROD109",
+        "quantity": 2
+      },
+      {
+        "product_id": "PROD171",
+        "quantity": 2
+      },
+      {
+        "product_id": "PROD066",
+        "quantity": 2
+      }
+    ],
+    "fresh": []
+  },
+  "total_price": 1486.94,
+  "partner_id": null,
+  "date": {
+    "$date": "2026-01-01T00:18:21.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69667efbafb15843d55acf53"
+  },
+  "past_order_id": "ORD053",
+  "customer_id": "CUST004",
+  "address_id": "ADDR007",
+  "items": {
+    "others": [
+      {
+        "product_id": "PROD087",
+        "quantity": 3
+      },
+      {
+        "product_id": "PROD043",
+        "quantity": 2
+      },
+      {
+        "product_id": "PROD152",
+        "quantity": 1
+      },
+      {
+        "product_id": "PROD101",
+        "quantity": 3
+      }
+    ],
+    "fresh": []
+  },
+  "total_price": 3092.81,
+  "partner_id": null,
+  "date": {
+    "$date": "2026-01-01T05:35:24.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69667efbafb15843d55acf54"
+  },
+  "past_order_id": "ORD054",
+  "customer_id": "CUST001",
+  "address_id": "ADDR002",
+  "items": {
+    "others": [
+      {
+        "product_id": "PROD107",
+        "quantity": 3
+      },
+      {
+        "product_id": "PROD157",
+        "quantity": 3
+      },
+      {
+        "product_id": "PROD008",
+        "quantity": 1
+      }
+    ],
+    "fresh": []
+  },
+  "total_price": 2532.93,
+  "partner_id": null,
+  "date": {
+    "$date": "2026-01-01T11:48:02.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69667efbafb15843d55acf55"
+  },
+  "past_order_id": "ORD055",
+  "customer_id": "CUST004",
+  "address_id": "ADDR007",
+  "items": {
+    "others": [
+      {
+        "product_id": "PROD006",
+        "quantity": 2
+      },
+      {
+        "product_id": "PROD069",
+        "quantity": 3
+      },
+      {
+        "product_id": "PROD128",
+        "quantity": 2
+      }
+    ],
+    "fresh": [
+      {
+        "product_id": "PROD216",
+        "quantity": 3
+      },
+      {
+        "product_id": "PROD213",
+        "quantity": 2
+      }
+    ]
+  },
+  "total_price": 3272.88,
+  "partner_id": "PAR002",
+  "date": {
+    "$date": "2026-01-01T17:18:40.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69667efbafb15843d55acf56"
+  },
+  "past_order_id": "ORD056",
+  "customer_id": "CUST009",
+  "address_id": "ADDR014",
+  "items": {
+    "others": [
+      {
+        "product_id": "PROD155",
+        "quantity": 2
+      },
+      {
+        "product_id": "PROD016",
+        "quantity": 1
+      },
+      {
+        "product_id": "PROD149",
+        "quantity": 1
+      },
+      {
+        "product_id": "PROD062",
+        "quantity": 3
+      }
+    ],
+    "fresh": []
+  },
+  "total_price": 646.43,
+  "partner_id": null,
+  "date": {
+    "$date": "2026-01-01T18:34:38.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69667efbafb15843d55acf57"
+  },
+  "past_order_id": "ORD057",
+  "customer_id": "CUST002",
+  "address_id": "ADDR003",
+  "items": {
+    "others": [
+      {
+        "product_id": "PROD103",
+        "quantity": 2
+      },
+      {
+        "product_id": "PROD098",
+        "quantity": 1
+      },
+      {
+        "product_id": "PROD161",
+        "quantity": 1
+      }
+    ],
+    "fresh": []
+  },
+  "total_price": 2462.46,
+  "partner_id": null,
+  "date": {
+    "$date": "2026-01-02T02:39:35.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69667efbafb15843d55acf58"
+  },
+  "past_order_id": "ORD058",
+  "customer_id": "CUST010",
+  "address_id": "ADDR016",
+  "items": {
+    "others": [
+      {
+        "product_id": "PROD049",
+        "quantity": 3
+      },
+      {
+        "product_id": "PROD184",
+        "quantity": 1
+      }
+    ],
+    "fresh": [
+      {
+        "product_id": "PROD218",
+        "quantity": 2
+      }
+    ]
+  },
+  "total_price": 181.94,
+  "partner_id": "PAR006",
+  "date": {
+    "$date": "2026-01-02T15:28:37.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69667efbafb15843d55acf59"
+  },
+  "past_order_id": "ORD059",
+  "customer_id": "CUST002",
+  "address_id": "ADDR003",
+  "items": {
+    "others": [
+      {
+        "product_id": "PROD056",
+        "quantity": 1
+      },
+      {
+        "product_id": "PROD117",
+        "quantity": 1
+      },
+      {
+        "product_id": "PROD105",
+        "quantity": 1
+      },
+      {
+        "product_id": "PROD147",
+        "quantity": 1
+      }
+    ],
+    "fresh": []
+  },
+  "total_price": 1961.96,
+  "partner_id": null,
+  "date": {
+    "$date": "2026-01-02T21:14:23.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69667efbafb15843d55acf5a"
+  },
+  "past_order_id": "ORD060",
+  "customer_id": "CUST010",
+  "address_id": "ADDR016",
+  "items": {
+    "others": [
+      {
+        "product_id": "PROD097",
+        "quantity": 3
+      },
+      {
+        "product_id": "PROD045",
+        "quantity": 2
+      },
+      {
+        "product_id": "PROD075",
+        "quantity": 1
+      },
+      {
+        "product_id": "PROD131",
+        "quantity": 3
+      }
+    ],
+    "fresh": []
+  },
+  "total_price": 2182.11,
+  "partner_id": null,
+  "date": {
+    "$date": "2026-01-03T09:35:17.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69667efbafb15843d55acf5b"
+  },
+  "past_order_id": "ORD061",
+  "customer_id": "CUST009",
+  "address_id": "ADDR014",
+  "items": {
+    "others": [
+      {
+        "product_id": "PROD172",
+        "quantity": 3
+      },
+      {
+        "product_id": "PROD089",
+        "quantity": 3
+      }
+    ],
+    "fresh": []
+  },
+  "total_price": 337.44,
+  "partner_id": null,
+  "date": {
+    "$date": "2026-01-03T14:36:05.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69667efbafb15843d55acf5c"
+  },
+  "past_order_id": "ORD062",
+  "customer_id": "CUST011",
+  "address_id": "ADDR018",
+  "items": {
+    "others": [
+      {
+        "product_id": "PROD009",
+        "quantity": 2
+      },
+      {
+        "product_id": "PROD141",
+        "quantity": 2
+      },
+      {
+        "product_id": "PROD047",
+        "quantity": 3
+      },
+      {
+        "product_id": "PROD182",
+        "quantity": 3
+      }
+    ],
+    "fresh": []
+  },
+  "total_price": 1309.9,
+  "partner_id": null,
+  "date": {
+    "$date": "2026-01-04T03:58:10.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69667efbafb15843d55acf5d"
+  },
+  "past_order_id": "ORD063",
+  "customer_id": "CUST007",
+  "address_id": "ADDR011",
+  "items": {
+    "others": [
+      {
+        "product_id": "PROD175",
+        "quantity": 3
+      },
+      {
+        "product_id": "PROD073",
+        "quantity": 2
+      },
+      {
+        "product_id": "PROD025",
+        "quantity": 1
+      }
+    ],
+    "fresh": []
+  },
+  "total_price": 305.94,
+  "partner_id": null,
+  "date": {
+    "$date": "2026-01-04T11:13:06.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69667efbafb15843d55acf5e"
+  },
+  "past_order_id": "ORD064",
+  "customer_id": "CUST007",
+  "address_id": "ADDR011",
+  "items": {
+    "others": [
+      {
+        "product_id": "PROD160",
+        "quantity": 2
+      },
+      {
+        "product_id": "PROD014",
+        "quantity": 1
+      }
+    ],
+    "fresh": []
+  },
+  "total_price": 437.97,
+  "partner_id": null,
+  "date": {
+    "$date": "2026-01-05T05:24:35.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69667efbafb15843d55acf5f"
+  },
+  "past_order_id": "ORD065",
+  "customer_id": "CUST010",
+  "address_id": "ADDR015",
+  "items": {
+    "others": [
+      {
+        "product_id": "PROD104",
+        "quantity": 2
+      },
+      {
+        "product_id": "PROD100",
+        "quantity": 2
+      },
+      {
+        "product_id": "PROD060",
+        "quantity": 2
+      }
+    ],
+    "fresh": []
+  },
+  "total_price": 1456.54,
+  "partner_id": null,
+  "date": {
+    "$date": "2026-01-05T14:16:34.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69667efbafb15843d55acf60"
+  },
+  "past_order_id": "ORD066",
+  "customer_id": "CUST006",
+  "address_id": "ADDR009",
+  "items": {
+    "others": [
+      {
+        "product_id": "PROD015",
+        "quantity": 1
+      },
+      {
+        "product_id": "PROD136",
+        "quantity": 3
+      },
+      {
+        "product_id": "PROD033",
+        "quantity": 1
+      }
+    ],
+    "fresh": []
+  },
+  "total_price": 3037.95,
+  "partner_id": null,
+  "date": {
+    "$date": "2026-01-06T12:38:05.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69667efbafb15843d55acf61"
+  },
+  "past_order_id": "ORD067",
+  "customer_id": "CUST010",
+  "address_id": "ADDR017",
+  "items": {
+    "others": [
+      {
+        "product_id": "PROD138",
+        "quantity": 3
+      },
+      {
+        "product_id": "PROD147",
+        "quantity": 1
+      },
+      {
+        "product_id": "PROD154",
+        "quantity": 2
+      }
+    ],
+    "fresh": []
+  },
+  "total_price": 2049.94,
+  "partner_id": null,
+  "date": {
+    "$date": "2026-01-08T00:49:35.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69667efbafb15843d55acf62"
+  },
+  "past_order_id": "ORD068",
+  "customer_id": "CUST003",
+  "address_id": "ADDR005",
+  "items": {
+    "others": [
+      {
+        "product_id": "PROD126",
+        "quantity": 2
+      },
+      {
+        "product_id": "PROD198",
+        "quantity": 1
+      },
+      {
+        "product_id": "PROD148",
+        "quantity": 3
+      },
+      {
+        "product_id": "PROD167",
+        "quantity": 3
+      }
+    ],
+    "fresh": []
+  },
+  "total_price": 6289.91,
+  "partner_id": null,
+  "date": {
+    "$date": "2026-01-08T03:21:55.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69667efbafb15843d55acf63"
+  },
+  "past_order_id": "ORD069",
+  "customer_id": "CUST003",
+  "address_id": "ADDR005",
+  "items": {
+    "others": [
+      {
+        "product_id": "PROD129",
+        "quantity": 2
+      },
+      {
+        "product_id": "PROD091",
+        "quantity": 2
+      }
+    ],
+    "fresh": []
+  },
+  "total_price": 2023.56,
+  "partner_id": null,
+  "date": {
+    "$date": "2026-01-09T00:19:57.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69667efbafb15843d55acf64"
+  },
+  "past_order_id": "ORD070",
+  "customer_id": "CUST002",
+  "address_id": "ADDR004",
+  "items": {
+    "others": [
+      {
+        "product_id": "PROD141",
+        "quantity": 3
+      },
+      {
+        "product_id": "PROD107",
+        "quantity": 2
+      },
+      {
+        "product_id": "PROD094",
+        "quantity": 1
+      }
+    ],
+    "fresh": []
+  },
+  "total_price": 2502.24,
+  "partner_id": null,
+  "date": {
+    "$date": "2026-01-09T05:58:43.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69667efbafb15843d55acf65"
+  },
+  "past_order_id": "ORD071",
+  "customer_id": "CUST002",
+  "address_id": "ADDR003",
+  "items": {
+    "others": [
+      {
+        "product_id": "PROD191",
+        "quantity": 1
+      },
+      {
+        "product_id": "PROD172",
+        "quantity": 2
+      },
+      {
+        "product_id": "PROD144",
+        "quantity": 3
+      }
+    ],
+    "fresh": []
+  },
+  "total_price": 1219.94,
+  "partner_id": null,
+  "date": {
+    "$date": "2026-01-09T06:11:31.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69667efbafb15843d55acf66"
+  },
+  "past_order_id": "ORD072",
+  "customer_id": "CUST003",
+  "address_id": "ADDR005",
+  "items": {
+    "others": [
+      {
+        "product_id": "PROD137",
+        "quantity": 1
+      },
+      {
+        "product_id": "PROD131",
+        "quantity": 3
+      },
+      {
+        "product_id": "PROD092",
+        "quantity": 1
+      },
+      {
+        "product_id": "PROD098",
+        "quantity": 1
+      }
+    ],
+    "fresh": []
+  },
+  "total_price": 3225.44,
+  "partner_id": null,
+  "date": {
+    "$date": "2026-01-12T05:34:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69667efbafb15843d55acf67"
+  },
+  "past_order_id": "ORD073",
+  "customer_id": "CUST007",
+  "address_id": "ADDR011",
+  "items": {
+    "others": [
+      {
+        "product_id": "PROD067",
+        "quantity": 2
+      },
+      {
+        "product_id": "PROD153",
+        "quantity": 2
+      }
+    ],
+    "fresh": []
+  },
+  "total_price": 285.96,
+  "partner_id": null,
+  "date": {
+    "$date": "2026-01-12T10:32:22.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69667efbafb15843d55acf68"
+  },
+  "past_order_id": "ORD074",
+  "customer_id": "CUST001",
+  "address_id": "ADDR001",
+  "items": {
+    "others": [
+      {
+        "product_id": "PROD123",
+        "quantity": 1
+      },
+      {
+        "product_id": "PROD032",
+        "quantity": 3
+      },
+      {
+        "product_id": "PROD130",
+        "quantity": 3
+      },
+      {
+        "product_id": "PROD033",
+        "quantity": 2
+      }
+    ],
+    "fresh": []
+  },
+  "total_price": 3475.91,
+  "partner_id": null,
+  "date": {
+    "$date": "2026-01-12T23:33:49.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69667efbafb15843d55acf69"
+  },
+  "past_order_id": "ORD075",
+  "customer_id": "CUST003",
+  "address_id": "ADDR005",
+  "items": {
+    "others": [
+      {
+        "product_id": "PROD103",
+        "quantity": 3
+      },
+      {
+        "product_id": "PROD143",
+        "quantity": 1
+      }
+    ],
+    "fresh": []
+  },
+  "total_price": 4299.96,
+  "partner_id": null,
+  "date": {
+    "$date": "2026-01-13T00:30:33.000Z"
+  }
+}]

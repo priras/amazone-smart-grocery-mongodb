@@ -1,0 +1,270 @@
+[{
+  "_id": {
+    "$oid": "695530081aaec7e72f213e41"
+  },
+  "address_id": "ADDR001",
+  "customer_id": "CUST001",
+  "type": "Shipping",
+  "house_no": "45",
+  "street": "Oxford Road",
+  "city": "Manchester",
+  "county": "Greater Manchester",
+  "country": "UK",
+  "postcode": "M01 7ED",
+  "is_primary": true
+},
+{
+  "_id": {
+    "$oid": "695530081aaec7e72f213e42"
+  },
+  "address_id": "ADDR002",
+  "customer_id": "CUST001",
+  "type": "Billing",
+  "house_no": "3",
+  "street": "Deansgate",
+  "city": "Manchester",
+  "county": "Greater Manchester",
+  "country": "UK",
+  "postcode": "M03 1AZ",
+  "is_primary": false
+},
+{
+  "_id": {
+    "$oid": "6956ee493464319b27c4aaeb"
+  },
+  "address_id": "ADDR006",
+  "customer_id": "CUST004",
+  "type": "Shipping",
+  "house_no": "7",
+  "street": "Princess Street",
+  "city": "Manchester",
+  "county": "Greater Manchester",
+  "country": "UK",
+  "postcode": "M01 6DD",
+  "is_primary": true
+},
+{
+  "_id": {
+    "$oid": "6956ee493464319b27c4aaef"
+  },
+  "address_id": "ADDR010",
+  "customer_id": "CUST006",
+  "type": "Billing",
+  "house_no": "11",
+  "street": "Peter Street",
+  "city": "Manchester",
+  "county": "Greater Manchester",
+  "country": "UK",
+  "postcode": "M02 3HH",
+  "is_primary": false
+},
+{
+  "_id": {
+    "$oid": "6956ee493464319b27c4aaea"
+  },
+  "address_id": "ADDR005",
+  "customer_id": "CUST003",
+  "type": "Shipping",
+  "house_no": "22",
+  "street": "Oxford Road",
+  "city": "Manchester",
+  "county": "Greater Manchester",
+  "country": "UK",
+  "postcode": "M15 6BH",
+  "is_primary": true
+},
+{
+  "_id": {
+    "$oid": "6956ee493464319b27c4aaf2"
+  },
+  "address_id": "ADDR013",
+  "customer_id": "CUST008",
+  "type": "Billing",
+  "house_no": "30",
+  "street": "Deansgate",
+  "city": "Manchester",
+  "county": "Greater Manchester",
+  "country": "UK",
+  "postcode": "M03 1AZ",
+  "is_primary": false
+},
+{
+  "_id": {
+    "$oid": "6956ee493464319b27c4aaed"
+  },
+  "address_id": "ADDR008",
+  "customer_id": "CUST005",
+  "type": "Shipping",
+  "house_no": "9",
+  "street": "Chapel Street",
+  "city": "Manchester",
+  "county": "Greater Manchester",
+  "country": "UK",
+  "postcode": "M02 2FF",
+  "is_primary": true
+},
+{
+  "_id": {
+    "$oid": "6956ee493464319b27c4aaf5"
+  },
+  "address_id": "ADDR016",
+  "customer_id": "CUST010",
+  "type": "Billing",
+  "house_no": "9",
+  "street": "Portland Street",
+  "city": "Manchester",
+  "county": "Greater Manchester",
+  "country": "UK",
+  "postcode": "M01 6NN",
+  "is_primary": false
+},
+{
+  "_id": {
+    "$oid": "6956ee493464319b27c4aaf0"
+  },
+  "address_id": "ADDR011",
+  "customer_id": "CUST007",
+  "type": "Shipping",
+  "house_no": "18",
+  "street": "Bridge Street",
+  "city": "Manchester",
+  "county": "Greater Manchester",
+  "country": "UK",
+  "postcode": "M03 5II",
+  "is_primary": true
+},
+{
+  "_id": {
+    "$oid": "6956ee493464319b27c4aaf6"
+  },
+  "address_id": "ADDR017",
+  "customer_id": "CUST010",
+  "type": "Shipping",
+  "house_no": "35",
+  "street": "Chapel Street",
+  "city": "Manchester",
+  "county": "Greater Manchester",
+  "country": "UK",
+  "postcode": "M02 5OO",
+  "is_primary": false
+},
+{
+  "_id": {
+    "$oid": "6956ee493464319b27c4aaf7"
+  },
+  "address_id": "ADDR018",
+  "customer_id": "CUST011",
+  "type": "Shipping",
+  "house_no": "2",
+  "street": "Chapel Street",
+  "city": "Manchester",
+  "county": "Greater Manchester",
+  "country": "UK",
+  "postcode": "M02 5OO",
+  "is_primary": true
+},
+{
+  "_id": {
+    "$oid": "6956ee493464319b27c4aaec"
+  },
+  "address_id": "ADDR007",
+  "customer_id": "CUST004",
+  "type": "Billing",
+  "house_no": "14",
+  "street": "Portland Street",
+  "city": "Manchester",
+  "county": "Greater Manchester",
+  "country": "UK",
+  "postcode": "M01 7EE",
+  "is_primary": false
+},
+{
+  "_id": {
+    "$oid": "6956ee493464319b27c4aaf1"
+  },
+  "address_id": "ADDR012",
+  "customer_id": "CUST008",
+  "type": "Shipping",
+  "house_no": "25",
+  "street": "Oxford Road",
+  "city": "Manchester",
+  "county": "Greater Manchester",
+  "country": "UK",
+  "postcode": "M15 6BH",
+  "is_primary": true
+},
+{
+  "_id": {
+    "$oid": "6956ee493464319b27c4aae8"
+  },
+  "address_id": "ADDR003",
+  "customer_id": "CUST002",
+  "type": "Shipping",
+  "house_no": "12",
+  "street": "Deansgate",
+  "city": "Manchester",
+  "county": "Greater Manchester",
+  "country": "UK",
+  "postcode": "M03 4AA",
+  "is_primary": true
+},
+{
+  "_id": {
+    "$oid": "6956ee493464319b27c4aae9"
+  },
+  "address_id": "ADDR004",
+  "customer_id": "CUST002",
+  "type": "Billing",
+  "house_no": "5",
+  "street": "King Street",
+  "city": "Manchester",
+  "county": "Greater Manchester",
+  "country": "UK",
+  "postcode": "M02 1BB",
+  "is_primary": false
+},
+{
+  "_id": {
+    "$oid": "6956ee493464319b27c4aaee"
+  },
+  "address_id": "ADDR009",
+  "customer_id": "CUST006",
+  "type": "Shipping",
+  "house_no": "33",
+  "street": "Market Street",
+  "city": "Manchester",
+  "county": "Greater Manchester",
+  "country": "UK",
+  "postcode": "M01 8GG",
+  "is_primary": true
+},
+{
+  "_id": {
+    "$oid": "6956ee493464319b27c4aaf4"
+  },
+  "address_id": "ADDR015",
+  "customer_id": "CUST010",
+  "type": "Shipping",
+  "house_no": "17",
+  "street": "Princess Street",
+  "city": "Manchester",
+  "county": "Greater Manchester",
+  "country": "UK",
+  "postcode": "M01 5MM",
+  "is_primary": true
+},
+{
+  "_id": {
+    "$oid": "6956ee493464319b27c4aaf3"
+  },
+  "address_id": "ADDR014",
+  "customer_id": "CUST009",
+  "type": "Shipping",
+  "house_no": "4",
+  "street": "King Street",
+  "city": "Manchester",
+  "county": "Greater Manchester",
+  "country": "UK",
+  "postcode": "M02 4LL",
+  "is_primary": true
+}]

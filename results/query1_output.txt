@@ -1,0 +1,36 @@
+{
+  product_ordered: {
+    product_id: 'PROD204',
+    product_name: 'Brown Bread Loaf',
+    product_type: 'bakery',
+    quantity: 1,
+    price: 2.49
+  },
+  pickup_store: {
+    store_id: 'S002',
+    store_name: 'Morrizon',
+    address: 'Oxford Road, Manchester, UK',
+    postcode: 'M15 6BH',
+    location: {
+      latitude: 53.4668,
+      longitude: -2.2339
+    }
+  },
+  assigned_delivery_partner: {
+    partner_id: 'PAR005',
+    partner_name: 'Isabella Green',
+    partner_location: 'Oxford Road, Manchester, UK',
+    district: 'M15',
+    status: 'idle',
+    on_delivery_errand: false,
+    average_rating: 4.5,
+    total_completed_deliveries: 6,
+    reliability: 'New'
+  },
+  delivery_schedule: {
+    order_assigned_at: 2026-01-15T22:26:22.616Z,
+    estimated_pickup_time: 2026-01-15T22:31:22.616Z,
+    estimated_delivery_time: 2026-01-15T22:56:22.616Z,
+    eta_minutes: 30
+  }
+}

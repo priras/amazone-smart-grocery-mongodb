@@ -1,0 +1,67 @@
+Sales Output:-
+{
+  units_sold: 115,
+  product_type: 'mobile_phone',
+  total_revenue: 86232.85,
+  total_profit: 25812.85
+}
+{
+  units_sold: 94,
+  product_type: 'home appliance',
+  total_revenue: 16839.06,
+  total_profit: 5434.26
+}
+{
+  units_sold: 129,
+  product_type: 'book',
+  total_revenue: 2655.75,
+  total_profit: 1553.75
+}
+{
+  units_sold: 133,
+  product_type: 'cd',
+  total_revenue: 1714.57,
+  total_profit: 874.27
+}
+{
+  units_sold: 18,
+  product_type: 'bakery',
+  total_revenue: 42.22,
+  total_profit: 21.97
+}
+{
+  units_sold: 11,
+  product_type: 'fruits',
+  total_revenue: 33.09,
+  total_profit: 15.99
+}
+{
+  units_sold: 11,
+  product_type: 'drinks',
+  total_revenue: 31.89,
+  total_profit: 15.69
+}
+{
+  units_sold: 7,
+  product_type: 'vegetables',
+  total_revenue: 14.43,
+  total_profit: 7.53
+}
+
+Inventory Output:-
+{
+  product_type: 'cd',
+  avg_inventory: 119.97
+}
+{
+  product_type: 'mobile_phone',
+  avg_inventory: 120.13
+}
+{
+  product_type: 'book',
+  avg_inventory: 119.47
+}
+{
+  product_type: 'home appliance',
+  avg_inventory: 119.96
+}

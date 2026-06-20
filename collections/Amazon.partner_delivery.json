@@ -1,0 +1,630 @@
+[{
+  "_id": {
+    "$oid": "69552e7f67672e42f94ea28b"
+  },
+  "partner_id": "PAR001",
+  "current_order_id": "ORD088",
+  "store_id": "S001",
+  "date": {
+    "$date": "2026-01-14T11:15:00.000Z"
+  },
+  "rating": 4,
+  "current_location": {
+    "area_name": "Grafton Street, Manchester, UK",
+    "updated_at": {
+      "$date": "2026-01-14T11:30:00.000Z"
+    },
+    "postcode": "M01 7ED"
+  },
+  "status": "active",
+  "on_delivery_errand": true
+},
+{
+  "_id": {
+    "$oid": "6956ae5f20e7d6c0c7a66e7a"
+  },
+  "partner_id": "PAR002",
+  "current_order_id": "ORD003",
+  "store_id": "S002",
+  "date": {
+    "$date": "2025-12-03T02:30:00.000Z"
+  },
+  "rating": 5,
+  "current_location": {
+    "area_name": "Princess Street, Manchester, UK",
+    "updated_at": {
+      "$date": "2025-12-03T03:30:00.000Z"
+    },
+    "postcode": "M10 6DD"
+  },
+  "status": "active",
+  "on_delivery_errand": true
+},
+{
+  "_id": {
+    "$oid": "6956bc5820e7d6c0c7a66e82"
+  },
+  "partner_id": "PAR006",
+  "current_order_id": "ORD041",
+  "store_id": "S002",
+  "date": {
+    "$date": "2025-12-25T08:50:00.000Z"
+  },
+  "rating": null,
+  "current_location": {
+    "area_name": "Whitworth Park, Manchester, UK",
+    "updated_at": {
+      "$date": "2025-12-25T09:15:00.000Z"
+    },
+    "postcode": "M14 5LG"
+  },
+  "status": "active",
+  "on_delivery_errand": true
+},
+{
+  "_id": {
+    "$oid": "6956bc5820e7d6c0c7a66e7f"
+  },
+  "partner_id": "PAR006",
+  "current_order_id": "ORD058",
+  "store_id": "S003",
+  "date": {
+    "$date": "2026-01-02T16:05:00.000Z"
+  },
+  "rating": 4,
+  "current_location": {
+    "area_name": "Piccadilly Gardens, Manchester, UK",
+    "updated_at": {
+      "$date": "2026-01-02T17:00:00.000Z"
+    },
+    "postcode": "M10 1RN"
+  },
+  "status": "active",
+  "on_delivery_errand": true
+},
+{
+  "_id": {
+    "$oid": "6956bc5820e7d6c0c7a66e8a"
+  },
+  "partner_id": "PAR003",
+  "current_order_id": "ORD002",
+  "store_id": "S004",
+  "date": {
+    "$date": "2025-12-01T06:00:00.000Z"
+  },
+  "rating": 4.5,
+  "current_location": {
+    "area_name": "Fallowfield, Manchester, UK",
+    "updated_at": {
+      "$date": "2025-12-01T07:00:00.000Z"
+    },
+    "postcode": "M14 6LT"
+  },
+  "status": "active",
+  "on_delivery_errand": true
+},
+{
+  "_id": {
+    "$oid": "6956bc5820e7d6c0c7a66e84"
+  },
+  "partner_id": "PAR004",
+  "current_order_id": "ORD007",
+  "store_id": "S003",
+  "date": {
+    "$date": "2025-12-05T04:05:00.000Z"
+  },
+  "rating": 4,
+  "current_location": {
+    "area_name": "Ancoats Marina, Manchester, UK",
+    "updated_at": {
+      "$date": "2025-12-05T05:00:00.000Z"
+    },
+    "postcode": "M40 6DW"
+  },
+  "status": "idle",
+  "on_delivery_errand": false
+},
+{
+  "_id": {
+    "$oid": "6956bc5820e7d6c0c7a66e80"
+  },
+  "partner_id": "PAR003",
+  "current_order_id": "ORD031",
+  "store_id": "S004",
+  "date": {
+    "$date": "2025-12-20T20:10:00.000Z"
+  },
+  "rating": null,
+  "current_location": {
+    "area_name": "Spinningfields, Manchester, UK",
+    "updated_at": {
+      "$date": "2025-12-20T20:40:00.000Z"
+    },
+    "postcode": "M30 3EB"
+  },
+  "status": "active",
+  "on_delivery_errand": true
+},
+{
+  "_id": {
+    "$oid": "6956bc5820e7d6c0c7a66e81"
+  },
+  "partner_id": "PAR003",
+  "current_order_id": "ORD039",
+  "store_id": "S005",
+  "date": {
+    "$date": "2025-12-24T06:15:00.000Z"
+  },
+  "rating": 3,
+  "current_location": {
+    "area_name": "MediaCityUK, Salford, UK",
+    "updated_at": {
+      "$date": "2025-12-24T06:45:00.000Z"
+    },
+    "postcode": "M50 2NT"
+  },
+  "status": "active",
+  "on_delivery_errand": true
+},
+{
+  "_id": {
+    "$oid": "6956bc5820e7d6c0c7a66e85"
+  },
+  "partner_id": "PAR005",
+  "current_order_id": "ORD005",
+  "store_id": "S005",
+  "date": {
+    "$date": "2025-12-03T17:10:00.000Z"
+  },
+  "rating": 3,
+  "current_location": {
+    "area_name": "Heaton Park, Manchester, UK",
+    "updated_at": {
+      "$date": "2025-12-03T17:40:00.000Z"
+    },
+    "postcode": "M25 2SW"
+  },
+  "status": "active",
+  "on_delivery_errand": true
+},
+{
+  "_id": {
+    "$oid": "6956bc5820e7d6c0c7a66e88"
+  },
+  "partner_id": "PAR004",
+  "current_order_id": "ORD122",
+  "store_id": "S005",
+  "date": {
+    "$date": "2026-01-14T11:28:40.000Z"
+  },
+  "rating": 3.5,
+  "current_location": {
+    "area_name": "Grafton Street, Manchester, UK",
+    "updated_at": {
+      "$date": "2026-01-14T11:40:00.000Z"
+    },
+    "postcode": "M01 7ED"
+  },
+  "status": "idle",
+  "on_delivery_errand": false
+},
+{
+  "_id": {
+    "$oid": "6956bc5820e7d6c0c7a66e89"
+  },
+  "partner_id": "PAR005",
+  "current_order_id": "ORD009",
+  "store_id": "S002",
+  "date": {
+    "$date": "2025-12-05T09:00:00.000Z"
+  },
+  "rating": 5,
+  "current_location": {
+    "area_name": "Oxford Road, Manchester, UK",
+    "updated_at": {
+      "$date": "2025-12-05T09:25:00.000Z"
+    },
+    "postcode": "M13 9PR"
+  },
+  "status": "active",
+  "on_delivery_errand": true
+},
+{
+  "_id": {
+    "$oid": "6956bc5820e7d6c0c7a66e83"
+  },
+  "partner_id": "PAR004",
+  "current_order_id": "ORD033",
+  "store_id": "S001",
+  "date": {
+    "$date": "2025-12-21T09:30:00.000Z"
+  },
+  "rating": 5,
+  "current_location": {
+    "area_name": "Northern Quarter, Manchester, UK",
+    "updated_at": {
+      "$date": "2025-12-21T09:55:00.000Z"
+    },
+    "postcode": "M40 1HN"
+  },
+  "status": "active",
+  "on_delivery_errand": true
+},
+{
+  "_id": {
+    "$oid": "6956bc5820e7d6c0c7a66e86"
+  },
+  "partner_id": "PAR001",
+  "current_order_id": "ORD111",
+  "store_id": "S004",
+  "date": {
+    "$date": "2026-01-14T21:00:00.000Z"
+  },
+  "rating": 5,
+  "current_location": {
+    "area_name": "St Peter’s Square, Manchester, UK",
+    "updated_at": {
+      "$date": "2026-01-14T21:40:00.000Z"
+    },
+    "postcode": "M20 5DB"
+  },
+  "status": "idle",
+  "on_delivery_errand": false
+},
+{
+  "_id": {
+    "$oid": "6956bff820e7d6c0c7a66e92"
+  },
+  "partner_id": "PAR004",
+  "current_order_id": "ORD109",
+  "store_id": "S006",
+  "date": {
+    "$date": "2026-01-14T21:00:00.000Z"
+  },
+  "rating": 4,
+  "current_location": {
+    "area_name": "Northern Quarter, Manchester, UK",
+    "updated_at": {
+      "$date": "2026-01-14T21:30:00.000Z"
+    },
+    "postcode": "M40 1HN"
+  },
+  "status": "active",
+  "on_delivery_errand": true
+},
+{
+  "_id": {
+    "$oid": "6956bff820e7d6c0c7a66e95"
+  },
+  "partner_id": "PAR004",
+  "current_order_id": "ORD042",
+  "store_id": "S003",
+  "date": {
+    "$date": "2025-12-25T15:30:00.000Z"
+  },
+  "rating": 4,
+  "current_location": {
+    "area_name": "Whalley Range, Manchester, UK",
+    "updated_at": {
+      "$date": "2025-12-25T15:55:00.000Z"
+    },
+    "postcode": "M16 8AJ"
+  },
+  "status": "active",
+  "on_delivery_errand": true
+},
+{
+  "_id": {
+    "$oid": "6956bff820e7d6c0c7a66e9b"
+  },
+  "partner_id": "PAR005",
+  "current_order_id": "ORD017",
+  "store_id": "S003",
+  "date": {
+    "$date": "2025-12-08T23:25:00.000Z"
+  },
+  "rating": 5,
+  "current_location": {
+    "area_name": "Chinatown, Manchester, UK",
+    "updated_at": {
+      "$date": "2025-12-08T23:55:00.000Z"
+    },
+    "postcode": "M10 4AH"
+  },
+  "status": "active",
+  "on_delivery_errand": true
+},
+{
+  "_id": {
+    "$oid": "6956bff820e7d6c0c7a66e96"
+  },
+  "partner_id": "PAR005",
+  "current_order_id": "ORD045",
+  "store_id": "S004",
+  "date": {
+    "$date": "2025-12-28T16:10:00.000Z"
+  },
+  "rating": 5,
+  "current_location": {
+    "area_name": "St Peter’s Square, Manchester, UK",
+    "updated_at": {
+      "$date": "2025-12-28T16:30:00.000Z"
+    },
+    "postcode": "M20 5DB"
+  },
+  "status": "active",
+  "on_delivery_errand": true
+},
+{
+  "_id": {
+    "$oid": "6956bff820e7d6c0c7a66e99"
+  },
+  "partner_id": "PAR004",
+  "current_order_id": "ORD047",
+  "store_id": "S001",
+  "date": {
+    "$date": "2025-12-29T01:10:00.000Z"
+  },
+  "rating": 5,
+  "current_location": {
+    "area_name": "Piccadilly Gardens, Manchester, UK",
+    "updated_at": {
+      "$date": "2025-12-29T01:30:00.000Z"
+    },
+    "postcode": "M10 1RN"
+  },
+  "status": "active",
+  "on_delivery_errand": true
+},
+{
+  "_id": {
+    "$oid": "6956bff820e7d6c0c7a66e9c"
+  },
+  "partner_id": "PAR003",
+  "current_order_id": "ORD117",
+  "store_id": "S004",
+  "date": {
+    "$date": "2026-01-14T17:28:40.000Z"
+  },
+  "rating": 4,
+  "current_location": {
+    "area_name": "Spinningfields, Manchester, UK",
+    "updated_at": {
+      "$date": "2026-01-14T17:40:00.000Z"
+    },
+    "postcode": "M30 3EB"
+  },
+  "status": "idle",
+  "on_delivery_errand": false
+},
+{
+  "_id": {
+    "$oid": "6956bff820e7d6c0c7a66e8e"
+  },
+  "partner_id": "PAR002",
+  "current_order_id": "ORD022",
+  "store_id": "S002",
+  "date": {
+    "$date": "2025-12-15T20:15:00.000Z"
+  },
+  "rating": 5,
+  "current_location": {
+    "area_name": "Ancoats, Manchester, UK",
+    "updated_at": {
+      "$date": "2025-12-15T21:00:00.000Z"
+    },
+    "postcode": "M40 6DW"
+  },
+  "status": "active",
+  "on_delivery_errand": true
+},
+{
+  "_id": {
+    "$oid": "6956bff820e7d6c0c7a66e98"
+  },
+  "partner_id": "PAR002",
+  "current_order_id": "ORD030",
+  "store_id": "S006",
+  "date": {
+    "$date": "2025-12-20T07:45:00.000Z"
+  },
+  "rating": 4,
+  "current_location": {
+    "area_name": "Ancoats Marina, Manchester, UK",
+    "updated_at": {
+      "$date": "2025-12-20T07:55:00.000Z"
+    },
+    "postcode": "M40 6DW"
+  },
+  "status": "active",
+  "on_delivery_errand": true
+},
+{
+  "_id": {
+    "$oid": "6956bff820e7d6c0c7a66e8d"
+  },
+  "partner_id": "PAR002",
+  "current_order_id": "ORD115",
+  "store_id": "S001",
+  "date": {
+    "$date": "2026-01-14T13:28:40.000Z"
+  },
+  "rating": 4,
+  "current_location": {
+    "area_name": "Fallowfield, Manchester, UK",
+    "updated_at": {
+      "$date": "2026-01-14T13:40:00.000Z"
+    },
+    "postcode": "M14 6LT"
+  },
+  "status": "idle",
+  "on_delivery_errand": false
+},
+{
+  "_id": {
+    "$oid": "6956bff820e7d6c0c7a66e8f"
+  },
+  "partner_id": "PAR003",
+  "current_order_id": "ORD0118",
+  "store_id": "S003",
+  "date": {
+    "$date": "2026-01-14T18:28:40.000Z"
+  },
+  "rating": 4,
+  "current_location": {
+    "area_name": "Didsbury, Manchester, UK",
+    "updated_at": {
+      "$date": "2026-01-14T18:50:00.000Z"
+    },
+    "postcode": "M20 6GX"
+  },
+  "status": "active",
+  "on_delivery_errand": true
+},
+{
+  "_id": {
+    "$oid": "6956bff820e7d6c0c7a66e9a"
+  },
+  "partner_id": "PAR005",
+  "current_order_id": "ORD120",
+  "store_id": "S002",
+  "date": {
+    "$date": "2026-01-14T14:28:40.000Z"
+  },
+  "rating": 4,
+  "current_location": {
+    "area_name": "Old Trafford, Manchester, UK",
+    "updated_at": {
+      "$date": "2026-01-14T14:55:00.000Z"
+    },
+    "postcode": "M16 0PX"
+  },
+  "status": "active",
+  "on_delivery_errand": true
+},
+{
+  "_id": {
+    "$oid": "6956bff820e7d6c0c7a66e90"
+  },
+  "partner_id": "PAR004",
+  "current_order_id": "ORD119",
+  "store_id": "S004",
+  "date": {
+    "$date": "2026-01-14T13:28:40.000Z"
+  },
+  "rating": 4.5,
+  "current_location": {
+    "area_name": "Chorlton, Manchester, UK",
+    "updated_at": {
+      "$date": "2026-01-14T13:55:00.000Z"
+    },
+    "postcode": "M21 0SD"
+  },
+  "status": "active",
+  "on_delivery_errand": true
+},
+{
+  "_id": {
+    "$oid": "6956bff820e7d6c0c7a66e93"
+  },
+  "partner_id": "PAR002",
+  "current_order_id": "ORD055",
+  "store_id": "S001",
+  "date": {
+    "$date": "2026-01-01T17:20:00.000Z"
+  },
+  "rating": 4,
+  "current_location": {
+    "area_name": "Withington, Manchester, UK",
+    "updated_at": {
+      "$date": "2026-01-01T17:50:00.000Z"
+    },
+    "postcode": "M20 3BN"
+  },
+  "status": "active",
+  "on_delivery_errand": true
+},
+{
+  "_id": {
+    "$oid": "6956bff820e7d6c0c7a66e94"
+  },
+  "partner_id": "PAR005",
+  "current_order_id": "ORD121",
+  "store_id": "S002",
+  "date": {
+    "$date": "2026-01-14T14:28:40.000Z"
+  },
+  "rating": 5,
+  "current_location": {
+    "area_name": "Oxford Road, Manchester, UK",
+    "updated_at": {
+      "$date": "2026-01-14T14:45:00.000Z"
+    },
+    "postcode": "M15 6BH"
+  },
+  "status": "idle",
+  "on_delivery_errand": false
+},
+{
+  "_id": {
+    "$oid": "6956bff820e7d6c0c7a66e97"
+  },
+  "partner_id": "PAR003",
+  "current_order_id": "ORD116",
+  "store_id": "S005",
+  "date": {
+    "$date": "2026-01-14T17:28:40.000Z"
+  },
+  "rating": 3,
+  "current_location": {
+    "area_name": "Moss Side, Manchester, UK",
+    "updated_at": {
+      "$date": "2026-01-14T18:00:00.000Z"
+    },
+    "postcode": "M14 4HF"
+  },
+  "status": "active",
+  "on_delivery_errand": true
+},
+{
+  "_id": {
+    "$oid": "696696ce1bf1c8b05cec383c"
+  },
+  "partner_id": "PAR004",
+  "current_order_id": "ORD123",
+  "store_id": "S005",
+  "date": {
+    "$date": "2026-01-14T15:28:40.000Z"
+  },
+  "rating": 3,
+  "current_location": {
+    "area_name": "Moss Side, Manchester, UK",
+    "updated_at": {
+      "$date": "2026-01-14T16:00:00.000Z"
+    },
+    "postcode": "M14 4HF"
+  },
+  "status": "active",
+  "on_delivery_errand": true
+},
+{
+  "_id": {
+    "$oid": "696696ce1bf1c8b05cec383d"
+  },
+  "partner_id": "PAR004",
+  "current_order_id": "ORD015",
+  "store_id": "S005",
+  "date": {
+    "$date": "2025-12-08T09:42:13.000Z"
+  },
+  "rating": 5,
+  "current_location": {
+    "area_name": "Moss Side, Manchester, UK",
+    "updated_at": {
+      "$date": "2025-12-08T10:30:00.000Z"
+    },
+    "postcode": "M14 4HF"
+  },
+  "status": "active",
+  "on_delivery_errand": true
+}]

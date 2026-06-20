@@ -1,0 +1,354 @@
+[{
+  "_id": {
+    "$oid": "6959a14c74f20ff392701069"
+  },
+  "store_id": "S001",
+  "name": "Morrizon",
+  "address": "Piccadilly Gardens, Manchester, UK",
+  "location": {
+    "latitude": 53.4808,
+    "longitude": -2.2426
+  },
+  "items_available": [
+    {
+      "product_id": "PROD201",
+      "quantity": 22
+    },
+    {
+      "product_id": "PROD202",
+      "quantity": 18
+    },
+    {
+      "product_id": "PROD203",
+      "quantity": 30
+    },
+    {
+      "product_id": "PROD205",
+      "quantity": 20
+    },
+    {
+      "product_id": "PROD206",
+      "quantity": 25
+    },
+    {
+      "product_id": "PROD208",
+      "quantity": 16
+    },
+    {
+      "product_id": "PROD211",
+      "quantity": 28
+    },
+    {
+      "product_id": "PROD213",
+      "quantity": 20
+    },
+    {
+      "product_id": "PROD216",
+      "quantity": 30
+    },
+    {
+      "product_id": "PROD218",
+      "quantity": 24
+    },
+    {
+      "product_id": "PROD220",
+      "quantity": 14
+    }
+  ],
+  "postcode": "M10 1RN"
+},
+{
+  "_id": {
+    "$oid": "6959a14c74f20ff39270106a"
+  },
+  "store_id": "S002",
+  "name": "Morrizon",
+  "address": "Oxford Road, Manchester, UK",
+  "location": {
+    "latitude": 53.4668,
+    "longitude": -2.2339
+  },
+  "items_available": [
+    {
+      "product_id": "PROD202",
+      "quantity": 4
+    },
+    {
+      "product_id": "PROD204",
+      "quantity": 20
+    },
+    {
+      "product_id": "PROD205",
+      "quantity": 7
+    },
+    {
+      "product_id": "PROD207",
+      "quantity": 22
+    },
+    {
+      "product_id": "PROD209",
+      "quantity": 18
+    },
+    {
+      "product_id": "PROD212",
+      "quantity": 26
+    },
+    {
+      "product_id": "PROD214",
+      "quantity": 19
+    },
+    {
+      "product_id": "PROD215",
+      "quantity": 17
+    },
+    {
+      "product_id": "PROD217",
+      "quantity": 21
+    },
+    {
+      "product_id": "PROD219",
+      "quantity": 25
+    }
+  ],
+  "postcode": "M15 6BH"
+},
+{
+  "_id": {
+    "$oid": "6959a14c74f20ff39270106c"
+  },
+  "store_id": "S004",
+  "name": "Morrizon",
+  "address": "Northern Quarter, Manchester, UK",
+  "location": {
+    "latitude": 53.4847,
+    "longitude": -2.2369
+  },
+  "items_available": [
+    {
+      "product_id": "PROD202",
+      "quantity": 17
+    },
+    {
+      "product_id": "PROD203",
+      "quantity": 30
+    },
+    {
+      "product_id": "PROD205",
+      "quantity": 34
+    },
+    {
+      "product_id": "PROD208",
+      "quantity": 14
+    },
+    {
+      "product_id": "PROD209",
+      "quantity": 16
+    },
+    {
+      "product_id": "PROD211",
+      "quantity": 20
+    },
+    {
+      "product_id": "PROD212",
+      "quantity": 24
+    },
+    {
+      "product_id": "PROD214",
+      "quantity": 3
+    },
+    {
+      "product_id": "PROD217",
+      "quantity": 19
+    },
+    {
+      "product_id": "PROD218",
+      "quantity": 21
+    },
+    {
+      "product_id": "PROD220",
+      "quantity": 11
+    }
+  ],
+  "postcode": "M10 1JN"
+},
+{
+  "_id": {
+    "$oid": "6959a14c74f20ff39270106d"
+  },
+  "store_id": "S005",
+  "name": "Morrizon",
+  "address": "Didsbury, Manchester, UK",
+  "location": {
+    "latitude": 53.416,
+    "longitude": -2.2315
+  },
+  "items_available": [
+    {
+      "product_id": "PROD201",
+      "quantity": 12
+    },
+    {
+      "product_id": "PROD204",
+      "quantity": 14
+    },
+    {
+      "product_id": "PROD206",
+      "quantity": 16
+    },
+    {
+      "product_id": "PROD207",
+      "quantity": 15
+    },
+    {
+      "product_id": "PROD208",
+      "quantity": 10
+    },
+    {
+      "product_id": "PROD210",
+      "quantity": 9
+    },
+    {
+      "product_id": "PROD212",
+      "quantity": 20
+    },
+    {
+      "product_id": "PROD213",
+      "quantity": 12
+    },
+    {
+      "product_id": "PROD216",
+      "quantity": 22
+    },
+    {
+      "product_id": "PROD217",
+      "quantity": 14
+    },
+    {
+      "product_id": "PROD219",
+      "quantity": 18
+    }
+  ],
+  "postcode": "M20 6UG"
+},
+{
+  "_id": {
+    "$oid": "6959a14c74f20ff39270106b"
+  },
+  "store_id": "S003",
+  "name": "Morrizon",
+  "address": "Deansgate, Manchester, UK",
+  "location": {
+    "latitude": 53.4746,
+    "longitude": -2.25
+  },
+  "items_available": [
+    {
+      "product_id": "PROD201",
+      "quantity": 14
+    },
+    {
+      "product_id": "PROD203",
+      "quantity": 28
+    },
+    {
+      "product_id": "PROD204",
+      "quantity": 16
+    },
+    {
+      "product_id": "PROD206",
+      "quantity": 20
+    },
+    {
+      "product_id": "PROD207",
+      "quantity": 18
+    },
+    {
+      "product_id": "PROD210",
+      "quantity": 12
+    },
+    {
+      "product_id": "PROD211",
+      "quantity": 23
+    },
+    {
+      "product_id": "PROD213",
+      "quantity": 15
+    },
+    {
+      "product_id": "PROD216",
+      "quantity": 27
+    },
+    {
+      "product_id": "PROD218",
+      "quantity": 22
+    },
+    {
+      "product_id": "PROD219",
+      "quantity": 19
+    },
+    {
+      "product_id": "PROD220",
+      "quantity": 13
+    }
+  ],
+  "postcode": "M15 4FZ"
+},
+{
+  "_id": {
+    "$oid": "6959a14c74f20ff39270106e"
+  },
+  "store_id": "S006",
+  "name": "Morrizon",
+  "address": "Salford Quays, Manchester, UK",
+  "location": {
+    "latitude": 53.4709,
+    "longitude": -2.2966
+  },
+  "items_available": [
+    {
+      "product_id": "PROD202",
+      "quantity": 16
+    },
+    {
+      "product_id": "PROD203",
+      "quantity": 26
+    },
+    {
+      "product_id": "PROD204",
+      "quantity": 15
+    },
+    {
+      "product_id": "PROD205",
+      "quantity": 29
+    },
+    {
+      "product_id": "PROD206",
+      "quantity": 18
+    },
+    {
+      "product_id": "PROD209",
+      "quantity": 14
+    },
+    {
+      "product_id": "PROD211",
+      "quantity": 19
+    },
+    {
+      "product_id": "PROD214",
+      "quantity": 17
+    },
+    {
+      "product_id": "PROD215",
+      "quantity": 13
+    },
+    {
+      "product_id": "PROD218",
+      "quantity": 20
+    },
+    {
+      "product_id": "PROD220",
+      "quantity": 12
+    }
+  ],
+  "postcode": "M50 3AZ"
+}]
